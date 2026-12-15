@@ -1,0 +1,26 @@
+{
+  "exams": [
+    {
+      "id": 1,
+      "code": "01",
+      "title": "2025 – ĐỀ THI CUỐI KỲ (MẪU)",
+      "year": 2025,
+      "questions": [
+        {
+          "id": "year-01-1",
+          "number": 1,
+          "question": "Nội dung câu hỏi đề thi theo năm?",
+          "options": [
+            { "key": "A", "text": "Phương án A" },
+            { "key": "B", "text": "Phương án B" },
+            { "key": "C", "text": "Phương án C" },
+            { "key": "D", "text": "Phương án D" }
+          ],
+          "answer": "A",
+          "explanation": "Giải thích ngắn gọn đáp án đúng.",
+          "unscored": false
+        }
+      ]
+    }
+  ]
+}

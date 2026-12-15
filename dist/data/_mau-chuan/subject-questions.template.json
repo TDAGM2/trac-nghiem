@@ -1,0 +1,75 @@
+{
+  "title": "Ngân hàng trắc nghiệm [Tên môn học]",
+  "source": "Nguồn tài liệu (ví dụ: Giáo trình Y khoa 2025)",
+  "groups": [
+    {
+      "id": "main",
+      "name": "Phần 1: Ngân hàng câu hỏi chính",
+      "chapterIds": [1, 2]
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "name": "Chương 1: Đại cương",
+      "count": 2,
+      "bank": "main"
+    },
+    {
+      "id": 2,
+      "name": "Chương 2: Chuyên đề nâng cao",
+      "count": 1,
+      "bank": "main"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "chapterName": "Chương 1: Đại cương",
+      "question": "Nội dung câu hỏi trắc nghiệm chọn 1 đáp án đúng?",
+      "options": [
+        { "key": "A", "text": "Lựa chọn A" },
+        { "key": "B", "text": "Lựa chọn B (đúng)" },
+        { "key": "C", "text": "Lựa chọn C" },
+        { "key": "D", "text": "Lựa chọn D" }
+      ],
+      "answer": "B",
+      "explanation": "Đáp án: B. Giải thích chi tiết lý do chọn B và phân tích các phương án nhiễu.",
+      "needsReview": false
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "chapterName": "Chương 1: Đại cương",
+      "question": "Câu hỏi chọn nhiều đáp án đúng (bật multiSelect: true)? Chọn tất cả đáp án đúng.",
+      "options": [
+        { "key": "A", "text": "Phương án đúng 1" },
+        { "key": "B", "text": "Phương án sai" },
+        { "key": "C", "text": "Phương án đúng 2" },
+        { "key": "D", "text": "Phương án sai" }
+      ],
+      "answer": "A,C",
+      "answerLabels": ["A", "C"],
+      "multiSelect": true,
+      "explanation": "Đáp án đúng là A và C vì...",
+      "needsReview": false
+    },
+    {
+      "id": 3,
+      "chapter": 2,
+      "chapterName": "Chương 2: Chuyên đề nâng cao",
+      "question": "Câu hỏi có hình ảnh minh họa (tùy chọn)?",
+      "image": "",
+      "options": [
+        { "key": "A", "text": "Phương án A" },
+        { "key": "B", "text": "Phương án B" },
+        { "key": "C", "text": "Phương án C" },
+        { "key": "D", "text": "Phương án D" }
+      ],
+      "answer": "A",
+      "explanation": "Giải thích chi tiết cho câu hỏi chương 2.",
+      "needsReview": false
+    }
+  ]
+}

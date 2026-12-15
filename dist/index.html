@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17213D">
+  <title>MedQuiz - Hệ thống trắc nghiệm Y khoa</title>
+  <meta name="description" content="Hệ thống luyện trắc nghiệm Y khoa với lời giải ngay sau mỗi câu, đề luyện thi 80 câu và lưu tiến độ trên trình duyệt.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&subset=vietnamese">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("medQuiz.theme");
+        if (savedTheme === "dark" || savedTheme === "light") {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="src/css/app.css">
+</head>
+<body>
+  <div class="app-shell med-shell home-layout" id="appShell">
+    <!-- Left Sidebar (visible when studying a subject) -->
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng môn học và chương">
+      <div class="brand med-brand home-link" id="sidebarHomeLink" role="link" tabindex="0" title="Về trang chủ MedQuiz">
+        <div class="brand-mark">M+</div>
+        <div>
+          <strong>MedQuiz</strong>
+          <span>Học Y có hệ thống</span>
+        </div>
+      </div>
+
+      <button class="subject-current" id="subjectMenuBtn" type="button" aria-expanded="false" aria-controls="subjectPicker">
+        <span class="subject-icon" id="subjectCurrentShort">M+</span>
+        <span class="subject-current-copy">
+          <small>Môn đang học</small>
+          <strong id="subjectCurrentName">Trang chủ</strong>
+        </span>
+        <b class="chevron" aria-hidden="true">⌄</b>
+      </button>
+
+      <div class="subject-picker" id="subjectPicker" hidden></div>
+
+      <div class="side-summary">
+        <span id="progressLabel">MedQuiz</span>
+        <strong id="overallText">Chọn môn để bắt đầu</strong>
+        <div class="progress" aria-hidden="true">
+          <i id="overallBar" style="width: 0%;"></i>
+        </div>
+      </div>
+
+      <button class="sidebar-exam-link" id="examNavBtn" type="button" hidden>
+        <span class="exam-badge" id="examNavBadge">80</span>
+        <span class="exam-link-copy">
+          <small>TẠO ĐỀ LUYỆN THI</small>
+          <strong id="examNavTitle">Đề thi kết thúc học phần</strong>
+        </span>
+      </button>
+
+      <div class="year-exam-menu" id="yearExamMenu" hidden>
+        <button class="year-exam-toggle" id="yearExamToggleBtn" type="button" aria-expanded="false">
+          <span class="year-badge">ĐỀ</span>
+          <span class="year-toggle-copy">
+            <small>ĐỀ THI CÁC NĂM</small>
+            <strong id="yearExamMenuTitle">21 đề chính thức</strong>
+          </span>
+          <b class="chevron" aria-hidden="true">⌄</b>
+        </button>
+        <div class="year-exam-list" id="yearExamSidebarList" hidden></div>
+      </div>
+
+      <p class="nav-label">ĐIỀU HƯỚNG</p>
+      <nav id="chapterList" aria-label="Danh sách chương"></nav>
+
+      <button class="sidebar-subject-reset" id="resetSubjectBtn" type="button" hidden>
+        Đặt lại tiến độ toàn môn
+      </button>
+
+      <button id="sidebarCollapseBtn" type="button" class="icon-btn sidebar-collapse-btn" title="Thu gọn thanh chương" aria-label="Thu gọn thanh chương" aria-pressed="false">«</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+      <div class="aurora aurora-one" aria-hidden="true"></div>
+      <div class="aurora aurora-two" aria-hidden="true"></div>
+
+      <!-- Sticky Topbar -->
+      <header class="topbar med-topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Mở điều hướng">☰</button>
+
+        <div class="heading">
+          <span class="heading-brand home-link" id="topbarHomeLink" role="link" tabindex="0" title="Về trang chủ MedQuiz">MedQuiz Y khoa</span>
+          <div class="heading-line">
+            <span id="eyebrow">TRANG CHỦ MEDQUIZ</span>
+            <h1 id="chapterTitle">Thư viện môn học</h1>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <label class="search" aria-label="Tìm kiếm câu hỏi">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Tìm trong môn học…">
+          </label>
+          <button class="icon-btn" id="bookmarkFilter" type="button" title="Câu đã đánh dấu" aria-label="Lọc câu đã đánh dấu" aria-pressed="false">☆</button>
+          <button class="icon-btn theme-toggle" id="themeToggle" type="button" title="Chuyển chế độ tối" aria-label="Chuyển chế độ tối" aria-pressed="false">☾</button>
+
+          <div class="account-control" id="accountControl" data-auth-state="signed-out" data-sync-state="">
+            <button class="account-button" id="accountButton" type="button" aria-expanded="false" aria-label="Đăng nhập">
+              <span class="account-avatar" id="accountAvatar">G</span>
+              <span class="account-copy">
+                <strong id="accountLabel">Đăng nhập</strong>
+                <small id="syncStatus">Đồng bộ online</small>
+              </span>
+            </button>
+            <div class="account-menu" id="accountMenu" hidden>
+              <button id="importSubjectBtn" type="button">Nạp thêm môn học (JSON)</button>
+              <button id="exportProgressBtn" type="button">Sao lưu tiến độ (.json)</button>
+              <button id="importProgressBtn" type="button">Khôi phục tiến độ (.json)</button>
+              <button id="goHomeMenuBtn" type="button">Về Thư viện môn học</button>
+              <p id="accountFeedback" class="account-feedback" role="status">Đồng bộ online · Tiến độ tự động lưu trên trình duyệt</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Subject Hero Panel (hidden on Home) -->
+      <section class="hero-panel med-hero" id="heroPanel" hidden>
+        <div class="hero-copy">
+          <span class="hero-kicker" id="heroSubjectMeta">NGÂN HÀNG HÓA SINH • 34 CHƯƠNG</span>
+          <h2>Học chắc từng câu.<br><em>Hiểu sâu từng đáp án.</em></h2>
+          <p>Chọn một đáp án để xem lời giải đầy đủ ngay lập tức. Tiến độ và câu đánh dấu được tự động lưu vào trình duyệt.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="metric primary-metric">
+            <span>Tiến độ</span>
+            <strong id="heroProgress">0%</strong>
+            <small id="heroAnswered">0 câu đã làm</small>
+          </div>
+          <div class="metric">
+            <span>Độ chính xác</span>
+            <strong id="accuracyText">—</strong>
+            <small>Dựa trên câu đã trả lời</small>
+          </div>
+          <div class="metric">
+            <span>Cần rà soát</span>
+            <strong id="reviewText">0</strong>
+            <small>Câu thiếu hình hoặc dữ kiện</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home Library View -->
+      <section class="subject-strip" id="homeSection">
+        <div class="strip-head">
+          <div>
+            <span>THƯ VIỆN MÔN HỌC</span>
+            <h2>Ôn tập theo lộ trình Y khoa</h2>
+          </div>
+          <span class="live-badge" id="liveSubjectBadge">1 môn đang hoạt động</span>
+        </div>
+
+        <section class="cultivation-progress" id="cultivationProgress" aria-labelledby="cultivationTitle">
+          <header>
+            <div>
+              <span>HÀNH TRÌNH TRI THỨC</span>
+              <h3 id="cultivationTitle">Khởi đầu • Hướng đến Luyện Khí</h3>
+            </div>
+            <strong id="cultivationTotal">0 <small>câu đã làm</small></strong>
+          </header>
+          <div class="cultivation-meter" id="cultivationMeter" role="progressbar" aria-label="Tiến trình hành trình tri thức" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <i id="cultivationBar" style="width: 0%;"></i>
+          </div>
+          <p id="cultivationHint">Còn <strong>500 câu</strong> để đạt <b>Luyện Khí</b> · mốc 500</p>
+          <div class="cultivation-realms" id="cultivationRealms"></div>
+        </section>
+
+        <div class="subject-cards" id="subjectCards"></div>
+      </section>
+
+      <!-- Filter Toolbar (hidden on Home) -->
+      <section class="toolbar" id="quizToolbar" hidden>
+        <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Lọc câu hỏi">
+          <button class="active" type="button" data-filter="all">Tất cả</button>
+          <button type="button" data-filter="unanswered">Chưa làm</button>
+          <button type="button" data-filter="wrong">Làm sai</button>
+          <button type="button" data-filter="review">Cần rà soát</button>
+        </div>
+        <div class="toolbar-meta">
+          <span id="resultCount">0 câu</span>
+          <button class="ghost" id="randomBtn" type="button">Câu ngẫu nhiên</button>
+        </div>
+      </section>
+
+      <!-- Quiz Workspace: Question Card + Right Question Grid Navigator -->
+      <section class="quiz-layout" id="quizLayout" hidden>
+        <article class="quiz-card" id="quizCard">
+          <div class="question-meta" id="singleQuestionMeta">
+            <div class="meta-pills">
+              <span class="pill" id="questionNumber">Câu 1</span>
+              <span id="questionPosition">1 / 1</span>
+              <span class="pill subtle-pill" id="questionSourcePill" hidden></span>
+            </div>
+            <button class="bookmark" id="bookmarkBtn" type="button" title="Đánh dấu câu này" aria-label="Đánh dấu câu này">☆</button>
+          </div>
+
+          <div class="chapter-mode" id="chapterMode">
+            <span>Cách làm theo chương</span>
+            <div class="segmented" role="group" aria-label="Chế độ hiển thị câu hỏi">
+              <button type="button" class="active" data-chapter-mode="single">Từng câu</button>
+              <button type="button" data-chapter-mode="continuous">Liên tục</button>
+            </div>
+          </div>
+
+          <!-- Single-question container -->
+          <div id="singleQuestionContainer">
+            <h2 id="questionText">Đang tải dữ liệu…</h2>
+            <div class="question-images" id="questionImages" hidden></div>
+            <div class="options" id="options"></div>
+            <div class="multi-submit-bar" id="multiSubmitBar" hidden>
+              <button class="primary" id="multiSubmitBtn" type="button">Kiểm tra đáp án đã chọn</button>
+            </div>
+            <div class="explanation" id="explanation" hidden>
+              <div class="explanation-top">
+                <div class="answer-banner" id="answerBanner"></div>
+                <button id="collapseExplanation" type="button" aria-expanded="true">Thu gọn giải thích</button>
+              </div>
+              <p class="answer-selection" id="answerSelection"></p>
+              <div class="explanation-body" id="explanationText"></div>
+            </div>
+            <div class="nav-actions">
+              <button class="secondary" id="prevBtn" type="button">Câu trước</button>
+              <button class="primary" id="nextBtn" type="button">Câu tiếp</button>
+            </div>
+          </div>
+
+          <!-- Continuous-mode container -->
+          <div id="continuousQuestionContainer" class="continuous-list" hidden></div>
+        </article>
+
+        <!-- Right Question Grid Navigator -->
+        <aside class="navigator" id="questionNavigator" aria-label="Lưới số câu hỏi">
+          <div class="navigator-head">
+            <div>
+              <span>Danh sách câu</span>
+              <strong id="chapterProgress">0 / 0</strong>
+            </div>
+            <button id="toggleGrid" type="button">Ẩn</button>
+          </div>
+          <div class="legend">
+            <span><i class="done"></i>Đúng</span>
+            <span><i class="current"></i>Hiện tại</span>
+            <span><i class="wrong"></i>Sai</span>
+            <span><i class="starred"></i>Sao</span>
+          </div>
+          <div class="question-grid" id="questionGrid"></div>
+          <div class="navigator-footer">
+            <button class="ghost danger" id="resetBtn" type="button">Đặt lại tiến độ chương</button>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Exam Center View (10 Preset 80-q Exams + Custom Random 80-q + Year Exams) -->
+      <section class="exam-center" id="examCenter" hidden>
+        <div class="exam-center-head">
+          <div>
+            <span class="exam-kicker" id="examCenterKicker">THI KẾT THÚC HỌC PHẦN</span>
+            <h2 id="examCenterTitle">10 đề Hóa sinh đã tạo sẵn</h2>
+            <p id="examCenterDesc">Mỗi đề gồm 80 câu riêng biệt. Chọn đề để bắt đầu, tiếp tục tiến độ đang làm hoặc tạo đề ngẫu nhiên mới.</p>
+          </div>
+          <div class="exam-center-actions">
+            <button class="primary" id="newRandomExamBtn" type="button">Tạo đề ngẫu nhiên 80 câu</button>
+          </div>
+        </div>
+
+        <div class="exam-center-tabs" id="examCenterTabs">
+          <button type="button" class="active" data-exam-tab="presets">10 đề 80 câu tạo sẵn</button>
+          <button type="button" data-exam-tab="years" id="examYearTabBtn">Đề thi các năm (21 đề)</button>
+        </div>
+
+        <div class="preset-exams" id="presetExams"></div>
+        <div class="preset-exams" id="yearExamsGrid" hidden></div>
+      </section>
+
+      <footer id="appFooter">
+        <strong>MedQuiz</strong>
+        <span>Hệ thống trắc nghiệm Y khoa — Dữ liệu tách biệt trong thư mục data/</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Fullscreen Exam Overlay -->
+  <div class="exam-overlay" id="examOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="examTitle">
+    <section class="exam-app">
+      <header class="exam-header">
+        <div class="exam-header-title">
+          <span id="examKicker">HÓA SINH • THI KẾT THÚC HỌC PHẦN</span>
+          <h2 id="examTitle">Đề thi 80 câu</h2>
+        </div>
+        <div class="exam-header-actions">
+          <div class="exam-control">
+            <small>Cách làm</small>
+            <div class="exam-mode exam-mode-inside" id="examFeedbackMode">
+              <button type="button" data-feedback="study"><strong>Học bài</strong></button>
+              <button type="button" class="active" data-feedback="exam"><strong>Luyện thi</strong></button>
+            </div>
+          </div>
+          <div class="exam-control">
+            <small>Hiển thị</small>
+            <div class="exam-mode exam-mode-inside" id="examMode">
+              <button type="button" class="active" data-mode="single"><strong>Từng câu</strong></button>
+              <button type="button" data-mode="continuous"><strong>Liên tục</strong></button>
+            </div>
+          </div>
+          <strong class="exam-answered-count" id="examAnswered">0/80 đã trả lời</strong>
+          <button class="exam-close-btn" id="closeExamBtn" type="button">Thoát</button>
+        </div>
+      </header>
+
+      <div class="exam-body" id="examBody">
+        <aside class="exam-nav">
+          <div class="exam-progress">
+            <div class="exam-progress-label">
+              <span>Tiến độ làm bài</span>
+              <strong id="examProgressPct">0%</strong>
+            </div>
+            <i><b id="examProgressBar" style="width: 0%;"></b></i>
+          </div>
+          <div class="exam-grid" id="examGrid"></div>
+          <button class="exam-submit" id="submitExamBtn" type="button">Nộp bài và đánh giá</button>
+        </aside>
+
+        <article class="exam-question" id="examQuestionPane">
+          <div id="examSinglePane">
+            <div class="exam-question-meta">
+              <span class="pill" id="examQuestionNumber">Câu 1</span>
+              <span class="exam-chapter-tag" id="examQuestionChapter"></span>
+            </div>
+            <h3 id="examQuestionText"></h3>
+            <div class="question-images" id="examQuestionImages" hidden></div>
+            <div class="exam-options" id="examOptions"></div>
+            <div class="multi-submit-bar" id="examMultiSubmitBar" hidden>
+              <button class="primary" id="examMultiSubmitBtn" type="button">Xác nhận đáp án</button>
+            </div>
+            <div class="explanation" id="examExplanation" hidden></div>
+            <div class="exam-nav-actions">
+              <button class="secondary" id="examPrevBtn" type="button">Câu trước</button>
+              <button class="primary" id="examNextBtn" type="button">Câu tiếp</button>
+            </div>
+          </div>
+          <div id="examContinuousPane" class="continuous-list" hidden></div>
+        </article>
+      </div>
+
+      <div class="exam-results" id="examResults" hidden></div>
+    </section>
+  </div>
+
+  <!-- Lightbox Modal for Chemical Formula Images -->
+  <div class="image-lightbox" id="imageLightbox" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Đóng ảnh">✕</button>
+    <img id="lightboxImg" src="" alt="Hình minh họa câu hỏi">
+  </div>
+
+  <!-- Hidden file inputs for JSON import/restore -->
+  <input type="file" id="subjectFileInput" accept=".json,application/json" hidden>
+  <input type="file" id="progressFileInput" accept=".json,application/json" hidden>
+
+  <div class="scrim" id="scrim"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
