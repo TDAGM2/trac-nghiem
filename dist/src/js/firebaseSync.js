@@ -54,6 +54,12 @@ export function isFirebaseConfigured() {
   return Boolean(apiKey && projectId && appId);
 }
 
+function formatFirebaseError(err) {
+  const code = err?.code ? String(err.code) : "network-or-sdk-error";
+  const message = err?.message ? String(err.message) : String(err || "Unknown Firebase error");
+  return { code, message };
+}
+
 let sdkPromise = null;
 let firestoreApi = null;
 let dbInstance = null;
@@ -66,7 +72,13 @@ async function ensureFirestore() {
     sdkPromise = Promise.all([import(FIREBASE_APP_CDN), import(FIRESTORE_CDN)])
       .then(([appMod, fsMod]) => {
         const app = appMod.getApps().length ? appMod.getApp() : appMod.initializeApp(firebaseConfig);
-        dbInstance = fsMod.getFirestore(app);
+        try {
+          dbInstance = fsMod.initializeFirestore(app, {
+            experimentalAutoDetectLongPolling: true
+          });
+        } catch {
+          dbInstance = fsMod.getFirestore(app);
+        }
         firestoreApi = fsMod;
         return { db: dbInstance, fs: firestoreApi };
       })
@@ -96,24 +108,47 @@ function convertPatchForFirestore(node, fs) {
   return node;
 }
 
-export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onProfilesListUpdate }) {
+export function createCloudSyncManager({
+  onStatusChange,
+  onProfileSnapshot,
+  onProfilesListUpdate
+}) {
   let activeUnsubscribe = null;
-  let listUnsubscribe = null;
+  let listUnsubscribers = [];
   let pendingWriteCount = 0;
   let writeQueue = Promise.resolve();
   let currentStatus = isFirebaseConfigured()
-    ? { state: "idle", text: "Sẵn sàng đồng bộ" }
-    : { state: "local", text: "Lưu cục bộ (chưa gắn Firebase)" };
+    ? { state: "idle", text: "Sẵn sàng đồng bộ", errorCode: "", errorMessage: "" }
+    : {
+        state: "local",
+        text: "Lưu cục bộ (chưa gắn Firebase)",
+        errorCode: "",
+        errorMessage: ""
+      };
 
-  function emitStatus(state, text) {
-    currentStatus = { state, text };
+  function emitStatus(state, text, errorInfo = null) {
+    currentStatus = {
+      state,
+      text,
+      errorCode: errorInfo?.code || "",
+      errorMessage: errorInfo?.message || ""
+    };
     onStatusChange?.(currentStatus);
+  }
+
+  function reportError(context, err) {
+    const info = formatFirebaseError(err);
+    console.error(`[MedQuiz Firebase] ${context} -> ${info.code}: ${info.message}`, err);
+    emitStatus("error", `Lỗi Cloud (${info.code})`, info);
+    return info;
   }
 
   function getStatus() {
     return currentStatus;
   }
 
+  // Subscribe directly to the 4 fixed documents: profiles/person_1 .. profiles/person_4
+  // (avoids collection list queries so strict document-level Firestore Rules work cleanly)
   async function subscribeProfilesList() {
     unsubscribeProfilesList();
     if (!isFirebaseConfigured()) {
@@ -126,37 +161,44 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
       const ctx = await ensureFirestore();
       if (!ctx) return false;
       const { db, fs } = ctx;
-      const colRef = fs.collection(db, PROFILES_COLLECTION);
-      listUnsubscribe = fs.onSnapshot(
-        colRef,
-        (snapshot) => {
-          const map = {};
-          snapshot.forEach((docSnap) => {
-            map[docSnap.id] = docSnap.data();
-          });
-          onProfilesListUpdate?.(map);
-          if (pendingWriteCount === 0) {
-            emitStatus("saved", "Đã lưu lên Cloud");
+
+      const profilesMap = {};
+      let loadedCount = 0;
+
+      for (const def of PROFILE_DEFINITIONS) {
+        const docRef = fs.doc(db, PROFILES_COLLECTION, def.id);
+        const unsub = fs.onSnapshot(
+          docRef,
+          (docSnap) => {
+            if (docSnap.exists()) {
+              profilesMap[def.id] = docSnap.data();
+            } else {
+              delete profilesMap[def.id];
+            }
+            loadedCount += 1;
+            onProfilesListUpdate?.({ ...profilesMap });
+            if (pendingWriteCount === 0 && loadedCount >= 1) {
+              emitStatus("saved", "Đã lưu lên Cloud");
+            }
+          },
+          (err) => {
+            reportError(`onSnapshot(profiles/${def.id})`, err);
           }
-        },
-        (err) => {
-          console.warn("Firestore profiles list listener warning:", err);
-          emitStatus("error", "Không kết nối được Cloud");
-        }
-      );
+        );
+        listUnsubscribers.push(unsub);
+      }
       return true;
     } catch (err) {
-      console.warn("Failed to initialize Firestore:", err);
-      emitStatus("error", "Không kết nối được Cloud");
+      reportError("subscribeProfilesList", err);
       return false;
     }
   }
 
   function unsubscribeProfilesList() {
-    if (typeof listUnsubscribe === "function") {
-      listUnsubscribe();
-      listUnsubscribe = null;
+    for (const unsub of listUnsubscribers) {
+      if (typeof unsub === "function") unsub();
     }
+    listUnsubscribers = [];
   }
 
   function unsubscribeActiveProfile() {
@@ -172,7 +214,7 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
 
     if (!isFirebaseConfigured()) {
       emitStatus("local", "Lưu cục bộ (chưa gắn Firebase)");
-      return { fromCloud: false, data: null };
+      return { fromCloud: false, exists: false, data: null };
     }
 
     try {
@@ -180,58 +222,38 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
       const ctx = await ensureFirestore();
       if (!ctx) {
         emitStatus("local", "Lưu cục bộ (chưa gắn Firebase)");
-        return { fromCloud: false, data: null };
+        return { fromCloud: false, exists: false, data: null };
       }
 
       const { db, fs } = ctx;
-      const docRef = fs.doc(db, PROFILES_COLLECTION, profileId);
+      const docRef = fs.doc(db, PROFILES_COLLECTION, def.id);
       const snap = await fs.getDoc(docRef);
 
-      let initialData = null;
-      if (snap.exists()) {
-        initialData = snap.data();
-      } else {
-        // Auto-create empty document on Firestore if this person hasn't been used yet
-        initialData = {
-          id: profileId,
-          name: def.defaultName,
-          answers: {},
-          bookmarks: {},
-          presets: {},
-          yearExams: {},
-          lastChapters: {},
-          customSubjects: [],
-          preferences: {},
-          createdAt: Date.now(),
-          updatedAt: Date.now()
-        };
-        await fs.setDoc(docRef, initialData, { merge: true });
-      }
+      const exists = snap.exists();
+      const initialData = exists ? snap.data() : null;
 
       activeUnsubscribe = fs.onSnapshot(
         docRef,
         (docSnap) => {
           if (!docSnap.exists()) return;
           if (docSnap.metadata.hasPendingWrites || pendingWriteCount > 0) return;
-          onProfileSnapshot?.(profileId, docSnap.data());
+          onProfileSnapshot?.(def.id, docSnap.data());
         },
         (err) => {
-          console.warn("Firestore active profile snapshot warning:", err);
-          emitStatus("error", "Mất kết nối Cloud");
+          reportError(`active onSnapshot(profiles/${def.id})`, err);
         }
       );
 
       emitStatus("saved", "Đã lưu lên Cloud");
-      return { fromCloud: true, data: initialData };
+      return { fromCloud: true, exists, data: initialData };
     } catch (err) {
-      console.warn("Error opening profile on Firestore:", err);
-      emitStatus("error", "Lỗi đồng bộ Cloud");
-      return { fromCloud: false, data: null };
+      const info = reportError(`openProfile(profiles/${def.id})`, err);
+      return { fromCloud: false, exists: false, data: null, error: info };
     }
   }
 
   function writeProfilePatch(profileId, patch) {
-    if (!profileId) return Promise.resolve(false);
+    const def = getProfileDefinition(profileId);
     if (!isFirebaseConfigured()) {
       emitStatus("local", "Lưu cục bộ (chưa gắn Firebase)");
       return Promise.resolve(false);
@@ -245,10 +267,10 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
         const ctx = await ensureFirestore();
         if (!ctx) return false;
         const { db, fs } = ctx;
-        const docRef = fs.doc(db, PROFILES_COLLECTION, profileId);
+        const docRef = fs.doc(db, PROFILES_COLLECTION, def.id);
         const firestorePatch = convertPatchForFirestore(
           {
-            id: profileId,
+            id: def.id,
             ...patch,
             updatedAt: Date.now()
           },
@@ -258,8 +280,7 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
         return true;
       })
       .catch((err) => {
-        console.warn("Firestore write failed:", err);
-        emitStatus("error", "Lỗi đồng bộ Cloud");
+        reportError(`setDoc(profiles/${def.id})`, err);
         return false;
       })
       .finally(() => {
@@ -278,7 +299,7 @@ export function createCloudSyncManager({ onStatusChange, onProfileSnapshot, onPr
     if (!isFirebaseConfigured()) {
       return { name: cleanName, synced: false };
     }
-    const ok = await writeProfilePatch(profileId, { name: cleanName });
+    const ok = await writeProfilePatch(def.id, { name: cleanName });
     return { name: cleanName, synced: ok };
   }
 

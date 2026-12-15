@@ -11,7 +11,7 @@ import {
   getProfileDefinition,
   isFirebaseConfigured
 } from "./firebaseSync.js";
-import { renderHomeLibrary } from "./homeView.js";
+import { escapeHtml, renderHomeLibrary } from "./homeView.js";
 import { createProfileViewController } from "./profileView.js";
 import { getFilteredQuestions, renderHeroStats, renderQuizView } from "./quizView.js";
 import {
@@ -33,6 +33,7 @@ import {
   getYearExamStore,
   hydrateActiveProfileFromCloud,
   importAllProgress,
+  mergeCloudAndBuildLocalBackfillPatch,
   setActiveProfile,
   setCachedProfileName,
   setLastChapter,
@@ -67,21 +68,42 @@ function updateSyncStatusUI(status) {
   const topbarSync = document.getElementById("syncStatus");
   const feedback = document.getElementById("accountFeedback");
   const accountCtrl = document.getElementById("accountControl");
+  const profileErr = document.getElementById("profileErrorBanner");
+
+  const errDetail =
+    status.state === "error" && (status.errorCode || status.errorMessage)
+      ? `${status.errorCode || "error"}: ${status.errorMessage || ""}`
+      : "";
 
   if (pill && pillText) {
     pill.dataset.state = status.state || "idle";
     pillText.textContent = status.text || "Sẵn sàng";
+    pill.title = errDetail || status.text || "";
   }
   if (topbarSync) {
     topbarSync.textContent = status.text || "Sẵn sàng";
+    topbarSync.title = errDetail || status.text || "";
   }
   if (accountCtrl) {
     accountCtrl.dataset.syncState = status.state || "idle";
   }
   if (feedback) {
-    feedback.textContent = isFirebaseConfigured()
-      ? `${status.text} · Dữ liệu đồng bộ qua Firebase Firestore`
-      : `${status.text} · Dán mã vào firebase-config.js để đồng bộ đa thiết bị`;
+    if (errDetail) {
+      feedback.textContent = `Lỗi Firebase (${errDetail}). Dữ liệu tạm lưu cục bộ trên trình duyệt.`;
+    } else {
+      feedback.textContent = isFirebaseConfigured()
+        ? `${status.text} · Dữ liệu đồng bộ qua Firebase Firestore`
+        : `${status.text} · Dán mã vào firebase-config.js để đồng bộ đa thiết bị`;
+    }
+  }
+  if (profileErr) {
+    if (errDetail) {
+      profileErr.hidden = false;
+      profileErr.innerHTML = `<strong>Chi tiết lỗi Firebase (${escapeHtml(status.errorCode)}):</strong> ${escapeHtml(status.errorMessage)}`;
+    } else {
+      profileErr.hidden = true;
+      profileErr.textContent = "";
+    }
   }
 }
 
@@ -162,8 +184,17 @@ async function handleSelectProfile(profileId) {
   setActiveProfile(profileId);
 
   const cloudResult = await cloudSync.openProfile(profileId);
-  if (cloudResult.data) {
-    hydrateActiveProfileFromCloud(profileId, cloudResult.data);
+  if (cloudResult.fromCloud) {
+    const backfillPatch = mergeCloudAndBuildLocalBackfillPatch(
+      profileId,
+      cloudResult.data,
+      cloudResult.exists
+    );
+    if (backfillPatch) {
+      cloudSync.writeProfilePatch(profileId, backfillPatch);
+    }
+  } else if (cloudResult.error) {
+    showToast(`Lỗi Firebase (${cloudResult.error.code}): ${cloudResult.error.message}`);
   }
 
   try {

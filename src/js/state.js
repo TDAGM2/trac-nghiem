@@ -152,22 +152,152 @@ export function hydrateActiveProfileFromCloud(profileId, cloudDoc) {
   return activeProfileData;
 }
 
+// Merge localStorage progress into Cloud data (keeping all Cloud data and adding any local-only items)
+export function mergeCloudAndBuildLocalBackfillPatch(profileId, cloudDoc, cloudExists) {
+  const def = getProfileDefinition(profileId);
+  const local = normalizeProfileData(profileId, activeProfileData);
+
+  if (!cloudExists || !cloudDoc) {
+    // Cloud document does not exist yet: upload full local profile (or empty skeleton)
+    const initialDoc = {
+      id: def.id,
+      name: local.name || def.defaultName,
+      answers: local.answers || {},
+      bookmarks: local.bookmarks || {},
+      presets: local.presets || {},
+      yearExams: local.yearExams || {},
+      lastChapters: local.lastChapters || {},
+      customSubjects:
+        JSON.stringify(local.customSubjects || []).length <= 750000 ? local.customSubjects || [] : [],
+      preferences: local.preferences || {},
+      createdAt: Date.now()
+    };
+    activeProfileData = normalizeProfileData(profileId, initialDoc);
+    saveActiveProfileLocalCache();
+    return initialDoc;
+  }
+
+  const cloud = normalizeProfileData(profileId, cloudDoc);
+  const merged = normalizeProfileData(profileId, cloudDoc);
+  const patch = {};
+  let hasPatch = false;
+
+  if ((!cloudDoc.name || cloudDoc.name === def.defaultName) && local.name && local.name !== def.defaultName) {
+    merged.name = local.name;
+    patch.name = local.name;
+    hasPatch = true;
+  }
+
+  // Merge answers missing on Cloud
+  for (const [subjId, localSubjMap] of Object.entries(local.answers || {})) {
+    if (!localSubjMap || typeof localSubjMap !== "object") continue;
+    for (const [qId, rec] of Object.entries(localSubjMap)) {
+      if (!cloud.answers?.[subjId]?.[qId]) {
+        merged.answers[subjId] = merged.answers[subjId] || {};
+        merged.answers[subjId][qId] = rec;
+        patch.answers = patch.answers || {};
+        patch.answers[subjId] = patch.answers[subjId] || {};
+        patch.answers[subjId][qId] = rec;
+        hasPatch = true;
+      }
+    }
+  }
+
+  // Merge bookmarks missing on Cloud
+  for (const [subjId, localBMap] of Object.entries(local.bookmarks || {})) {
+    if (!localBMap || typeof localBMap !== "object") continue;
+    for (const [qId, val] of Object.entries(localBMap)) {
+      if (val && !cloud.bookmarks?.[subjId]?.[qId]) {
+        merged.bookmarks[subjId] = merged.bookmarks[subjId] || {};
+        merged.bookmarks[subjId][qId] = true;
+        patch.bookmarks = patch.bookmarks || {};
+        patch.bookmarks[subjId] = patch.bookmarks[subjId] || {};
+        patch.bookmarks[subjId][qId] = true;
+        hasPatch = true;
+      }
+    }
+  }
+
+  // Merge preset exams missing or newer locally
+  for (const [subjId, localPMap] of Object.entries(local.presets || {})) {
+    if (!localPMap || typeof localPMap !== "object") continue;
+    for (const [pId, pState] of Object.entries(localPMap)) {
+      const cloudP = cloud.presets?.[subjId]?.[pId];
+      if (!cloudP || (pState?.updatedAt || 0) > (cloudP?.updatedAt || 0)) {
+        merged.presets[subjId] = merged.presets[subjId] || {};
+        merged.presets[subjId][pId] = pState;
+        patch.presets = patch.presets || {};
+        patch.presets[subjId] = patch.presets[subjId] || {};
+        patch.presets[subjId][pId] = pState;
+        hasPatch = true;
+      }
+    }
+  }
+
+  // Merge year exams missing or newer locally
+  for (const [subjId, localYMap] of Object.entries(local.yearExams || {})) {
+    if (!localYMap || typeof localYMap !== "object") continue;
+    for (const [eId, eState] of Object.entries(localYMap)) {
+      const cloudY = cloud.yearExams?.[subjId]?.[eId];
+      if (!cloudY || (eState?.updatedAt || 0) > (cloudY?.updatedAt || 0)) {
+        merged.yearExams[subjId] = merged.yearExams[subjId] || {};
+        merged.yearExams[subjId][eId] = eState;
+        patch.yearExams = patch.yearExams || {};
+        patch.yearExams[subjId] = patch.yearExams[subjId] || {};
+        patch.yearExams[subjId][eId] = eState;
+        hasPatch = true;
+      }
+    }
+  }
+
+  // Merge lastChapters missing on Cloud
+  for (const [subjId, chId] of Object.entries(local.lastChapters || {})) {
+    if (chId && !cloud.lastChapters?.[subjId]) {
+      merged.lastChapters[subjId] = chId;
+      patch.lastChapters = patch.lastChapters || {};
+      patch.lastChapters[subjId] = chId;
+      hasPatch = true;
+    }
+  }
+
+  // Merge customSubjects if Cloud has none
+  if (
+    local.customSubjects?.length &&
+    (!cloud.customSubjects || cloud.customSubjects.length === 0) &&
+    JSON.stringify(local.customSubjects).length <= 750000
+  ) {
+    merged.customSubjects = local.customSubjects;
+    patch.customSubjects = local.customSubjects;
+    hasPatch = true;
+  }
+
+  activeProfileData = merged;
+  saveActiveProfileLocalCache();
+  return hasPatch ? patch : null;
+}
+
 export function updateProfileSummariesFromCloud(cloudMap) {
   if (!cloudMap || typeof cloudMap !== "object") return;
   for (const def of PROFILE_DEFINITIONS) {
     const doc = cloudMap[def.id];
     if (!doc) continue;
-    const normalized = normalizeProfileData(def.id, doc);
-    writeJSON(KEYS.profilePrefix + def.id, normalized);
+    const cloudNorm = normalizeProfileData(def.id, doc);
+    const localCached = readJSON(KEYS.profilePrefix + def.id, null);
+    const localNorm = localCached ? normalizeProfileData(def.id, localCached) : null;
+    const mergedCount = Math.max(
+      countAnsweredInProfile(cloudNorm),
+      localNorm ? countAnsweredInProfile(localNorm) : 0
+    );
+    const displayName =
+      cloudNorm.name && cloudNorm.name !== def.defaultName
+        ? cloudNorm.name
+        : localNorm?.name || cloudNorm.name;
     writeJSON(KEYS.profileMetaPrefix + def.id, {
       id: def.id,
-      name: normalized.name,
-      answeredCount: countAnsweredInProfile(normalized),
+      name: displayName,
+      answeredCount: mergedCount,
       updatedAt: Date.now()
     });
-    if (def.id === activeProfileId) {
-      activeProfileData = normalized;
-    }
   }
 }
 

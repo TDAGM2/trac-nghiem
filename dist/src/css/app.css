@@ -3239,3 +3239,21 @@ html[data-theme="dark"] .switch-person-btn:hover {
     font-size: 11px;
   }
 }
+
+.profile-error-banner {
+  margin: -24px 0 28px;
+  max-width: 680px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #fecaca;
+  font-size: 12.5px;
+  line-height: 1.45;
+  text-align: left;
+  word-break: break-word;
+}
+
+.profile-error-banner strong {
+  color: #fca5a5;
+}
