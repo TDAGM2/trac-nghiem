@@ -1,0 +1,9 @@
+{
+  "name": "medquiz-hoa-sinh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MedQuiz Y khoa - Static quiz app with separated data/ JSON structure",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
