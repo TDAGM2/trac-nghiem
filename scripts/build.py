@@ -32,7 +32,7 @@ def main():
         shutil.rmtree(DIST)
     os.makedirs(DIST, exist_ok=True)
 
-    for item in ["index.html", "favicon.svg", "src", "data"]:
+    for item in ["index.html", "favicon.svg", "firebase-config.js", "src", "data"]:
         src = os.path.join(ROOT, item)
         dst = os.path.join(DIST, item)
         if os.path.isdir(src):

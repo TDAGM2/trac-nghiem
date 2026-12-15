@@ -35,7 +35,7 @@ for (const subj of registry.subjects) {
 fs.rmSync(distDir, { recursive: true, force: true });
 fs.mkdirSync(distDir, { recursive: true });
 
-for (const item of ["index.html", "favicon.svg", "src", "data"]) {
+for (const item of ["index.html", "favicon.svg", "firebase-config.js", "src", "data"]) {
   const srcPath = path.join(root, item);
   if (fs.existsSync(srcPath)) {
     copyRecursive(srcPath, path.join(distDir, item));

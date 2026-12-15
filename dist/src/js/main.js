@@ -6,7 +6,13 @@ import {
   normalizeQuestionBank
 } from "./dataLoader.js";
 import { buildPresetExams, createExamController, createRandomExam, renderExamCenter } from "./examView.js";
+import {
+  createCloudSyncManager,
+  getProfileDefinition,
+  isFirebaseConfigured
+} from "./firebaseSync.js";
 import { renderHomeLibrary } from "./homeView.js";
+import { createProfileViewController } from "./profileView.js";
 import { getFilteredQuestions, renderHeroStats, renderQuizView } from "./quizView.js";
 import {
   renderSidebarChapters,
@@ -18,15 +24,22 @@ import {
   clearChapterAnswers,
   clearSubjectProgress,
   exportAllProgress,
+  getActiveProfileId,
   getLastChapter,
   getPreference,
   getPresetStore,
+  getProfileName,
   getTheme,
   getYearExamStore,
+  hydrateActiveProfileFromCloud,
   importAllProgress,
+  setActiveProfile,
+  setCachedProfileName,
   setLastChapter,
   setPreference,
-  setTheme
+  setStateMutationHandler,
+  setTheme,
+  updateProfileSummariesFromCloud
 } from "./state.js";
 
 const appState = {
@@ -47,6 +60,161 @@ const appState = {
   gridHidden: false,
   pendingMultiMap: new Map()
 };
+
+function updateSyncStatusUI(status) {
+  const pill = document.getElementById("cloudSyncPill");
+  const pillText = document.getElementById("cloudSyncText");
+  const topbarSync = document.getElementById("syncStatus");
+  const feedback = document.getElementById("accountFeedback");
+  const accountCtrl = document.getElementById("accountControl");
+
+  if (pill && pillText) {
+    pill.dataset.state = status.state || "idle";
+    pillText.textContent = status.text || "Sẵn sàng";
+  }
+  if (topbarSync) {
+    topbarSync.textContent = status.text || "Sẵn sàng";
+  }
+  if (accountCtrl) {
+    accountCtrl.dataset.syncState = status.state || "idle";
+  }
+  if (feedback) {
+    feedback.textContent = isFirebaseConfigured()
+      ? `${status.text} · Dữ liệu đồng bộ qua Firebase Firestore`
+      : `${status.text} · Dán mã vào firebase-config.js để đồng bộ đa thiết bị`;
+  }
+}
+
+function getProfileInitials(name, fallbackCode) {
+  const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+  if (parts.length >= 2) {
+    return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  }
+  if (parts.length === 1 && parts[0].length >= 2) {
+    return parts[0].slice(0, 2).toUpperCase();
+  }
+  return fallbackCode || "P";
+}
+
+function updateActivePersonTopbar(profileId = getActiveProfileId()) {
+  const def = getProfileDefinition(profileId);
+  const name = getProfileName(profileId);
+  const avatarEl = document.getElementById("accountAvatar");
+  const labelEl = document.getElementById("accountLabel");
+
+  if (avatarEl) {
+    avatarEl.textContent = getProfileInitials(name, def.shortCode);
+    avatarEl.style.background = def.gradient;
+  }
+  if (labelEl) {
+    labelEl.textContent = name;
+  }
+}
+
+const cloudSync = createCloudSyncManager({
+  onStatusChange: updateSyncStatusUI,
+  onProfilesListUpdate: (cloudMap) => {
+    updateProfileSummariesFromCloud(cloudMap);
+    if (!document.getElementById("profileScreen").hidden) {
+      profileView.render();
+    }
+  },
+  onProfileSnapshot: async (profileId, cloudDoc) => {
+    if (profileId !== getActiveProfileId()) return;
+    hydrateActiveProfileFromCloud(profileId, cloudDoc);
+    updateActivePersonTopbar(profileId);
+    try {
+      const registry = await loadSubjectsRegistry();
+      appState.registry = registry;
+      appState.subjects = registry.subjects;
+    } catch {}
+    if (!document.getElementById("appShell").hidden) {
+      refreshAll();
+    }
+  }
+});
+
+setStateMutationHandler((profileId, patch) => {
+  cloudSync.writeProfilePatch(profileId, patch);
+});
+
+const profileView = createProfileViewController({
+  onSelectProfile: handleSelectProfile,
+  onRenameProfile: handleRenameProfile
+});
+
+async function handleRenameProfile(profileId, nextName) {
+  const cleanName = setCachedProfileName(profileId, nextName);
+  const res = await cloudSync.renameProfile(profileId, cleanName);
+  if (res.synced) {
+    showToast(`Đã đổi tên thành "${res.name}" và lưu lên Cloud.`);
+  } else {
+    showToast(`Đã đổi tên thành "${res.name}" (lưu cục bộ).`);
+  }
+  if (profileId === getActiveProfileId()) {
+    updateActivePersonTopbar(profileId);
+  }
+}
+
+async function handleSelectProfile(profileId) {
+  profileView.setLoadingProfile(profileId);
+  cloudSync.unsubscribeProfilesList();
+  setActiveProfile(profileId);
+
+  const cloudResult = await cloudSync.openProfile(profileId);
+  if (cloudResult.data) {
+    hydrateActiveProfileFromCloud(profileId, cloudResult.data);
+  }
+
+  try {
+    const registry = await loadSubjectsRegistry();
+    appState.registry = registry;
+    appState.subjects = registry.subjects;
+    if (registry.siteTitle) {
+      document.title = registry.siteTitle;
+    }
+  } catch (err) {
+    console.error(err);
+    showToast("Không thể tải danh sách môn học.");
+  }
+
+  appState.view = "home";
+  appState.currentSubject = null;
+  appState.currentBank = null;
+  appState.currentYearExams = [];
+  appState.filter = "all";
+  appState.bookmarkOnly = false;
+  appState.searchQuery = "";
+  appState.currentIndex = 0;
+  appState.chapterMode = getPreference("chapterMode", "single");
+  appState.pendingMultiMap.clear();
+  document.getElementById("searchInput").value = "";
+  const bookmarkBtn = document.getElementById("bookmarkFilter");
+  bookmarkBtn.classList.remove("active");
+  bookmarkBtn.setAttribute("aria-pressed", "false");
+  bookmarkBtn.textContent = "☆";
+
+  const shell = document.getElementById("appShell");
+  shell.classList.toggle("sidebar-collapsed", getPreference("sidebarCollapsed", "0") === "1");
+
+  updateActivePersonTopbar(profileId);
+  profileView.hide();
+  refreshAll();
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function switchToProfileSelector() {
+  if (!document.getElementById("examOverlay").hidden) {
+    examController.close();
+  }
+  document.getElementById("accountMenu").hidden = true;
+  document.getElementById("accountButton").setAttribute("aria-expanded", "false");
+  closeMobileMenu();
+  cloudSync.unsubscribeActiveProfile();
+  profileView.show();
+  cloudSync.subscribeProfilesList();
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
 
 let toastTimer = null;
 function showToast(message) {
@@ -362,6 +530,10 @@ function bindGlobalEvents() {
     updateThemeToggleUI();
   });
 
+  // Switch Person quick buttons (topbar + menu)
+  document.getElementById("switchPersonBtn").addEventListener("click", switchToProfileSelector);
+  document.getElementById("switchPersonMenuBtn").addEventListener("click", switchToProfileSelector);
+
   // Account / Storage Dropdown Menu (matches state-1.png at 1440px and 390px)
   const accountBtn = document.getElementById("accountButton");
   const accountMenu = document.getElementById("accountMenu");
@@ -638,6 +810,10 @@ function bindGlobalEvents() {
 
 async function init() {
   bindGlobalEvents();
+  updateSyncStatusUI(cloudSync.getStatus());
+  profileView.show();
+  cloudSync.subscribeProfilesList();
+
   try {
     const registry = await loadSubjectsRegistry();
     appState.registry = registry;
@@ -645,7 +821,6 @@ async function init() {
     if (registry.siteTitle) {
       document.title = registry.siteTitle;
     }
-    refreshAll();
   } catch (err) {
     console.error(err);
     document.getElementById("subjectCards").innerHTML = `

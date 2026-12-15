@@ -23,7 +23,20 @@
   <link rel="stylesheet" href="src/css/app.css">
 </head>
 <body>
-  <div class="app-shell med-shell home-layout" id="appShell">
+  <!-- Netflix-style Profile Selector (First Screen) -->
+  <section class="profile-screen" id="profileScreen" aria-labelledby="profileScreenTitle">
+    <div class="profile-screen-inner">
+      <div class="profile-brand">
+        <span class="profile-brand-mark">M+</span>
+        <span>MedQuiz Y khoa</span>
+      </div>
+      <h1 class="profile-screen-title" id="profileScreenTitle">Ai đang sử dụng?</h1>
+      <p class="profile-screen-hint" id="profileScreenHint">Chọn hồ sơ để đồng bộ tiến độ học tập của bạn.</p>
+      <div class="profile-grid" id="profileGrid" role="list"></div>
+    </div>
+  </section>
+
+  <div class="app-shell med-shell home-layout" id="appShell" hidden>
     <!-- Left Sidebar (visible when studying a subject) -->
     <aside class="sidebar" id="sidebar" aria-label="Điều hướng môn học và chương">
       <div class="brand med-brand home-link" id="sidebarHomeLink" role="link" tabindex="0" title="Về trang chủ MedQuiz">
@@ -108,21 +121,27 @@
           <button class="icon-btn" id="bookmarkFilter" type="button" title="Câu đã đánh dấu" aria-label="Lọc câu đã đánh dấu" aria-pressed="false">☆</button>
           <button class="icon-btn theme-toggle" id="themeToggle" type="button" title="Chuyển chế độ tối" aria-label="Chuyển chế độ tối" aria-pressed="false">☾</button>
 
-          <div class="account-control" id="accountControl" data-auth-state="signed-out" data-sync-state="">
-            <button class="account-button" id="accountButton" type="button" aria-expanded="false" aria-label="Đăng nhập">
-              <span class="account-avatar" id="accountAvatar">G</span>
-              <span class="account-copy">
-                <strong id="accountLabel">Đăng nhập</strong>
-                <small id="syncStatus">Đồng bộ online</small>
-              </span>
-            </button>
-            <div class="account-menu" id="accountMenu" hidden>
-              <button id="importSubjectBtn" type="button">Nạp thêm môn học (JSON)</button>
-              <button id="exportProgressBtn" type="button">Sao lưu tiến độ (.json)</button>
-              <button id="importProgressBtn" type="button">Khôi phục tiến độ (.json)</button>
-              <button id="goHomeMenuBtn" type="button">Về Thư viện môn học</button>
-              <p id="accountFeedback" class="account-feedback" role="status">Đồng bộ online · Tiến độ tự động lưu trên trình duyệt</p>
+          <div class="person-topbar" id="personTopbar">
+            <div class="account-control" id="accountControl" data-auth-state="signed-in" data-sync-state="">
+              <button class="account-button" id="accountButton" type="button" aria-expanded="false" aria-label="Tùy chọn hồ sơ và dữ liệu">
+                <span class="account-avatar person-avatar-badge" id="accountAvatar">P1</span>
+                <span class="account-copy">
+                  <strong id="accountLabel">Person 1</strong>
+                  <small id="syncStatus">Sẵn sàng</small>
+                </span>
+              </button>
+              <div class="account-menu" id="accountMenu" hidden>
+                <button id="switchPersonMenuBtn" type="button">Đổi Person</button>
+                <button id="importSubjectBtn" type="button">Nạp thêm môn học (JSON)</button>
+                <button id="exportProgressBtn" type="button">Sao lưu tiến độ (.json)</button>
+                <button id="importProgressBtn" type="button">Khôi phục tiến độ (.json)</button>
+                <button id="goHomeMenuBtn" type="button">Về Thư viện môn học</button>
+                <p id="accountFeedback" class="account-feedback" role="status">Dữ liệu được đồng bộ theo từng Person trên Cloud.</p>
+              </div>
             </div>
+            <button class="switch-person-btn" id="switchPersonBtn" type="button" title="Quay về màn hình chọn 4 Person">
+              Đổi Person
+            </button>
           </div>
         </div>
       </header>
@@ -371,6 +390,12 @@
 
   <div class="scrim" id="scrim"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Corner Cloud Sync Status Pill -->
+  <div class="cloud-sync-pill" id="cloudSyncPill" data-state="idle" role="status" aria-live="polite">
+    <span class="cloud-sync-dot" aria-hidden="true"></span>
+    <span id="cloudSyncText">Sẵn sàng</span>
+  </div>
 
   <script type="module" src="src/js/main.js"></script>
 </body>
