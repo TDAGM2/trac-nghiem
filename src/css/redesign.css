@@ -1,0 +1,410 @@
+/* ============================================================================
+   MEDQUIZ INNER UI REDESIGN — "CLINICAL SAGE & EMERALD" STUDIO THEME
+   Note: Scoped to inner workspace (#appShell, #examOverlay, #imageLightbox).
+         Netflix-style 4-person screen (#profileScreen) remains untouched.
+   ============================================================================ */
+
+:root {
+  --bg: #f4f6f3;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --ink: #122620;
+  --navy: #0e241e;
+  --navy2: #15352c;
+  --midnight-slate: #10241e;
+  --muted: #566e67;
+  --line: #dce5e0;
+  --blue: #0d7c66;
+  --blue-soft: #e6f5f0;
+  --cyan: #14b8a6;
+  --violet: #0f766e;
+  --green: #0d7c66;
+  --green-soft: #e4f7f1;
+  --red: #d14343;
+  --red-soft: #fdf0f0;
+  --amber: #c27803;
+  --amber-soft: #fef6e7;
+  --soft-canvas: #ebf0ec;
+  --soft-surface: #f7faf8;
+  --font-ui: "Plus Jakarta Sans", "Inter", "Segoe UI", Arial, sans-serif;
+  --ui-focus: #0d7c66;
+  --ui-radius-lg: 22px;
+  --ui-radius-md: 15px;
+  --ui-radius-sm: 11px;
+  --ui-border: rgba(18, 38, 32, 0.09);
+  --ui-shadow-sm: 0 2px 8px rgba(14, 36, 30, 0.04);
+  --ui-shadow-md: 0 10px 30px rgba(14, 36, 30, 0.06);
+  --ui-shadow-lg: 0 18px 46px rgba(14, 36, 30, 0.08);
+  --ui-surface: rgba(255, 255, 255, 0.94);
+  --ui-surface-muted: #f2f6f3;
+  --ui-text: #122620;
+  --ui-text-muted: #566e67;
+}
+
+html[data-theme="dark"] {
+  --bg: #0b1412;
+  --paper: #111e1b;
+  --surface: #152521;
+  --ink: #edf6f2;
+  --navy: #0c1714;
+  --navy2: #12241f;
+  --muted: #8fb0a5;
+  --line: #213731;
+  --blue: #2dd4bf;
+  --blue-soft: rgba(45, 212, 191, 0.14);
+  --green: #34d399;
+  --green-soft: rgba(52, 211, 153, 0.15);
+  --red: #f87171;
+  --red-soft: rgba(248, 113, 113, 0.15);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.15);
+  --ui-border: rgba(143, 176, 165, 0.16);
+  --ui-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+  --ui-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.34);
+  --ui-shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.45);
+  --ui-surface: rgba(17, 30, 27, 0.94);
+  --ui-surface-muted: #152622;
+  --ui-text: #edf6f2;
+  --ui-text-muted: #8fb0a5;
+}
+
+/* Soft ambient background without noisy neon blobs */
+.aurora-one {
+  background: radial-gradient(circle, rgba(13, 124, 102, 0.11) 0%, transparent 70%) !important;
+}
+
+.aurora-two {
+  background: radial-gradient(circle, rgba(217, 93, 57, 0.08) 0%, transparent 70%) !important;
+}
+
+/* ============ TOPBAR (CRISP FROSTED GLASS) ============ */
+.topbar {
+  background: rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 4px 20px rgba(14, 36, 30, 0.04);
+  backdrop-filter: blur(16px);
+  color: var(--ink);
+  min-height: 76px;
+  padding: 12px 24px;
+}
+
+html[data-theme="dark"] .topbar {
+  background: rgba(11, 20, 18, 0.88);
+  border-bottom-color: var(--line);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+  color: var(--ink);
+}
+
+.heading-brand {
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+
+#eyebrow {
+  color: var(--blue);
+}
+
+#eyebrow::after {
+  color: var(--blue);
+}
+
+#chapterTitle {
+  color: var(--muted);
+}
+
+.topbar .icon-btn {
+  background: var(--soft-surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.topbar .icon-btn:hover {
+  background: var(--blue-soft);
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+html[data-theme="dark"] .topbar .icon-btn {
+  background: #162622;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.search {
+  background: var(--soft-surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.search input {
+  color: var(--ink);
+}
+
+.search input::placeholder {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .search {
+  background: #152521;
+  border-color: var(--line);
+}
+
+.account-button {
+  background: var(--paper);
+  border-color: var(--line);
+  color: var(--ink);
+  box-shadow: var(--ui-shadow-sm);
+}
+
+.account-copy strong {
+  color: var(--ink);
+}
+
+.account-copy small {
+  color: var(--muted);
+}
+
+.switch-person-btn {
+  background: var(--blue-soft);
+  border-color: rgba(13, 124, 102, 0.24);
+  color: #095f4e;
+  font-weight: 700;
+}
+
+.switch-person-btn:hover {
+  background: #0d7c66;
+  border-color: #0d7c66;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .switch-person-btn {
+  background: rgba(45, 212, 191, 0.14);
+  border-color: rgba(45, 212, 191, 0.3);
+  color: #5eead4;
+}
+
+html[data-theme="dark"] .switch-person-btn:hover {
+  background: #0d7c66;
+  border-color: #2dd4bf;
+  color: #ffffff;
+}
+
+/* ============ SIDEBAR (BOTANICAL DEEP FOREST) ============ */
+.sidebar {
+  background: linear-gradient(180deg, #0d221c 0%, #102b24 55%, #0c1f1a 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 8px 0 28px rgba(10, 26, 22, 0.1);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #2dd4bf, #0d7c66);
+  box-shadow: 0 8px 20px rgba(13, 124, 102, 0.35);
+}
+
+.side-summary .progress > i {
+  background: linear-gradient(90deg, #2dd4bf, #34d399);
+}
+
+.sidebar-exam-link {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.16), rgba(13, 124, 102, 0.24));
+  border-color: rgba(45, 212, 191, 0.28);
+}
+
+.sidebar-exam-link:hover,
+.sidebar-exam-link.active {
+  background: linear-gradient(135deg, #0d7c66, #14967c);
+  border-color: rgba(255, 255, 255, 0.26);
+}
+
+.chapter-btn.active {
+  background: rgba(45, 212, 191, 0.18);
+  border-color: rgba(45, 212, 191, 0.38);
+}
+
+.chapter-btn.active .chapter-index {
+  background: #2dd4bf;
+  color: #0b1f1a;
+}
+
+/* ============ HOME LIBRARY & CULTIVATION PROGRESS ============ */
+.subject-strip {
+  background: var(--paper);
+  border: 1px solid var(--ui-border);
+  border-radius: 26px;
+  box-shadow: var(--ui-shadow-md);
+}
+
+.strip-head span {
+  color: var(--blue);
+}
+
+.live-badge {
+  background: var(--blue-soft);
+  color: #095f4e;
+  border-color: rgba(13, 124, 102, 0.22);
+}
+
+html[data-theme="dark"] .live-badge {
+  color: #5eead4;
+}
+
+.cultivation-progress {
+  background: linear-gradient(135deg, #f0f8f5 0%, #f8faf7 100%);
+  border: 1px solid #d4e6de;
+  border-radius: 20px;
+}
+
+html[data-theme="dark"] .cultivation-progress {
+  background: linear-gradient(135deg, #122621 0%, #101e1b 100%);
+  border-color: #213b34;
+}
+
+.cultivation-meter > i {
+  background: linear-gradient(90deg, #0d7c66, #2dd4bf, #f59e0b);
+}
+
+.subject-card {
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  box-shadow: var(--ui-shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.subject-card.active:hover {
+  transform: translateY(-3px);
+  border-color: var(--blue);
+  box-shadow: 0 14px 32px rgba(13, 124, 102, 0.14);
+}
+
+.subject-card.active b {
+  background: var(--blue-soft);
+  color: #095f4e;
+}
+
+html[data-theme="dark"] .subject-card.active b {
+  color: #5eead4;
+}
+
+/* ============ SUBJECT HERO PANEL (EDITORIAL DEEP EMERALD) ============ */
+.hero-panel {
+  background: linear-gradient(135deg, #0c352c 0%, #115849 55%, #177561 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 18px 44px rgba(12, 53, 44, 0.18);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .hero-panel {
+  background: linear-gradient(135deg, #0d2b24 0%, #124439 60%, #16594a 100%);
+}
+
+.hero-kicker {
+  color: #7ee8d4 !important;
+}
+
+.hero-copy h2 {
+  color: #ffffff;
+}
+
+.hero-copy h2 em {
+  background: linear-gradient(120deg, #86efac, #5eead4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-copy p {
+  color: rgba(235, 248, 244, 0.84);
+}
+
+.hero-stats .metric {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+}
+
+.hero-stats .metric span,
+.hero-stats .metric small {
+  color: rgba(230, 247, 241, 0.78);
+}
+
+.hero-stats .metric strong {
+  color: #ffffff;
+}
+
+/* ============ TOOLBAR, QUIZ CARD & OPTIONS ============ */
+.filter-tabs button.active,
+.segmented button.active {
+  background: #0d7c66;
+  color: #ffffff;
+  border-color: #0d7c66;
+}
+
+.quiz-card,
+.navigator,
+.exam-center {
+  border-radius: 22px;
+  border: 1px solid var(--ui-border);
+  box-shadow: var(--ui-shadow-md);
+}
+
+.pill {
+  background: var(--blue-soft);
+  color: #095f4e;
+}
+
+html[data-theme="dark"] .pill {
+  color: #5eead4;
+}
+
+.option {
+  border-radius: 14px;
+  border-color: var(--line);
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+  transform: translateX(3px);
+}
+
+.option-key {
+  border-radius: 10px;
+}
+
+button.primary,
+.exam-submit {
+  background: linear-gradient(135deg, #0d7c66, #0f967b);
+  border-color: #0d7c66;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(13, 124, 102, 0.24);
+}
+
+button.primary:hover,
+.exam-submit:hover {
+  background: linear-gradient(135deg, #095f4e, #0d7c66);
+}
+
+.question-grid button.current {
+  border-color: #0d7c66;
+  box-shadow: 0 0 0 2px rgba(13, 124, 102, 0.25);
+}
+
+/* ============ EXAM CENTER & OVERLAY ============ */
+.preset-card {
+  border-radius: 18px;
+  border-color: var(--line);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.preset-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--blue);
+  box-shadow: var(--ui-shadow-md);
+}
+
+.exam-header {
+  background: linear-gradient(135deg, #0c261f, #113a30);
+}
