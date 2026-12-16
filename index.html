@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17213D">
-  <title>MedQuiz - Hệ thống trắc nghiệm Y khoa</title>
+  <title>Quiz - Hệ thống trắc nghiệm Y khoa</title>
   <meta name="description" content="Hệ thống luyện trắc nghiệm Y khoa với lời giải ngay sau mỗi câu, đề luyện thi 80 câu và lưu tiến độ trên trình duyệt.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,8 +28,8 @@
   <section class="profile-screen" id="profileScreen" aria-labelledby="profileScreenTitle">
     <div class="profile-screen-inner">
       <div class="profile-brand">
-        <span class="profile-brand-mark">M+</span>
-        <span>MedQuiz Y khoa</span>
+        <span class="profile-brand-mark">Q</span>
+        <span>Quiz</span>
       </div>
       <h1 class="profile-screen-title" id="profileScreenTitle">Ai đang sử dụng?</h1>
       <p class="profile-screen-hint" id="profileScreenHint">Chọn hồ sơ để đồng bộ tiến độ học tập của bạn.</p>
@@ -41,10 +41,10 @@
   <div class="app-shell med-shell home-layout" id="appShell" hidden>
     <!-- Left Sidebar (visible when studying a subject) -->
     <aside class="sidebar" id="sidebar" aria-label="Điều hướng môn học và chương">
-      <div class="brand med-brand home-link" id="sidebarHomeLink" role="link" tabindex="0" title="Về trang chủ MedQuiz">
-        <div class="brand-mark">M+</div>
+      <div class="brand med-brand home-link" id="sidebarHomeLink" role="link" tabindex="0" title="Về trang chủ Quiz">
+        <div class="brand-mark">Q</div>
         <div>
-          <strong>MedQuiz</strong>
+          <strong>Quiz</strong>
           <span>Học Y có hệ thống</span>
         </div>
       </div>
@@ -61,7 +61,7 @@
       <div class="subject-picker" id="subjectPicker" hidden></div>
 
       <div class="side-summary">
-        <span id="progressLabel">MedQuiz</span>
+        <span id="progressLabel">Quiz</span>
         <strong id="overallText">Chọn môn để bắt đầu</strong>
         <div class="progress" aria-hidden="true">
           <i id="overallBar" style="width: 0%;"></i>
@@ -108,9 +108,9 @@
         <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Mở điều hướng">☰</button>
 
         <div class="heading">
-          <span class="heading-brand home-link" id="topbarHomeLink" role="link" tabindex="0" title="Về trang chủ MedQuiz">MedQuiz Y khoa</span>
+          <span class="heading-brand home-link" id="topbarHomeLink" role="link" tabindex="0" title="Về trang chủ Quiz">Quiz</span>
           <div class="heading-line">
-            <span id="eyebrow">TRANG CHỦ MEDQUIZ</span>
+            <span id="eyebrow">TRANG CHỦ QUIZ</span>
             <h1 id="chapterTitle">Thư viện môn học</h1>
           </div>
         </div>
@@ -183,21 +183,6 @@
           </div>
           <span class="live-badge" id="liveSubjectBadge">1 môn đang hoạt động</span>
         </div>
-
-        <section class="cultivation-progress" id="cultivationProgress" aria-labelledby="cultivationTitle">
-          <header>
-            <div>
-              <span>HÀNH TRÌNH TRI THỨC</span>
-              <h3 id="cultivationTitle">Khởi đầu • Hướng đến Luyện Khí</h3>
-            </div>
-            <strong id="cultivationTotal">0 <small>câu đã làm</small></strong>
-          </header>
-          <div class="cultivation-meter" id="cultivationMeter" role="progressbar" aria-label="Tiến trình hành trình tri thức" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-            <i id="cultivationBar" style="width: 0%;"></i>
-          </div>
-          <p id="cultivationHint">Còn <strong>500 câu</strong> để đạt <b>Luyện Khí</b> · mốc 500</p>
-          <div class="cultivation-realms" id="cultivationRealms"></div>
-        </section>
 
         <div class="subject-cards" id="subjectCards"></div>
       </section>
@@ -307,7 +292,7 @@
       </section>
 
       <footer id="appFooter">
-        <strong>MedQuiz</strong>
+        <strong>Quiz</strong>
         <span>Hệ thống trắc nghiệm Y khoa — Dữ liệu tách biệt trong thư mục data/</span>
       </footer>
     </main>

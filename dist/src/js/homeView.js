@@ -1,5 +1,5 @@
-// Home Library view: 13-stage Cultivation Progress + Subject Cards
-import { getSubjectAnswers, getTotalAnsweredCount } from "./state.js";
+// Home Library view: Subject Cards
+import { getSubjectAnswers } from "./state.js";
 
 const REALMS = [
   {
@@ -106,8 +106,6 @@ export function renderHomeLibrary(subjects, onSelectSubject) {
   const activeCount = subjects.filter((s) => s.status === "active").length;
   const badgeEl = document.getElementById("liveSubjectBadge");
   badgeEl.textContent = `${activeCount} môn đang hoạt động`;
-
-  renderCultivationProgress(subjects.map((s) => s.id));
 
   const container = document.getElementById("subjectCards");
   container.innerHTML = "";

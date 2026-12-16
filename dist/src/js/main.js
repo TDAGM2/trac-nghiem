@@ -408,10 +408,10 @@ function updateTopbarMeta() {
   const eyebrow = document.getElementById("eyebrow");
   const title = document.getElementById("chapterTitle");
   const brandEl = document.getElementById("topbarHomeLink");
-  brandEl.textContent = appState.registry?.brandName || "MedQuiz Y khoa";
+  brandEl.textContent = appState.registry?.brandName || "Quiz";
 
   if (appState.view === "home" || !appState.currentSubject) {
-    eyebrow.textContent = "TRANG CHỦ MEDQUIZ";
+    eyebrow.textContent = "TRANG CHỦ QUIZ";
     title.textContent = "Thư viện môn học";
     return;
   }
@@ -633,7 +633,7 @@ function bindGlobalEvents() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `medquiz-tien-do-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `quiz-tien-do-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
     accountMenu.hidden = true;

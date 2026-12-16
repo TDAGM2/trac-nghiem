@@ -30,7 +30,7 @@ export function renderSidebarSubjects(subjects, currentSubjectId, onSelectSubjec
   }
 
   const current = subjects.find((s) => s.id === currentSubjectId);
-  document.getElementById("subjectCurrentShort").textContent = current ? current.code : "M+";
+  document.getElementById("subjectCurrentShort").textContent = current ? current.code : "Q";
   document.getElementById("subjectCurrentName").textContent = current ? current.name : "Trang chủ";
 }
 
@@ -40,7 +40,7 @@ export function renderSidebarProgress(subject, bank) {
   const barEl = document.getElementById("overallBar");
 
   if (!subject || !bank) {
-    labelEl.textContent = "MedQuiz";
+    labelEl.textContent = "Quiz";
     textEl.textContent = "Chọn môn để bắt đầu";
     barEl.style.width = "0%";
     return;

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "siteTitle": "MedQuiz - Hệ thống trắc nghiệm Y khoa",
-  "brandName": "MedQuiz Y khoa",
+  "siteTitle": "Quiz - Hệ thống trắc nghiệm Y khoa",
+  "brandName": "Quiz",
   "subjects": [
     {
       "id": "hoa-sinh",
