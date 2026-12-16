@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="light">
+<html lang="vi" data-theme="light" data-ui-style="paper" data-font-size="md">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,6 +17,14 @@
         if (savedTheme === "dark" || savedTheme === "light") {
           document.documentElement.dataset.theme = savedTheme;
         }
+        var savedStyle = localStorage.getItem("medQuiz.uiStyle");
+        if (savedStyle === "paper" || savedStyle === "focus" || savedStyle === "gamified") {
+          document.documentElement.dataset.uiStyle = savedStyle;
+        }
+        var savedFontSize = localStorage.getItem("medQuiz.fontSize");
+        if (savedFontSize === "sm" || savedFontSize === "md" || savedFontSize === "lg") {
+          document.documentElement.dataset.fontSize = savedFontSize;
+        }
       } catch (e) {}
     })();
   </script>
@@ -26,6 +34,16 @@
 <body>
   <!-- Netflix-style Profile Selector (First Screen) -->
   <section class="profile-screen" id="profileScreen" aria-labelledby="profileScreenTitle">
+    <button class="profile-theme-btn" id="profileThemeBtn" type="button" title="Tùy chỉnh giao diện" aria-label="Tùy chỉnh giao diện" aria-expanded="false" aria-controls="themeCustomizerPopover">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+        <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+        <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+        <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+        <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+      </svg>
+      <span>Giao diện</span>
+    </button>
     <div class="profile-screen-inner">
       <div class="profile-brand">
         <span class="profile-brand-mark">Q</span>
@@ -121,6 +139,15 @@
             <input id="searchInput" type="search" placeholder="Tìm trong môn học…">
           </label>
           <button class="icon-btn" id="bookmarkFilter" type="button" title="Câu đã đánh dấu" aria-label="Lọc câu đã đánh dấu" aria-pressed="false">☆</button>
+          <button class="icon-btn theme-customizer-btn" id="themeCustomizerBtn" type="button" title="Tùy chỉnh giao diện" aria-label="Tùy chỉnh giao diện" aria-expanded="false" aria-controls="themeCustomizerPopover">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+              <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+              <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+              <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+            </svg>
+          </button>
           <button class="icon-btn theme-toggle" id="themeToggle" type="button" title="Chuyển chế độ tối" aria-label="Chuyển chế độ tối" aria-pressed="false">☾</button>
 
           <div class="person-topbar" id="personTopbar">
@@ -398,6 +425,65 @@
   <div class="cloud-sync-pill" id="cloudSyncPill" data-state="idle" role="status" aria-live="polite">
     <span class="cloud-sync-dot" aria-hidden="true"></span>
     <span id="cloudSyncText">Sẵn sàng</span>
+  </div>
+
+  <!-- Shared Theme Customizer Popover -->
+  <div class="theme-popover" id="themeCustomizerPopover" role="dialog" aria-label="Tùy chỉnh giao diện" hidden>
+    <div class="theme-popover-section">
+      <span class="theme-popover-label">Phong cách giao diện</span>
+      <div class="theme-style-list">
+        <button type="button" class="theme-style-card" data-select-style="paper">
+          <span class="theme-dots" aria-hidden="true">
+            <i style="background:#FAF8F5;border-color:#D6D3D1"></i>
+            <i style="background:#1E4D3B"></i>
+            <i style="background:#C2410C"></i>
+          </span>
+          <span class="theme-style-copy">
+            <strong>Warm Paper</strong>
+            <small>Giấy ấm học thuật</small>
+          </span>
+        </button>
+        <button type="button" class="theme-style-card" data-select-style="focus">
+          <span class="theme-dots" aria-hidden="true">
+            <i style="background:#09090B"></i>
+            <i style="background:#6366F1"></i>
+            <i style="background:#22D3EE"></i>
+          </span>
+          <span class="theme-style-copy">
+            <strong>Sleek Focus</strong>
+            <small>Tối giản hiện đại</small>
+          </span>
+        </button>
+        <button type="button" class="theme-style-card" data-select-style="gamified">
+          <span class="theme-dots" aria-hidden="true">
+            <i style="background:#F4F7FA;border-color:#CBD5E1"></i>
+            <i style="background:#0284C7"></i>
+            <i style="background:#F97316"></i>
+          </span>
+          <span class="theme-style-copy">
+            <strong>Gamified Study</strong>
+            <small>Năng động nút nổi 3D</small>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="theme-popover-section">
+      <span class="theme-popover-label">Chế độ màu</span>
+      <div class="theme-segmented" role="group" aria-label="Chọn chế độ sáng hoặc tối">
+        <button type="button" data-select-theme="light">☀ Sáng (Light)</button>
+        <button type="button" data-select-theme="dark">☾ Tối (Dark)</button>
+      </div>
+    </div>
+
+    <div class="theme-popover-section">
+      <span class="theme-popover-label">Cỡ chữ câu hỏi</span>
+      <div class="theme-segmented" role="group" aria-label="Chọn cỡ chữ câu hỏi">
+        <button type="button" data-select-fontsize="sm">Nhỏ</button>
+        <button type="button" data-select-fontsize="md">Vừa</button>
+        <button type="button" data-select-fontsize="lg">Lớn</button>
+      </div>
+    </div>
   </div>
 
   <script type="module" src="src/js/main.js"></script>

@@ -3,6 +3,8 @@ import { DELETE_FIELD_SENTINEL, getProfileDefinition, PROFILE_DEFINITIONS } from
 
 const KEYS = {
   theme: "medQuiz.theme",
+  uiStyle: "medQuiz.uiStyle",
+  fontSize: "medQuiz.fontSize",
   chapterMode: "medQuiz.chapterMode",
   examMode: "medQuiz.examMode",
   examFeedback: "medQuiz.examFeedback",
@@ -360,6 +362,42 @@ export function setTheme(theme) {
   document.documentElement.dataset.theme = next;
   try {
     localStorage.setItem(KEYS.theme, next);
+  } catch {}
+  return next;
+}
+
+export function getUiStyle() {
+  try {
+    const val = localStorage.getItem(KEYS.uiStyle);
+    return val === "focus" || val === "gamified" ? val : "paper";
+  } catch {
+    return "paper";
+  }
+}
+
+export function setUiStyle(style) {
+  const next = style === "focus" || style === "gamified" ? style : "paper";
+  document.documentElement.dataset.uiStyle = next;
+  try {
+    localStorage.setItem(KEYS.uiStyle, next);
+  } catch {}
+  return next;
+}
+
+export function getFontSize() {
+  try {
+    const val = localStorage.getItem(KEYS.fontSize);
+    return val === "sm" || val === "lg" ? val : "md";
+  } catch {
+    return "md";
+  }
+}
+
+export function setFontSize(size) {
+  const next = size === "sm" || size === "lg" ? size : "md";
+  document.documentElement.dataset.fontSize = next;
+  try {
+    localStorage.setItem(KEYS.fontSize, next);
   } catch {}
   return next;
 }

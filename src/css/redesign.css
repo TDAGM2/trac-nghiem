@@ -995,3 +995,363 @@ button.ghost:hover {
     font-size: 12.5px;
   }
 }
+
+/* ============================================================================
+   QUESTION FONT SIZE CUSTOMIZER (--question-font-size)
+   ============================================================================ */
+:root {
+  --question-font-size: 17.5px;
+}
+
+html[data-font-size="sm"] {
+  --question-font-size: 15.5px;
+}
+
+html[data-font-size="md"] {
+  --question-font-size: 17.5px;
+}
+
+html[data-font-size="lg"] {
+  --question-font-size: 20px;
+}
+
+#questionText,
+.continuous-q-title,
+#examQuestionText {
+  font-size: var(--question-font-size);
+}
+
+/* ============================================================================
+   THEME CUSTOMIZER TRIGGER & POPOVER
+   ============================================================================ */
+.profile-theme-btn {
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(24, 24, 27, 0.78);
+  backdrop-filter: blur(10px);
+  color: #F4F4F5;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.profile-theme-btn:hover {
+  background: rgba(39, 39, 42, 0.92);
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+.theme-popover {
+  position: fixed;
+  top: 66px;
+  right: 18px;
+  z-index: 140;
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--ui-radius-lg);
+  box-shadow: var(--ui-shadow-lg);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.theme-popover-section {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.theme-popover-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.theme-style-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.theme-style-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 11px;
+  border-radius: var(--ui-radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-sub);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.theme-style-card:hover {
+  border-color: var(--blue);
+}
+
+.theme-style-card.active {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+}
+
+.theme-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex: 0 0 auto;
+}
+
+.theme-dots i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  display: block;
+}
+
+.theme-style-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.theme-style-copy strong {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.theme-style-copy small {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.theme-segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 5px;
+  padding: 4px;
+  border-radius: var(--ui-radius-sm);
+  background: var(--surface-sub);
+  border: 1px solid var(--line);
+}
+
+.theme-segmented button {
+  border: 0;
+  border-radius: 7px;
+  padding: 6px 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-segmented button.active {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--ui-shadow-sm);
+}
+
+/* ============================================================================
+   STYLE 2: SLEEK DARK FOCUS (LINEAR / VERCEL INSPIRED)
+   ============================================================================ */
+html[data-ui-style="focus"][data-theme="dark"] {
+  --bg: #09090B;
+  --surface-sub: #111114;
+  --paper: #18181B;
+  --surface: #18181B;
+  --ink: #FAFAFA;
+  --navy: #09090B;
+  --navy2: #111114;
+  --muted: #A1A1AA;
+  --line: rgba(255, 255, 255, 0.09);
+  --blue: #6366F1;
+  --blue-hover: #4F46E5;
+  --blue-soft: rgba(99, 102, 241, 0.14);
+  --accent-warm: #22D3EE;
+  --accent-warm-soft: rgba(34, 211, 238, 0.12);
+  --soft-canvas: #111114;
+  --soft-surface: #1E1E24;
+  --ui-focus: #6366F1;
+  --ui-radius-lg: 10px;
+  --ui-radius-md: 9px;
+  --ui-radius-sm: 8px;
+  --ui-border: rgba(255, 255, 255, 0.09);
+  --ui-surface: rgba(9, 9, 11, 0.84);
+  --ui-surface-muted: #18181B;
+}
+
+html[data-ui-style="focus"][data-theme="light"] {
+  --bg: #F8FAFC;
+  --surface-sub: #F1F5F9;
+  --paper: #FFFFFF;
+  --surface: #FFFFFF;
+  --ink: #0F172A;
+  --navy: #0F172A;
+  --navy2: #1E293B;
+  --muted: #64748B;
+  --line: #E2E8F0;
+  --blue: #4F46E5;
+  --blue-hover: #4338CA;
+  --blue-soft: rgba(79, 70, 229, 0.09);
+  --accent-warm: #0891B2;
+  --accent-warm-soft: rgba(8, 145, 178, 0.1);
+  --soft-canvas: #F1F5F9;
+  --soft-surface: #F8FAFC;
+  --ui-focus: #4F46E5;
+  --ui-radius-lg: 10px;
+  --ui-radius-md: 9px;
+  --ui-radius-sm: 8px;
+  --ui-border: #E2E8F0;
+  --ui-surface: rgba(248, 250, 252, 0.86);
+  --ui-surface-muted: #F1F5F9;
+}
+
+html[data-ui-style="focus"] .home-dash-bar > i,
+html[data-ui-style="focus"] .side-summary .progress > i,
+html[data-ui-style="focus"] .exam-progress i > b {
+  background: linear-gradient(90deg, #6366F1, #22D3EE);
+}
+
+html[data-ui-style="focus"] .option:hover:not(:disabled),
+html[data-ui-style="focus"] .option.selected {
+  box-shadow: 0 0 0 1px var(--blue), 0 0 16px rgba(99, 102, 241, 0.16);
+}
+
+html[data-ui-style="focus"] .topbar,
+html[data-ui-style="focus"] .exam-header {
+  backdrop-filter: blur(14px);
+}
+
+html[data-ui-style="focus"][data-theme="dark"] button.primary,
+html[data-ui-style="focus"][data-theme="dark"] .exam-submit,
+html[data-ui-style="focus"][data-theme="dark"] .filter-tabs button.active,
+html[data-ui-style="focus"][data-theme="dark"] .segmented button.active,
+html[data-ui-style="focus"][data-theme="dark"] .chapter-btn.active .chapter-index,
+html[data-ui-style="focus"][data-theme="dark"] .brand-mark,
+html[data-ui-style="focus"][data-theme="dark"] .switch-person-btn:hover {
+  color: #FFFFFF;
+}
+
+/* ============================================================================
+   STYLE 3: GAMIFIED STUDY (DUOLINGO CLEAN — TACTILE 3D BUTTONS)
+   ============================================================================ */
+html[data-ui-style="gamified"][data-theme="light"] {
+  --bg: #F4F7FA;
+  --surface-sub: #EBF1F6;
+  --paper: #FFFFFF;
+  --surface: #FFFFFF;
+  --ink: #1E293B;
+  --navy: #1E293B;
+  --navy2: #334155;
+  --muted: #64748B;
+  --line: #DCE4EC;
+  --blue: #0284C7;
+  --blue-hover: #0369A1;
+  --blue-soft: rgba(2, 132, 199, 0.1);
+  --accent-warm: #F97316;
+  --accent-warm-soft: rgba(249, 115, 22, 0.12);
+  --soft-canvas: #EBF1F6;
+  --soft-surface: #F4F7FA;
+  --ui-focus: #0284C7;
+  --ui-radius-lg: 16px;
+  --ui-radius-md: 14px;
+  --ui-radius-sm: 12px;
+  --ui-border: #DCE4EC;
+  --ui-surface: rgba(244, 247, 250, 0.92);
+  --ui-surface-muted: #EBF1F6;
+}
+
+html[data-ui-style="gamified"][data-theme="dark"] {
+  --bg: #0F172A;
+  --surface-sub: #162033;
+  --paper: #1E293B;
+  --surface: #1E293B;
+  --ink: #F8FAFC;
+  --navy: #0F172A;
+  --navy2: #1E293B;
+  --muted: #94A3B8;
+  --line: #334155;
+  --blue: #38BDF8;
+  --blue-hover: #0EA5E9;
+  --blue-soft: rgba(56, 189, 248, 0.14);
+  --accent-warm: #FB923C;
+  --accent-warm-soft: rgba(251, 146, 60, 0.15);
+  --soft-canvas: #162033;
+  --soft-surface: #253349;
+  --ui-focus: #38BDF8;
+  --ui-radius-lg: 16px;
+  --ui-radius-md: 14px;
+  --ui-radius-sm: 12px;
+  --ui-border: #334155;
+  --ui-surface: rgba(15, 23, 42, 0.92);
+  --ui-surface-muted: #253349;
+}
+
+html[data-ui-style="gamified"] .option,
+html[data-ui-style="gamified"] .subject-card.active,
+html[data-ui-style="gamified"] button.primary,
+html[data-ui-style="gamified"] button.secondary,
+html[data-ui-style="gamified"] .exam-submit,
+html[data-ui-style="gamified"] .switch-person-btn {
+  border-width: 1.5px;
+  border-bottom-width: 4px;
+}
+
+html[data-ui-style="gamified"] .option:active:not(:disabled),
+html[data-ui-style="gamified"] .subject-card.active:active,
+html[data-ui-style="gamified"] button.primary:active,
+html[data-ui-style="gamified"] button.secondary:active,
+html[data-ui-style="gamified"] .exam-submit:active,
+html[data-ui-style="gamified"] .switch-person-btn:active {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+html[data-ui-style="gamified"] .home-dash-bar,
+html[data-ui-style="gamified"] .side-summary .progress,
+html[data-ui-style="gamified"] .exam-progress i {
+  height: 10px;
+}
+
+html[data-ui-style="gamified"] .home-dash-bar > i,
+html[data-ui-style="gamified"] .side-summary .progress > i,
+html[data-ui-style="gamified"] .exam-progress i > b {
+  background: linear-gradient(90deg, var(--blue), var(--accent-warm));
+}
+
+html[data-ui-style="gamified"] .home-stat-chip {
+  border-radius: 999px;
+  padding: 10px 16px;
+  align-items: center;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .theme-popover {
+    right: 12px;
+    top: 60px;
+  }
+}

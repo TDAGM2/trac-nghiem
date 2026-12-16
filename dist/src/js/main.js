@@ -25,21 +25,25 @@ import {
   clearSubjectProgress,
   exportAllProgress,
   getActiveProfileId,
+  getFontSize,
   getLastChapter,
   getPreference,
   getPresetStore,
   getProfileName,
   getTheme,
+  getUiStyle,
   getYearExamStore,
   hydrateActiveProfileFromCloud,
   importAllProgress,
   mergeCloudAndBuildLocalBackfillPatch,
   setActiveProfile,
   setCachedProfileName,
+  setFontSize,
   setLastChapter,
   setPreference,
   setStateMutationHandler,
   setTheme,
+  setUiStyle,
   updateProfileSummariesFromCloud
 } from "./state.js";
 
@@ -535,6 +539,32 @@ function updateThemeToggleUI() {
   btn.title = dark ? "Chuyển chế độ sáng" : "Chuyển chế độ tối";
   btn.setAttribute("aria-label", btn.title);
   btn.setAttribute("aria-pressed", String(dark));
+  updateThemeCustomizerUI();
+}
+
+function updateThemeCustomizerUI() {
+  const style = getUiStyle();
+  const theme = getTheme();
+  const fontSize = getFontSize();
+  document.documentElement.dataset.uiStyle = style;
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.dataset.fontSize = fontSize;
+
+  document.querySelectorAll("[data-select-style]").forEach((btn) => {
+    const active = btn.dataset.selectStyle === style;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+  document.querySelectorAll("[data-select-theme]").forEach((btn) => {
+    const active = btn.dataset.selectTheme === theme;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+  document.querySelectorAll("[data-select-fontsize]").forEach((btn) => {
+    const active = btn.dataset.selectFontsize === fontSize;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
 }
 
 function bindGlobalEvents() {
@@ -554,12 +584,69 @@ function bindGlobalEvents() {
     });
   }
 
-  // Theme toggle
+  // Theme toggle & Theme Customizer Popover
   updateThemeToggleUI();
   document.getElementById("themeToggle").addEventListener("click", () => {
     setTheme(getTheme() === "dark" ? "light" : "dark");
     updateThemeToggleUI();
   });
+
+  const themePopover = document.getElementById("themeCustomizerPopover");
+  const customizerTriggers = [
+    document.getElementById("themeCustomizerBtn"),
+    document.getElementById("profileThemeBtn")
+  ].filter(Boolean);
+
+  function setCustomizerOpen(open) {
+    if (!themePopover) return;
+    themePopover.hidden = !open;
+    for (const tr of customizerTriggers) {
+      tr.setAttribute("aria-expanded", String(open));
+    }
+  }
+
+  for (const tr of customizerTriggers) {
+    tr.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setCustomizerOpen(themePopover.hidden);
+    });
+  }
+
+  if (themePopover) {
+    themePopover.addEventListener("click", (e) => {
+      const styleBtn = e.target.closest("[data-select-style]");
+      if (styleBtn) {
+        const nextStyle = styleBtn.dataset.selectStyle;
+        setUiStyle(nextStyle);
+        // Suggest each style's signature mode when switching style
+        const suggestedTheme = nextStyle === "focus" ? "dark" : "light";
+        setTheme(suggestedTheme);
+        updateThemeToggleUI();
+        return;
+      }
+      const themeBtn = e.target.closest("[data-select-theme]");
+      if (themeBtn) {
+        setTheme(themeBtn.dataset.selectTheme);
+        updateThemeToggleUI();
+        return;
+      }
+      const fontBtn = e.target.closest("[data-select-fontsize]");
+      if (fontBtn) {
+        setFontSize(fontBtn.dataset.selectFontsize);
+        updateThemeCustomizerUI();
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (
+        !themePopover.hidden &&
+        !themePopover.contains(e.target) &&
+        !customizerTriggers.some((tr) => tr.contains(e.target))
+      ) {
+        setCustomizerOpen(false);
+      }
+    });
+  }
 
   // Switch Person quick buttons (topbar + menu)
   document.getElementById("switchPersonBtn").addEventListener("click", switchToProfileSelector);
@@ -817,6 +904,8 @@ function bindGlobalEvents() {
     if (e.key === "Escape") {
       if (!document.getElementById("imageLightbox").hidden) {
         closeLightbox();
+      } else if (themePopover && !themePopover.hidden) {
+        setCustomizerOpen(false);
       } else if (!accountMenu.hidden) {
         accountMenu.hidden = true;
         accountBtn.setAttribute("aria-expanded", "false");
