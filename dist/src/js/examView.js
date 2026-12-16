@@ -199,11 +199,54 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
   let displayMode = getPreference("examMode", "single");
   let feedbackMode = getPreference("examFeedback", "exam");
   let reviewWrongOnly = false;
+  let timerId = null;
+  let remainingSeconds = 0;
   const pendingMulti = new Map();
 
   const overlay = document.getElementById("examOverlay");
   const bodyEl = document.getElementById("examBody");
   const resultsEl = document.getElementById("examResults");
+  const timerEl = document.getElementById("examTimer");
+  const confirmModal = document.getElementById("examConfirmModal");
+
+  function stopTimer() {
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+    }
+  }
+
+  function updateTimerDisplay() {
+    if (!timerEl) return;
+    if (!session || session.submitted) {
+      timerEl.hidden = true;
+      return;
+    }
+    timerEl.hidden = false;
+    const mins = Math.floor(Math.max(0, remainingSeconds) / 60);
+    const secs = Math.max(0, remainingSeconds) % 60;
+    timerEl.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    timerEl.dataset.warning = remainingSeconds <= 300 ? "true" : "false";
+  }
+
+  function startTimer(totalQuestions) {
+    stopTimer();
+    remainingSeconds = Math.max(10, Math.round(totalQuestions * 0.75)) * 60;
+    updateTimerDisplay();
+    timerId = setInterval(() => {
+      if (!session || session.submitted) {
+        stopTimer();
+        return;
+      }
+      remainingSeconds -= 1;
+      updateTimerDisplay();
+      if (remainingSeconds <= 0) {
+        stopTimer();
+        onShowToast("Hết thời gian làm bài!");
+        confirmSubmitExam();
+      }
+    }, 1000);
+  }
 
   function persist() {
     if (!session) return;
@@ -247,13 +290,18 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     bindStaticControls();
 
     if (session.submitted) {
+      stopTimer();
+      updateTimerDisplay();
       renderResults();
     } else {
+      startTimer(session.questions.length);
       renderSession();
     }
   }
 
   function close() {
+    stopTimer();
+    if (confirmModal) confirmModal.hidden = true;
     overlay.hidden = true;
     document.body.style.overflow = "";
     session = null;
@@ -288,6 +336,25 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     });
 
     document.getElementById("submitExamBtn").onclick = () => submitExam();
+
+    const cancelConfirm = document.getElementById("examConfirmCancelBtn");
+    const okConfirm = document.getElementById("examConfirmOkBtn");
+    if (cancelConfirm) {
+      cancelConfirm.onclick = () => {
+        if (confirmModal) confirmModal.hidden = true;
+      };
+    }
+    if (okConfirm) {
+      okConfirm.onclick = () => {
+        if (confirmModal) confirmModal.hidden = true;
+        confirmSubmitExam();
+      };
+    }
+    if (confirmModal) {
+      confirmModal.onclick = (e) => {
+        if (e.target === confirmModal) confirmModal.hidden = true;
+      };
+    }
   }
 
   function setAnswer(question, selectedKeys) {
@@ -573,12 +640,24 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     if (!session) return;
     const total = session.questions.length;
     const answered = Object.keys(session.answers).length;
-    if (answered < total) {
-      const ok = window.confirm(
-        `Bạn mới trả lời ${answered}/${total} câu. Bạn có chắc muốn nộp bài ngay bây giờ không?`
-      );
-      if (!ok) return;
+    if (confirmModal) {
+      const desc = document.getElementById("examConfirmDesc");
+      if (desc) {
+        desc.textContent =
+          answered < total
+            ? `Bạn mới trả lời ${answered}/${total} câu (còn ${total - answered} câu chưa làm). Bạn có chắc chắn muốn nộp bài?`
+            : `Bạn đã hoàn thành toàn bộ ${total}/${total} câu. Nộp bài để xem điểm và lời giải chi tiết?`;
+      }
+      confirmModal.hidden = false;
+      return;
     }
+    confirmSubmitExam();
+  }
+
+  function confirmSubmitExam() {
+    if (!session) return;
+    stopTimer();
+    const total = session.questions.length;
 
     let correctCount = 0;
     let totalScored = 0;
@@ -596,6 +675,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     session.totalScored = totalScored || total;
     session.score10 = totalScored ? ((correctCount / totalScored) * 10).toFixed(2) : "0.00";
     persist();
+    updateTimerDisplay();
     onShowToast(`Đã nộp bài: ${session.score10}/10 điểm`);
     renderResults();
   }
@@ -802,6 +882,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     session.score10 = null;
     currentIdx = 0;
     pendingMulti.clear();
+    startTimer(session.questions.length);
     renderSession();
   }
 

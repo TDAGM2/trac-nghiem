@@ -835,6 +835,18 @@ function bindGlobalEvents() {
       document.getElementById("nextBtn")?.click();
     } else if (e.key === "ArrowLeft") {
       document.getElementById("prevBtn")?.click();
+    } else if (!e.ctrlKey && !e.metaKey && !e.altKey) {
+      const k = e.key.toLowerCase();
+      if (k === "f") {
+        document.getElementById("bookmarkBtn")?.click();
+      } else if (["1", "2", "3", "4"].includes(k)) {
+        const opts = document.querySelectorAll("#options .option");
+        opts[Number(k) - 1]?.click();
+      } else if (["a", "b", "c", "d"].includes(k)) {
+        const idx = k.charCodeAt(0) - 97;
+        const opts = document.querySelectorAll("#options .option");
+        opts[idx]?.click();
+      }
     }
   });
 }

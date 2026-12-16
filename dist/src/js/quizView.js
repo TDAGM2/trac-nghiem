@@ -222,14 +222,24 @@ export function renderQuizView(ctx) {
   }
 
   const bookmarkBtn = document.getElementById("bookmarkBtn");
-  bookmarkBtn.textContent = isStarred ? "★" : "☆";
-  bookmarkBtn.classList.toggle("active", isStarred);
-  bookmarkBtn.setAttribute("aria-pressed", String(isStarred));
-  bookmarkBtn.onclick = () => {
+  const stickyBookmarkBtn = document.getElementById("stickyBookmarkBtn");
+  const handleToggleBookmark = () => {
     const res = toggleBookmark(subject.id, question.id);
     onShowToast(res.added ? "Đã đánh dấu sao câu hỏi" : "Đã bỏ đánh dấu sao");
     onBookmarkChanged();
   };
+
+  bookmarkBtn.textContent = isStarred ? "★" : "☆";
+  bookmarkBtn.classList.toggle("active", isStarred);
+  bookmarkBtn.setAttribute("aria-pressed", String(isStarred));
+  bookmarkBtn.onclick = handleToggleBookmark;
+
+  if (stickyBookmarkBtn) {
+    stickyBookmarkBtn.textContent = isStarred ? "★ Đã đánh dấu" : "☆ Đánh dấu";
+    stickyBookmarkBtn.classList.toggle("active", isStarred);
+    stickyBookmarkBtn.setAttribute("aria-pressed", String(isStarred));
+    stickyBookmarkBtn.onclick = handleToggleBookmark;
+  }
 
   document.getElementById("questionText").textContent = question.question;
   renderImagesInto(document.getElementById("questionImages"), question.images, onZoomImage);

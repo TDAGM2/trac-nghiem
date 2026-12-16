@@ -9,7 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap&subset=vietnamese">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap&subset=vietnamese">
   <script>
     (function () {
       try {
@@ -184,6 +184,8 @@
           <span class="live-badge" id="liveSubjectBadge">1 môn đang hoạt động</span>
         </div>
 
+        <div class="home-dashboard" id="homeDashboard"></div>
+
         <div class="subject-cards" id="subjectCards"></div>
       </section>
 
@@ -239,6 +241,7 @@
             </div>
             <div class="nav-actions">
               <button class="secondary" id="prevBtn" type="button">Câu trước</button>
+              <button class="secondary nav-flag-btn" id="stickyBookmarkBtn" type="button" aria-pressed="false" title="Đánh dấu câu này (F)">☆ Đánh dấu</button>
               <button class="primary" id="nextBtn" type="button">Câu tiếp</button>
             </div>
           </div>
@@ -321,6 +324,7 @@
               <button type="button" data-mode="continuous"><strong>Liên tục</strong></button>
             </div>
           </div>
+          <div class="exam-timer" id="examTimer" aria-live="off" title="Thời gian còn lại">60:00</div>
           <strong class="exam-answered-count" id="examAnswered">0/80 đã trả lời</strong>
           <button class="exam-close-btn" id="closeExamBtn" type="button">Thoát</button>
         </div>
@@ -362,6 +366,18 @@
       </div>
 
       <div class="exam-results" id="examResults" hidden></div>
+
+      <!-- Submit Exam Confirmation Modal -->
+      <div class="exam-confirm-modal" id="examConfirmModal" hidden role="dialog" aria-modal="true" aria-labelledby="examConfirmTitle">
+        <div class="exam-confirm-card">
+          <h3 id="examConfirmTitle">Xác nhận nộp bài?</h3>
+          <p id="examConfirmDesc">Bạn đã trả lời 0/80 câu.</p>
+          <div class="exam-confirm-actions">
+            <button type="button" class="secondary" id="examConfirmCancelBtn">Tiếp tục làm</button>
+            <button type="button" class="primary" id="examConfirmOkBtn">Nộp bài ngay</button>
+          </div>
+        </div>
+      </div>
     </section>
   </div>
 

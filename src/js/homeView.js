@@ -102,10 +102,76 @@ export function renderCultivationProgress(subjectIds) {
   }).join("");
 }
 
+export function renderHomeDashboard(subjects) {
+  const dashEl = document.getElementById("homeDashboard");
+  if (!dashEl) return;
+
+  const activeSubjects = subjects.filter((s) => s.status === "active");
+  let totalAnswered = 0;
+  let scoredAnswered = 0;
+  let correctCount = 0;
+  let wrongCount = 0;
+
+  for (const subj of activeSubjects) {
+    const answers = getSubjectAnswers(subj.id);
+    for (const rec of Object.values(answers)) {
+      if (!rec) continue;
+      totalAnswered += 1;
+      if (!rec.unscored) {
+        scoredAnswered += 1;
+        if (rec.correct) correctCount += 1;
+        else wrongCount += 1;
+      }
+    }
+  }
+
+  const accuracy = scoredAnswered ? Math.round((correctCount / scoredAnswered) * 100) : 0;
+  // Estimate total active questions from subtitle if available (e.g. "2.132 câu • ...")
+  let totalAvailable = 0;
+  for (const subj of activeSubjects) {
+    const match = String(subj.subtitle || "").match(/([\d.]+)\s*câu/i);
+    if (match) {
+      totalAvailable += Number(match[1].replace(/\./g, "")) || 0;
+    }
+  }
+  const progressPct = totalAvailable
+    ? Math.min(100, Math.round((totalAnswered / totalAvailable) * 100))
+    : 0;
+
+  dashEl.innerHTML = `
+    <div class="home-dash-top">
+      <div class="home-dash-copy">
+        <span>TỔNG QUAN ÔN TẬP</span>
+        <strong>${fmtNum(totalAnswered)} câu đã hoàn thành${totalAvailable ? ` / ${fmtNum(totalAvailable)} câu` : ""}</strong>
+      </div>
+      <span class="home-dash-pct">${progressPct}%</span>
+    </div>
+    <div class="home-dash-bar" role="progressbar" aria-label="Tiến độ tổng quan" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progressPct}">
+      <i style="width: ${progressPct}%;"></i>
+    </div>
+    <div class="home-dash-stats">
+      <div class="home-stat-chip">
+        <span>Đã làm</span>
+        <strong>${fmtNum(totalAnswered)}</strong>
+      </div>
+      <div class="home-stat-chip is-success">
+        <span>Tỷ lệ đúng</span>
+        <strong>${scoredAnswered ? `${accuracy}%` : "—"}</strong>
+      </div>
+      <div class="home-stat-chip is-danger">
+        <span>Cần ôn lại (sai)</span>
+        <strong>${fmtNum(wrongCount)}</strong>
+      </div>
+    </div>
+  `;
+}
+
 export function renderHomeLibrary(subjects, onSelectSubject) {
   const activeCount = subjects.filter((s) => s.status === "active").length;
   const badgeEl = document.getElementById("liveSubjectBadge");
   badgeEl.textContent = `${activeCount} môn đang hoạt động`;
+
+  renderHomeDashboard(subjects);
 
   const container = document.getElementById("subjectCards");
   container.innerHTML = "";
