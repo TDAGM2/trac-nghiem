@@ -1355,3 +1355,22 @@ html[data-ui-style="gamified"] .home-stat-chip {
     top: 60px;
   }
 }
+
+.topbar .theme-customizer-btn {
+  width: auto;
+  padding: 0 12px;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .topbar .theme-customizer-btn {
+    padding: 0;
+    width: 36px;
+  }
+  .topbar .theme-customizer-btn span {
+    display: none;
+  }
+}
