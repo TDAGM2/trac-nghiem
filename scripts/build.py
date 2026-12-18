@@ -22,6 +22,11 @@ def main():
                 parsed = json.load(f)
             q_count = len(parsed.get("questions", []))
             print(f"[OK] {subj['name']}: {q_count} questions ({subj['dataFile']})")
+        if subj.get("status") == "active" and subj.get("supplementalFile"):
+            s_path = os.path.join(ROOT, subj["supplementalFile"])
+            with open(s_path, "r", encoding="utf-8") as f:
+                sparsed = json.load(f)
+            print(f"[OK] {subj['name']} supplemental: {len(sparsed.get('questions', []))} questions ({subj['supplementalFile']})")
         if subj.get("status") == "active" and subj.get("yearExamsFile"):
             y_path = os.path.join(ROOT, subj["yearExamsFile"])
             with open(y_path, "r", encoding="utf-8") as f:

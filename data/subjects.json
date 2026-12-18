@@ -7,11 +7,12 @@
       "id": "hoa-sinh",
       "code": "HS",
       "name": "Hóa sinh",
-      "subtitle": "2.132 câu • PNT + YDS R281",
-      "kicker": "NGÂN HÀNG HÓA SINH • 34 CHƯƠNG",
+      "subtitle": "2.132 câu chính • 1.002 câu bổ sung",
+      "kicker": "NGÂN HÀNG HÓA SINH • 34 CHƯƠNG CHÍNH + 18 CHƯƠNG BỔ SUNG",
       "color": "cyan",
       "status": "active",
       "dataFile": "data/hoa-sinh/questions.json",
+      "supplementalFile": "data/hoa-sinh/supplemental.json",
       "yearExamsFile": "data/hoa-sinh/biochemistry-year-exams.json",
       "examConfig": {
         "enabled": true,
@@ -22,144 +23,21 @@
       }
     },
     {
-      "id": "gp2",
-      "code": "GP2",
-      "name": "GP2",
-      "subtitle": "3.072 câu • PNT + YDS",
-      "kicker": "NGÂN HÀNG GP2",
-      "color": "violet",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "thuc-tap-gp2",
-      "code": "TGP",
-      "name": "Thực tập GP2",
-      "subtitle": "1.616 Atlas • Image Occlusion",
-      "kicker": "THỰC TẬP GP2",
-      "color": "green",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "vi-sinh",
-      "code": "VS",
-      "name": "Vi sinh",
-      "subtitle": "1.618 câu • 17 bài",
-      "kicker": "NGÂN HÀNG VI SINH",
-      "color": "green",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "tacn",
-      "code": "TA",
-      "name": "TACN",
-      "subtitle": "1.012 từ • 15 Unit",
-      "kicker": "TIẾNG ANH CHUYÊN NGÀNH",
-      "color": "violet",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "ddcb",
-      "code": "ĐD",
-      "name": "ĐDCB",
-      "subtitle": "91 câu • 6 bài",
-      "kicker": "ĐIỀU DƯỠNG CƠ BẢN",
-      "color": "blue",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "thuc-tap-vi-sinh",
-      "code": "TT",
-      "name": "Thực tập vi sinh",
-      "subtitle": "1.000 câu • 5 bài",
-      "kicker": "THỰC TẬP VI SINH",
-      "color": "cyan",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "mien-dich",
-      "code": "MD",
-      "name": "Miễn dịch",
-      "subtitle": "1.495 câu • 11 chương",
-      "kicker": "NGÂN HÀNG MIỄN DỊCH",
-      "color": "cyan",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
       "id": "hsls-shpt",
       "code": "HL",
       "name": "HSLS–SHPT",
       "subtitle": "2.060 câu • HSLS + SHPT",
-      "kicker": "NGÂN HÀNG HSLS–SHPT",
+      "kicker": "NGÂN HÀNG HSLS–SHPT • 24 CHƯƠNG",
       "color": "cyan",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "giai-phau",
-      "code": "GP",
-      "name": "Giải phẫu",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG GIẢI PHẪU",
-      "color": "violet",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "sinh-ly",
-      "code": "SL",
-      "name": "Sinh lý",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG SINH LÝ",
-      "color": "blue",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "mo-phoi",
-      "code": "MP",
-      "name": "Mô phôi",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG MÔ PHÔI",
-      "color": "pink",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "duoc-ly",
-      "code": "DL",
-      "name": "Dược lý",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG DƯỢC LÝ",
-      "color": "orange",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "giai-phau-benh",
-      "code": "GPB",
-      "name": "Giải phẫu bệnh",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG GIẢI PHẪU BỆNH",
-      "color": "red",
-      "status": "coming-soon",
-      "dataFile": ""
-    },
-    {
-      "id": "sinh-ly-benh",
-      "code": "SLB",
-      "name": "Sinh lý bệnh",
-      "subtitle": "Đang chuẩn bị dữ liệu",
-      "kicker": "NGÂN HÀNG SINH LÝ BỆNH",
-      "color": "gold",
-      "status": "coming-soon",
-      "dataFile": ""
+      "status": "active",
+      "dataFile": "data/hsls-shpt/questions.json",
+      "examConfig": {
+        "enabled": true,
+        "questionCount": 80,
+        "presetCount": 10,
+        "title": "Đề thi kết thúc học phần",
+        "kicker": "HSLS–SHPT • THI KẾT THÚC HỌC PHẦN"
+      }
     }
   ]
 }

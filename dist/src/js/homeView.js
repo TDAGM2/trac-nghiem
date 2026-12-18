@@ -198,7 +198,6 @@ export function renderHomeLibrary(subjects, onSelectSubject) {
       <span class="subject-symbol">${escapeHtml(subj.code || subj.name.slice(0, 2).toUpperCase())}</span>
       <span>
         <strong>${escapeHtml(subj.name)}</strong>
-        <small>${escapeHtml(subj.subtitle || (isActive ? "Sẵn sàng luyện tập" : "Đang chuẩn bị dữ liệu"))}</small>
       </span>
       <b>${statusText}</b>
     `;

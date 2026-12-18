@@ -71,6 +71,7 @@ export function normalizeQuestion(raw, fallbackIndex = 0) {
     answerLabels,
     multiSelect,
     needsReview,
+    isSupplemental: Boolean(raw.isSupplemental),
     unscored: Boolean(raw.unscored) || !answerLabels.length,
     explanation: String(raw.explanation ?? "").trim(),
     images
@@ -142,6 +143,33 @@ export async function loadSubjectBank(subject) {
   }
 
   const bank = normalizeQuestionBank(raw, subject);
+
+  if (subject.supplementalFile) {
+    try {
+      const suppRes = await fetch(subject.supplementalFile, { cache: "no-store" });
+      if (suppRes.ok) {
+        const suppRaw = await suppRes.json();
+        const suppBank = normalizeQuestionBank(suppRaw, {
+          name: suppRaw.title || "Câu hỏi bổ sung"
+        });
+        const suppQuestions = suppBank.questions.map((q) => ({
+          ...q,
+          isSupplemental: true
+        }));
+        const suppGroups = suppBank.groups.map((g) => ({
+          ...g,
+          id: g.id || "supplemental",
+          name: g.name || "Câu hỏi bổ sung"
+        }));
+        bank.chapters = [...bank.chapters, ...suppBank.chapters];
+        bank.groups = [...bank.groups, ...suppGroups];
+        bank.questions = [...bank.questions, ...suppQuestions];
+      }
+    } catch (err) {
+      console.warn("Không thể tải tệp bổ sung:", subject.supplementalFile, err);
+    }
+  }
+
   subjectCache.set(subject.id, bank);
   return bank;
 }

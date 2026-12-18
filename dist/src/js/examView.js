@@ -35,7 +35,8 @@ function shuffleWithRng(list, rng) {
 
 export function buildPresetExams(subject, bank) {
   const scoredPool = bank.questions.filter((q) => !q.unscored && q.answerLabels.length > 0);
-  const pool = scoredPool.length >= 20 ? scoredPool : bank.questions;
+  const primaryPool = scoredPool.filter((q) => !q.isSupplemental);
+  const pool = primaryPool.length >= 20 ? primaryPool : scoredPool.length >= 20 ? scoredPool : bank.questions;
   const presetCount = subject.examConfig?.presetCount || 10;
   const examSize = Math.min(subject.examConfig?.questionCount || 80, pool.length);
 
