@@ -88,6 +88,22 @@ export function normalizeQuestionBank(raw, subjectMeta = {}) {
   const rawQuestions = Array.isArray(raw.questions) ? raw.questions : Array.isArray(raw) ? raw : [];
   const questions = rawQuestions.map((q, idx) => normalizeQuestion(q, idx));
 
+  // Ensure every question has a unique ID within the bank so answering 1 question never marks others
+  const seenIds = new Set();
+  for (let i = 0; i < questions.length; i += 1) {
+    const q = questions[i];
+    let idKey = String(q.id);
+    if (seenIds.has(idKey)) {
+      if (q.sourceId && !seenIds.has(String(q.sourceId))) {
+        idKey = String(q.sourceId);
+      } else {
+        idKey = `ch${q.chapter}-${idKey}-${i + 1}`;
+      }
+      q.id = idKey;
+    }
+    seenIds.add(idKey);
+  }
+
   // Build or normalize chapters
   let chapters = Array.isArray(raw.chapters) && raw.chapters.length
     ? raw.chapters.map((ch) => ({

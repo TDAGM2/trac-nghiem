@@ -36,6 +36,7 @@ import {
   getPreference,
   getPresetStore,
   getProfileName,
+  getSubjectAnswers,
   getTheme,
   getUiStyle,
   getYearExamStore,
@@ -336,6 +337,17 @@ async function openSubject(subjectId) {
     appState.currentYearExams = yearExams;
     appState.currentPractice = practiceData;
     appState.currentVocab = vocabData;
+
+    // Auto-clean legacy duplicate TACN vocab-* answer keys that no longer match any valid question ID
+    if (subject.id === "tacn") {
+      const validIds = new Set(bank.questions.map((q) => String(q.id)));
+      const legacyKeys = Object.keys(getSubjectAnswers(subject.id)).filter(
+        (k) => /^vocab-\d+$/.test(k) && !validIds.has(k)
+      );
+      if (legacyKeys.length) {
+        clearChapterAnswers(subject.id, legacyKeys);
+      }
+    }
     appState.view = "quiz";
     appState.filter = "all";
     appState.bookmarkOnly = false;
