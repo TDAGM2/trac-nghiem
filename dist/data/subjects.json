@@ -38,6 +38,42 @@
         "title": "Đề thi kết thúc học phần",
         "kicker": "HSLS–SHPT • THI KẾT THÚC HỌC PHẦN"
       }
+    },
+    {
+      "id": "ddcb",
+      "code": "ĐD",
+      "name": "ĐDCB",
+      "subtitle": "91 câu • 6 bài + 41 checklist",
+      "kicker": "ĐIỀU DƯỠNG CƠ BẢN • 6 BÀI LÝ THUYẾT + THỰC HÀNH",
+      "color": "blue",
+      "status": "active",
+      "dataFile": "data/ddcb/questions.json",
+      "practiceFile": "data/ddcb/practice.json",
+      "examConfig": {
+        "enabled": true,
+        "questionCount": 50,
+        "presetCount": 5,
+        "title": "Đề luyện thi ĐDCB",
+        "kicker": "ĐDCB • LUYỆN THI LÝ THUYẾT"
+      }
+    },
+    {
+      "id": "tacn",
+      "code": "TA",
+      "name": "TACN",
+      "subtitle": "1.012 từ • 15 Unit + 12 bài đọc",
+      "kicker": "TIẾNG ANH CHUYÊN NGÀNH • 15 UNIT + 12 BÀI ĐỌC",
+      "color": "violet",
+      "status": "active",
+      "dataFile": "data/tacn/questions.json",
+      "vocabularyFile": "data/tacn/vocabulary.json",
+      "examConfig": {
+        "enabled": true,
+        "questionCount": 80,
+        "presetCount": 10,
+        "title": "Đề thi tổng hợp TACN",
+        "kicker": "TACN • THI KẾT THÚC HỌC PHẦN"
+      }
     }
   ]
 }

@@ -28,8 +28,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="src/css/app.css?v=20261216">
-  <link rel="stylesheet" href="src/css/redesign.css?v=20261216">
+  <link rel="stylesheet" href="src/css/app.css?v=20261221">
+  <link rel="stylesheet" href="src/css/redesign.css?v=20261221">
 </head>
 <body>
   <!-- Netflix-style Profile Selector (First Screen) -->
@@ -105,6 +105,14 @@
         </button>
         <div class="year-exam-list" id="yearExamSidebarList" hidden></div>
       </div>
+
+      <button class="sidebar-exam-link" id="extraToolBtn" type="button" hidden>
+        <span class="year-badge" id="extraToolBadge">TH</span>
+        <span class="exam-link-copy">
+          <small id="extraToolKicker">BỔ TRỢ MÔN HỌC</small>
+          <strong id="extraToolTitle">Thực hành / Flashcards</strong>
+        </span>
+      </button>
 
       <p class="nav-label">ĐIỀU HƯỚNG</p>
       <nav id="chapterList" aria-label="Danh sách chương"></nav>
@@ -231,8 +239,25 @@
         </div>
       </section>
 
-      <!-- Quiz Workspace: Question Card + Right Question Grid Navigator -->
+      <!-- Quiz Workspace: Reading Passage (optional split) + Question Card + Right Question Grid Navigator -->
       <section class="quiz-layout" id="quizLayout" hidden>
+        <!-- Sticky scrollable Reading Passage pane (TACN Reading Units) -->
+        <aside class="reading-passage-pane" id="readingPassagePane" hidden aria-label="Bài đọc gốc">
+          <div class="reading-passage-head">
+            <div class="reading-passage-title-wrap">
+              <span class="reading-passage-kicker" id="readingPassageKicker">BÀI ĐỌC GỐC</span>
+              <h3 class="reading-passage-title" id="readingPassageTitle"></h3>
+            </div>
+            <div class="reading-zoom-controls" aria-label="Phóng to thu nhỏ bài đọc">
+              <button type="button" class="reading-zoom-btn" id="readingZoomOut" title="Thu nhỏ bài đọc" aria-label="Thu nhỏ bài đọc">−</button>
+              <button type="button" class="reading-zoom-btn reading-zoom-reset" id="readingZoomReset" title="Đặt lại vừa khung (100%)">100%</button>
+              <button type="button" class="reading-zoom-btn" id="readingZoomIn" title="Phóng to bài đọc" aria-label="Phóng to bài đọc">+</button>
+              <button type="button" class="reading-zoom-btn reading-zoom-full" id="readingZoomFull" title="Xem toàn màn hình" aria-label="Xem toàn màn hình">⤢</button>
+            </div>
+          </div>
+          <div class="reading-passage-body" id="readingPassageBody"></div>
+        </aside>
+
         <article class="quiz-card" id="quizCard">
           <div class="question-meta" id="singleQuestionMeta">
             <div class="meta-pills">
@@ -321,6 +346,12 @@
         <div class="preset-exams" id="presetExams"></div>
         <div class="preset-exams" id="yearExamsGrid" hidden></div>
       </section>
+
+      <!-- Optional Practice Checklists View (DDCB) -->
+      <section class="exam-center" id="practiceCenter" hidden></section>
+
+      <!-- Optional Vocabulary Flashcards & Table View (TACN) -->
+      <section class="exam-center" id="vocabCenter" hidden></section>
 
       <footer id="appFooter">
         <strong>Quiz</strong>
@@ -487,6 +518,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=20261216"></script>
+  <script type="module" src="src/js/main.js?v=20261221"></script>
 </body>
 </html>

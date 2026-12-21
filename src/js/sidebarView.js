@@ -60,13 +60,18 @@ export function renderSidebarChapters({
   subject,
   bank,
   yearExams,
+  practiceData,
+  vocabData,
   activeChapterId,
   inExamCenter,
+  inExtraView,
   onSelectChapter,
   onOpenExamCenter,
-  onOpenYearExam
+  onOpenYearExam,
+  onOpenExtraTool
 }) {
   const examBtn = document.getElementById("examNavBtn");
+  const extraBtn = document.getElementById("extraToolBtn");
   const resetBtn = document.getElementById("resetSubjectBtn");
   const yearMenu = document.getElementById("yearExamMenu");
   const yearList = document.getElementById("yearExamSidebarList");
@@ -74,6 +79,7 @@ export function renderSidebarChapters({
 
   if (!subject || !bank) {
     examBtn.hidden = true;
+    if (extraBtn) extraBtn.hidden = true;
     resetBtn.hidden = true;
     yearMenu.hidden = true;
     chapterList.innerHTML = `
@@ -126,6 +132,30 @@ export function renderSidebarChapters({
     yearMenu.hidden = true;
   }
 
+  // Optional subject-specific tool button (DDCB Practice Checklists / TACN Flashcards)
+  if (extraBtn) {
+    if (practiceData && Array.isArray(practiceData.lessons) && practiceData.lessons.length) {
+      extraBtn.hidden = false;
+      document.getElementById("extraToolBadge").textContent = "TH";
+      document.getElementById("extraToolKicker").textContent = "THỰC HÀNH ĐIỀU DƯỠNG";
+      document.getElementById("extraToolTitle").textContent =
+        `Checklist thực hành (${practiceData.checklistCount || practiceData.lessons.length})`;
+      extraBtn.classList.toggle("active", inExtraView === "practice");
+      extraBtn.onclick = () => onOpenExtraTool?.("practice");
+    } else if (vocabData && Array.isArray(vocabData.units) && vocabData.units.length) {
+      const totalWords = vocabData.units.reduce((s, u) => s + (u.cards || []).length, 0);
+      extraBtn.hidden = false;
+      document.getElementById("extraToolBadge").textContent = "FC";
+      document.getElementById("extraToolKicker").textContent = "HỌC TỪ VỰNG + PHÁT ÂM";
+      document.getElementById("extraToolTitle").textContent =
+        `Flashcards (${totalWords.toLocaleString("vi-VN")} từ)`;
+      extraBtn.classList.toggle("active", inExtraView === "vocab");
+      extraBtn.onclick = () => onOpenExtraTool?.("vocab");
+    } else {
+      extraBtn.hidden = true;
+    }
+  }
+
   resetBtn.hidden = false;
 
   // Render chapters grouped by bank/group
@@ -158,7 +188,7 @@ export function renderSidebarChapters({
       const chQuestions = bank.questions.filter((q) => String(q.chapter) === String(ch.id));
       const done = chQuestions.filter((q) => Boolean(answers[String(q.id)])).length;
       const total = chQuestions.length;
-      const isSelected = !inExamCenter && String(ch.id) === String(activeChapterId);
+      const isSelected = !inExamCenter && !inExtraView && String(ch.id) === String(activeChapterId);
       const isDone = total > 0 && done === total;
       const displayNum = ch.sourceChapter || idx + 1;
 

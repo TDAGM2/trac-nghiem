@@ -3,6 +3,8 @@ import { getCustomSubjects } from "./state.js";
 
 const subjectCache = new Map();
 const yearExamsCache = new Map();
+const practiceCache = new Map();
+const vocabularyCache = new Map();
 
 export async function loadSubjectsRegistry() {
   const response = await fetch("data/subjects.json", { cache: "no-store" });
@@ -65,6 +67,10 @@ export function normalizeQuestion(raw, fallbackIndex = 0) {
     sourceId: raw.sourceId || "",
     chapter: raw.chapter ?? 1,
     chapterName: raw.chapterName || `Chương ${raw.chapter ?? 1}`,
+    type: raw.type || "multiple_choice",
+    selfAssessment: Boolean(raw.selfAssessment),
+    audioWord: raw.audioWord || "",
+    checklist: Array.isArray(raw.checklist) ? raw.checklist : [],
     question: String(raw.question ?? "").trim(),
     options,
     answer: answerLabels.length ? answerLabels.join(",") : null,
@@ -210,6 +216,34 @@ export async function loadSubjectYearExams(subject) {
 
   yearExamsCache.set(subject.id, exams);
   return exams;
+}
+
+export async function loadSubjectPractice(subject) {
+  if (!subject.practiceFile) return null;
+  if (practiceCache.has(subject.id)) return practiceCache.get(subject.id);
+  try {
+    const res = await fetch(subject.practiceFile, { cache: "no-store" });
+    if (!res.ok) return null;
+    const data = await res.json();
+    practiceCache.set(subject.id, data);
+    return data;
+  } catch {
+    return null;
+  }
+}
+
+export async function loadSubjectVocabulary(subject) {
+  if (!subject.vocabularyFile) return null;
+  if (vocabularyCache.has(subject.id)) return vocabularyCache.get(subject.id);
+  try {
+    const res = await fetch(subject.vocabularyFile, { cache: "no-store" });
+    if (!res.ok) return null;
+    const data = await res.json();
+    vocabularyCache.set(subject.id, data);
+    return data;
+  } catch {
+    return null;
+  }
 }
 
 export function isSelectionCorrect(question, selectedKeys) {

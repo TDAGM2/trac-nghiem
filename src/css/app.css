@@ -3257,3 +3257,378 @@ html[data-theme="dark"] .switch-person-btn:hover {
 .profile-error-banner strong {
   color: #fca5a5;
 }
+
+
+/* ============ DDCB TRUE/FALSE CHECKLIST, PRACTICE & TACN FLASHCARDS ============ */
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-border);
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.audio-btn:hover {
+  border-color: var(--blue);
+}
+
+.question-audio-btn {
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.tf-checklist {
+  display: grid;
+  gap: 10px;
+}
+
+.tf-row {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--ui-border);
+  background: var(--paper);
+  display: grid;
+  gap: 8px;
+}
+
+.tf-row.correct {
+  border-color: rgba(22, 140, 153, 0.45);
+  background: var(--green-soft);
+}
+
+.tf-row.wrong {
+  border-color: rgba(217, 54, 79, 0.4);
+  background: var(--red-soft);
+}
+
+.tf-stmt {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ui-text);
+}
+
+.tf-num {
+  font-weight: 800;
+  color: var(--blue);
+  flex: 0 0 auto;
+}
+
+.tf-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.tf-btn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--ui-border);
+  background: var(--ui-surface-muted);
+  color: var(--ui-text);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tf-btn.selected {
+  background: #5b58eb;
+  border-color: #5b58eb;
+  color: #ffffff;
+}
+
+.tf-btn.correct {
+  background: #168c99;
+  border-color: #168c99;
+  color: #ffffff;
+}
+
+.tf-note {
+  font-size: 12.5px;
+  color: var(--muted);
+  padding-top: 6px;
+  border-top: 1px dashed var(--ui-border);
+}
+
+/* Practice Checklists */
+.practice-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.practice-field {
+  display: grid;
+  gap: 6px;
+}
+
+.practice-field span {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.practice-field select,
+.practice-field input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ui-border);
+  background: var(--paper);
+  color: var(--ui-text);
+  font-size: 13.5px;
+}
+
+.practice-card {
+  padding: 18px 20px;
+  border-radius: var(--ui-radius-md);
+  border: 1px solid var(--ui-border);
+  background: var(--ui-surface-muted);
+}
+
+.practice-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.practice-card-head h3 {
+  margin: 0;
+  font-size: 17px;
+  color: var(--ink);
+}
+
+.practice-source {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.practice-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.practice-progress {
+  height: 8px;
+  margin: 12px 0 16px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.practice-progress i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #56e1e9, #5b58eb);
+  transition: width 0.25s ease;
+}
+
+.practice-steps {
+  display: grid;
+  gap: 8px;
+}
+
+.practice-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ui-border);
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.practice-step.done {
+  border-color: rgba(22, 140, 153, 0.45);
+  background: var(--green-soft);
+}
+
+.practice-step input {
+  margin-top: 3px;
+  accent-color: #168c99;
+}
+
+.practice-step-num {
+  font-weight: 800;
+  color: var(--blue);
+  min-width: 24px;
+}
+
+.practice-step-text {
+  font-size: 13.8px;
+  line-height: 1.5;
+  color: var(--ui-text);
+}
+
+/* TACN Flashcards & Vocabulary Table */
+.vocab-controls {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  align-items: end;
+}
+
+.vocab-shuffle-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ui-border);
+  background: var(--paper);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.flashcard-stage {
+  max-width: 720px;
+  margin: 12px auto 0;
+}
+
+.flashcard-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.flashcard {
+  min-height: 250px;
+  padding: 28px 24px;
+  border-radius: var(--ui-radius-lg);
+  border: 1.5px solid var(--ui-border);
+  background: var(--paper);
+  box-shadow: var(--ui-shadow-md);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.16s ease, transform 0.14s ease;
+}
+
+.flashcard:hover {
+  border-color: #5b58eb;
+}
+
+.flashcard.flipped {
+  background: linear-gradient(145deg, var(--paper), var(--blue-soft));
+  border-color: #5b58eb;
+}
+
+.flashcard-hint {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.flashcard-face h3 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.flashcard-ipa {
+  margin: 10px 0 0;
+  font-size: 16px;
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.flashcard-word-small {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.flashcard-def {
+  margin: 12px auto 0;
+  max-width: 560px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ui-text);
+}
+
+.vocab-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--ui-radius-md);
+  border: 1px solid var(--ui-border);
+  background: var(--paper);
+}
+
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.vocab-table th,
+.vocab-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--ui-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.vocab-table th {
+  background: var(--ui-surface-muted);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.vocab-ipa-cell {
+  color: var(--blue);
+  white-space: nowrap;
+}
+
+.vocab-def-cell {
+  color: var(--muted);
+  min-width: 220px;
+}
+
+.audio-inline-btn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0 5px 0 0;
+  font-size: 14px;
+}
+
+.vocab-more-note {
+  margin: 0;
+  padding: 10px 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .practice-controls,
+  .vocab-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .flashcard-face h3 {
+    font-size: 22px;
+  }
+}

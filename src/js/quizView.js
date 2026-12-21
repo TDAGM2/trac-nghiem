@@ -2,6 +2,7 @@
 import { isSelectionCorrect } from "./dataLoader.js";
 import { escapeHtml } from "./homeView.js";
 import { getBookmarks, getSubjectAnswers, setQuestionAnswer, toggleBookmark } from "./state.js";
+import { speakEnglish } from "./subjectExtrasView.js";
 
 export function renderHeroStats(subject, bank) {
   const answers = getSubjectAnswers(subject.id);
@@ -75,6 +76,22 @@ export function getFilteredQuestions({ bank, chapterId, filter, bookmarkOnly, se
 }
 
 function buildExplanationHtml(question, record) {
+  if (question.type === "true_false_checklist") {
+    return {
+      cls: record.correct ? "correct" : "review",
+      banner: record.correct ? "Hoàn thành chính xác bảng kiểm Đúng / Sai!" : "Kết quả bảng kiểm Đúng / Sai",
+      selectionNote: `Điểm mệnh đề: ${(record.selected || []).join(" · ")}`,
+      body: question.explanation || "Chưa có lời giải chi tiết cho câu hỏi này."
+    };
+  }
+  if (question.selfAssessment) {
+    return {
+      cls: "correct",
+      banner: "Đáp án mẫu tự đối chiếu",
+      selectionNote: "Tự đánh giá câu trả lời của bạn với đáp án giáo trình bên dưới.",
+      body: question.explanation || "Chưa có đáp án mẫu."
+    };
+  }
   const isReview = question.unscored || !question.answerLabels.length;
   const cls = isReview ? "review" : record.correct ? "correct" : "wrong";
   const banner = isReview
@@ -95,6 +112,222 @@ function buildExplanationHtml(question, record) {
   };
 }
 
+function renderTrueFalseChecklist({ container, question, subjectId, record, pendingMultiMap, onDone }) {
+  const key = `tf-${question.id}`;
+  const selections = pendingMultiMap.get(key) || {};
+  const list = question.checklist || [];
+
+  const wrap = document.createElement("div");
+  wrap.className = "tf-checklist";
+
+  list.forEach((item, idx) => {
+    const row = document.createElement("div");
+    row.className = "tf-row";
+    const chosen = selections[item.id];
+    const isSubmitted = Boolean(record);
+
+    let statusCls = "";
+    if (isSubmitted && typeof item.answer === "boolean") {
+      if (chosen === item.answer) statusCls = "correct";
+      else if (typeof chosen === "boolean") statusCls = "wrong";
+    }
+    if (statusCls) row.classList.add(statusCls);
+
+    row.innerHTML = `
+      <div class="tf-stmt">
+        <span class="tf-num">${idx + 1}.</span>
+        <span>${escapeHtml(item.statement)}</span>
+      </div>
+      <div class="tf-btns">
+        <button type="button" class="tf-btn ${chosen === true ? "selected" : ""} ${isSubmitted && item.answer === true ? "correct" : ""}" data-val="true">Đúng</button>
+        <button type="button" class="tf-btn ${chosen === false ? "selected" : ""} ${isSubmitted && item.answer === false ? "correct" : ""}" data-val="false">Sai</button>
+      </div>
+      ${
+        isSubmitted && item.explanation
+          ? `<div class="tf-note">${escapeHtml(item.explanation)}</div>`
+          : ""
+      }
+    `;
+
+    row.querySelectorAll(".tf-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.val === "true";
+        selections[item.id] = val;
+        pendingMultiMap.set(key, selections);
+        row.querySelectorAll(".tf-btn").forEach((b) =>
+          b.classList.toggle("selected", (b.dataset.val === "true") === val)
+        );
+      });
+    });
+
+    wrap.appendChild(row);
+  });
+
+  const actionBar = document.createElement("div");
+  actionBar.className = "multi-submit-bar";
+  const checkBtn = document.createElement("button");
+  checkBtn.type = "button";
+  checkBtn.className = "primary";
+  checkBtn.textContent = record ? "Chấm lại bảng kiểm Đúng / Sai" : "Kiểm tra đáp án Đúng / Sai";
+  checkBtn.addEventListener("click", () => {
+    const gradable = list.filter((it) => typeof it.answer === "boolean");
+    let right = 0;
+    for (const it of gradable) {
+      if (selections[it.id] === it.answer) right += 1;
+    }
+    const allCorrect = gradable.length > 0 && right === gradable.length;
+    setQuestionAnswer(subjectId, question.id, {
+      selected: [`${right}/${gradable.length} đúng`],
+      correct: allCorrect,
+      unscored: gradable.length === 0
+    });
+    onDone();
+  });
+  actionBar.appendChild(checkBtn);
+  wrap.appendChild(actionBar);
+  container.appendChild(wrap);
+}
+
+let readingZoomPercent = 100;
+
+function isReadingPassageImage(src) {
+  return typeof src === "string" && src.includes("/tacn/images/");
+}
+
+function resolveReadingPassage({ bank, chapterId, filteredQuestions }) {
+  const chapter = bank?.chapters?.find((c) => String(c.id) === String(chapterId));
+  if (!chapter || chapter.bank !== "reading") return null;
+
+  // Avoid showing a mismatched passage when global search or bookmark fallback mixes chapters
+  if (
+    filteredQuestions.length &&
+    filteredQuestions.some((q) => String(q.chapter) !== String(chapterId))
+  ) {
+    return null;
+  }
+
+  const chapterQuestions = (bank.questions || []).filter(
+    (q) => String(q.chapter) === String(chapterId)
+  );
+  const uniqueImages = [];
+  for (const q of chapterQuestions) {
+    for (const src of q.images || []) {
+      if (src && !uniqueImages.includes(src)) uniqueImages.push(src);
+    }
+  }
+  if (!uniqueImages.length) return null;
+
+  const rawName = String(chapter.name || "").trim();
+  const dashParts = rawName.split(/\s*[—–]\s*/);
+  const colonParts = rawName.split(/\s*:\s*/);
+  const passageTitle =
+    dashParts.length > 1
+      ? dashParts.slice(1).join(" — ").trim()
+      : colonParts.length > 1
+        ? colonParts.slice(1).join(": ").trim()
+        : rawName;
+  const unitLabel = colonParts.length > 1 ? colonParts[0].trim().toUpperCase() : "READING";
+
+  return {
+    key: `${String(chapterId)}::${uniqueImages.join("|")}`,
+    kicker: `BÀI ĐỌC GỐC · ${unitLabel}`,
+    title: passageTitle,
+    fullTitle: rawName,
+    images: uniqueImages
+  };
+}
+
+function applyReadingZoom(bodyEl) {
+  const resetBtn = document.getElementById("readingZoomReset");
+  if (resetBtn) resetBtn.textContent = `${readingZoomPercent}%`;
+  const zoomOutBtn = document.getElementById("readingZoomOut");
+  const zoomInBtn = document.getElementById("readingZoomIn");
+  if (zoomOutBtn) zoomOutBtn.disabled = readingZoomPercent <= 80;
+  if (zoomInBtn) zoomInBtn.disabled = readingZoomPercent >= 220;
+
+  if (!bodyEl) return;
+  bodyEl.querySelectorAll("img").forEach((img) => {
+    img.style.width = `${readingZoomPercent}%`;
+    img.style.maxWidth = "none";
+    img.style.height = "auto";
+  });
+}
+
+function renderReadingPassagePane({ passage, onZoomImage }) {
+  const layoutEl = document.getElementById("quizLayout");
+  const pane = document.getElementById("readingPassagePane");
+  if (!pane || !layoutEl) return;
+
+  if (!passage) {
+    pane.hidden = true;
+    pane.dataset.passageKey = "";
+    layoutEl.classList.remove("reading-split");
+    return;
+  }
+
+  layoutEl.classList.add("reading-split");
+  pane.hidden = false;
+
+  const kickerEl = document.getElementById("readingPassageKicker");
+  const titleEl = document.getElementById("readingPassageTitle");
+  const bodyEl = document.getElementById("readingPassageBody");
+  if (kickerEl) kickerEl.textContent = passage.kicker;
+  if (titleEl) {
+    titleEl.textContent = passage.title;
+    titleEl.title = passage.fullTitle;
+  }
+
+  // Only rebuild images when switching to a different reading passage so scroll position never resets
+  if (pane.dataset.passageKey !== passage.key) {
+    pane.dataset.passageKey = passage.key;
+    readingZoomPercent = 100;
+    bodyEl.innerHTML = "";
+    for (const src of passage.images) {
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = `Bài đọc gốc: ${passage.title}`;
+      img.className = "reading-passage-img";
+      img.decoding = "async";
+      img.title = "Bấm để phóng to toàn màn hình";
+      img.addEventListener("click", () => onZoomImage(src));
+      bodyEl.appendChild(img);
+    }
+    bodyEl.scrollTop = 0;
+  }
+
+  applyReadingZoom(bodyEl);
+
+  const zoomOutBtn = document.getElementById("readingZoomOut");
+  const zoomResetBtn = document.getElementById("readingZoomReset");
+  const zoomInBtn = document.getElementById("readingZoomIn");
+  const zoomFullBtn = document.getElementById("readingZoomFull");
+
+  if (zoomOutBtn) {
+    zoomOutBtn.onclick = () => {
+      readingZoomPercent = Math.max(80, readingZoomPercent - 20);
+      applyReadingZoom(bodyEl);
+    };
+  }
+  if (zoomResetBtn) {
+    zoomResetBtn.onclick = () => {
+      readingZoomPercent = 100;
+      applyReadingZoom(bodyEl);
+      bodyEl.scrollLeft = 0;
+    };
+  }
+  if (zoomInBtn) {
+    zoomInBtn.onclick = () => {
+      readingZoomPercent = Math.min(220, readingZoomPercent + 20);
+      applyReadingZoom(bodyEl);
+    };
+  }
+  if (zoomFullBtn) {
+    zoomFullBtn.onclick = () => {
+      if (passage.images[0]) onZoomImage(passage.images[0]);
+    };
+  }
+}
+
 function renderImagesInto(container, images, onZoomImage) {
   container.innerHTML = "";
   if (!images || !images.length) {
@@ -107,6 +340,9 @@ function renderImagesInto(container, images, onZoomImage) {
     img.src = src;
     img.alt = "Hình minh họa câu hỏi";
     img.loading = "lazy";
+    if (isReadingPassageImage(src)) {
+      img.classList.add("reading-passage-img");
+    }
     img.addEventListener("click", () => onZoomImage(src));
     container.appendChild(img);
   }
@@ -132,6 +368,10 @@ export function renderQuizView(ctx) {
 
   const answers = getSubjectAnswers(subject.id);
   const bookmarks = getBookmarks(subject.id);
+  const readingPassage = resolveReadingPassage({ bank, chapterId, filteredQuestions });
+  const sharedImageSet = new Set(readingPassage ? readingPassage.images : []);
+
+  renderReadingPassagePane({ passage: readingPassage, onZoomImage });
 
   // Result count
   document.getElementById("resultCount").textContent =
@@ -149,6 +389,7 @@ export function renderQuizView(ctx) {
     bookmarks,
     currentIndex,
     chapterMode,
+    isReadingSplit: Boolean(readingPassage),
     onSelectIndex
   });
 
@@ -182,6 +423,7 @@ export function renderQuizView(ctx) {
       bookmarks,
       currentIndex,
       pendingMultiMap,
+      sharedImageSet,
       onAnswerChanged,
       onBookmarkChanged,
       onZoomImage,
@@ -241,8 +483,19 @@ export function renderQuizView(ctx) {
     stickyBookmarkBtn.onclick = handleToggleBookmark;
   }
 
-  document.getElementById("questionText").textContent = question.question;
-  renderImagesInto(document.getElementById("questionImages"), question.images, onZoomImage);
+  const questionHeading = document.getElementById("questionText");
+  questionHeading.textContent = question.question;
+  if (question.audioWord) {
+    const speakBtn = document.createElement("button");
+    speakBtn.type = "button";
+    speakBtn.className = "audio-btn question-audio-btn";
+    speakBtn.textContent = "🔊 Phát âm";
+    speakBtn.title = `Nghe phát âm: ${question.audioWord}`;
+    speakBtn.addEventListener("click", () => speakEnglish(question.audioWord));
+    questionHeading.appendChild(speakBtn);
+  }
+  const inlineImages = (question.images || []).filter((src) => !sharedImageSet.has(src));
+  renderImagesInto(document.getElementById("questionImages"), inlineImages, onZoomImage);
 
   // Options
   const optionsEl = document.getElementById("options");
@@ -252,6 +505,17 @@ export function renderQuizView(ctx) {
 
   const pendingSet = pendingMultiMap.get(String(question.id)) || new Set();
 
+  if (question.type === "true_false_checklist" && question.checklist?.length) {
+    multiBar.hidden = true;
+    renderTrueFalseChecklist({
+      container: optionsEl,
+      question,
+      subjectId: subject.id,
+      record,
+      pendingMultiMap,
+      onDone: () => onAnswerChanged()
+    });
+  } else {
   for (const opt of question.options) {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -317,6 +581,7 @@ export function renderQuizView(ctx) {
   } else {
     multiBar.hidden = true;
   }
+  }
 
   // Explanation box
   const expEl = document.getElementById("explanation");
@@ -343,10 +608,22 @@ export function renderQuizView(ctx) {
   prevBtn.disabled = safeIndex <= 0;
   nextBtn.disabled = safeIndex >= filteredQuestions.length - 1;
   prevBtn.onclick = () => {
-    if (safeIndex > 0) onSelectIndex(safeIndex - 1);
+    if (safeIndex > 0) {
+      onSelectIndex(safeIndex - 1);
+      if (readingPassage) {
+        const cardEl = document.getElementById("quizCard");
+        if (cardEl) cardEl.scrollTop = 0;
+      }
+    }
   };
   nextBtn.onclick = () => {
-    if (safeIndex < filteredQuestions.length - 1) onSelectIndex(safeIndex + 1);
+    if (safeIndex < filteredQuestions.length - 1) {
+      onSelectIndex(safeIndex + 1);
+      if (readingPassage) {
+        const cardEl = document.getElementById("quizCard");
+        if (cardEl) cardEl.scrollTop = 0;
+      }
+    }
   };
 }
 
@@ -358,6 +635,7 @@ function renderContinuousList({
   bookmarks,
   currentIndex,
   pendingMultiMap,
+  sharedImageSet,
   onAnswerChanged,
   onBookmarkChanged,
   onZoomImage,
@@ -401,12 +679,23 @@ function renderContinuousList({
     const title = document.createElement("h3");
     title.className = "continuous-q-title";
     title.textContent = question.question;
+    if (question.audioWord) {
+      const speakBtn = document.createElement("button");
+      speakBtn.type = "button";
+      speakBtn.className = "audio-btn question-audio-btn";
+      speakBtn.textContent = "🔊 Phát âm";
+      speakBtn.addEventListener("click", () => speakEnglish(question.audioWord));
+      title.appendChild(speakBtn);
+    }
     card.appendChild(title);
 
-    if (question.images.length) {
+    const inlineImages = (question.images || []).filter(
+      (src) => !sharedImageSet || !sharedImageSet.has(src)
+    );
+    if (inlineImages.length) {
       const imgWrap = document.createElement("div");
       imgWrap.className = "question-images";
-      renderImagesInto(imgWrap, question.images, onZoomImage);
+      renderImagesInto(imgWrap, inlineImages, onZoomImage);
       card.appendChild(imgWrap);
     }
 
@@ -414,6 +703,16 @@ function renderContinuousList({
     optsWrap.className = "options";
     let multiBtn = null;
 
+    if (question.type === "true_false_checklist" && question.checklist?.length) {
+      renderTrueFalseChecklist({
+        container: optsWrap,
+        question,
+        subjectId: subject.id,
+        record,
+        pendingMultiMap,
+        onDone: () => onAnswerChanged(idx)
+      });
+    } else {
     for (const opt of question.options) {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -456,6 +755,7 @@ function renderContinuousList({
         }
       });
       optsWrap.appendChild(btn);
+    }
     }
     card.appendChild(optsWrap);
 
@@ -518,6 +818,7 @@ export function renderQuestionNavigator({
   bookmarks,
   currentIndex,
   chapterMode,
+  isReadingSplit = false,
   onSelectIndex
 }) {
   const grid = document.getElementById("questionGrid");
@@ -551,6 +852,13 @@ export function renderQuestionNavigator({
         const target = document.getElementById(`continuous-q-${idx}`);
         if (target) {
           target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      } else if (isReadingSplit) {
+        const cardEl = document.getElementById("quizCard");
+        if (cardEl) cardEl.scrollTop = 0;
+        const layoutEl = document.getElementById("quizLayout");
+        if (layoutEl && layoutEl.getBoundingClientRect().top < 0) {
+          layoutEl.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       }
     });

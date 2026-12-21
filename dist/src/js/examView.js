@@ -34,9 +34,9 @@ function shuffleWithRng(list, rng) {
 }
 
 export function buildPresetExams(subject, bank) {
-  const scoredPool = bank.questions.filter((q) => !q.unscored && q.answerLabels.length > 0);
+  const scoredPool = bank.questions.filter((q) => !q.unscored && q.answerLabels.length > 0 && q.options.length > 0);
   const primaryPool = scoredPool.filter((q) => !q.isSupplemental);
-  const pool = primaryPool.length >= 20 ? primaryPool : scoredPool.length >= 20 ? scoredPool : bank.questions;
+  const pool = primaryPool.length >= 20 ? primaryPool : scoredPool.length >= 20 ? scoredPool : bank.questions.filter((q) => q.options.length > 0);
   const presetCount = subject.examConfig?.presetCount || 10;
   const examSize = Math.min(subject.examConfig?.questionCount || 80, pool.length);
 
@@ -66,8 +66,8 @@ export function buildPresetExams(subject, bank) {
 }
 
 export function createRandomExam(subject, bank) {
-  const scoredPool = bank.questions.filter((q) => !q.unscored && q.answerLabels.length > 0);
-  const pool = scoredPool.length >= 10 ? scoredPool : bank.questions;
+  const scoredPool = bank.questions.filter((q) => !q.unscored && q.answerLabels.length > 0 && q.options.length > 0);
+  const pool = scoredPool.length >= 10 ? scoredPool : bank.questions.filter((q) => q.options.length > 0);
   const examSize = Math.min(subject.examConfig?.questionCount || 80, pool.length);
   const picked = shuffleWithRng(pool, Math.random).slice(0, examSize);
   return {
@@ -447,6 +447,9 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
         const img = document.createElement("img");
         img.src = src;
         img.alt = "Hình minh họa câu hỏi";
+        if (typeof src === "string" && src.includes("/tacn/images/")) {
+          img.classList.add("reading-passage-img");
+        }
         img.addEventListener("click", () => onZoomImage(src));
         imgBox.appendChild(img);
       }
@@ -574,6 +577,9 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
           img.src = src;
           img.alt = "Hình minh họa câu hỏi";
           img.loading = "lazy";
+          if (typeof src === "string" && src.includes("/tacn/images/")) {
+            img.classList.add("reading-passage-img");
+          }
           img.addEventListener("click", () => onZoomImage(src));
           imgBox.appendChild(img);
         }

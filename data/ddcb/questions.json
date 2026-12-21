@@ -1,0 +1,3176 @@
+{
+  "title": "Ngân hàng trắc nghiệm Điều dưỡng cơ bản (ĐDCB)",
+  "source": "Điều dưỡng cơ bản PNT — 6 bài lý thuyết + bảng kiểm Đúng/Sai",
+  "groups": [
+    {
+      "id": "ddcb",
+      "name": "Lý thuyết ĐDCB (6 bài)",
+      "chapterIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "name": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "count": 20,
+      "bank": "ddcb",
+      "sourceChapter": 1
+    },
+    {
+      "id": 2,
+      "name": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "count": 12,
+      "bank": "ddcb",
+      "sourceChapter": 2
+    },
+    {
+      "id": 3,
+      "name": "CHĂM SÓC VẾT THƯƠNG",
+      "count": 14,
+      "bank": "ddcb",
+      "sourceChapter": 3
+    },
+    {
+      "id": 4,
+      "name": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "count": 17,
+      "bank": "ddcb",
+      "sourceChapter": 4
+    },
+    {
+      "id": 5,
+      "name": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "count": 10,
+      "bank": "ddcb",
+      "sourceChapter": 5
+    },
+    {
+      "id": 6,
+      "name": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "count": 18,
+      "bank": "ddcb",
+      "sourceChapter": 6
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "sourceId": "b01-q001",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Điều dưỡng A chuẩn bị tiêm thuốc cho bệnh nhân, vùng da nơi tiêm cần phải được làm sạch bằng cách:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khử khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Tiệt khuẩn"
+        },
+        {
+          "key": "C",
+          "text": "Sát khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Cọ rửa"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: khử khuẩn dùng cho vật vô tri. B: tiệt khuẩn loại bỏ cả nha bào, không áp dụng cho da sống. C: sát khuẩn giảm vi sinh vật trên mô sống. D: cọ rửa chỉ làm sạch cơ học.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 4, 16."
+    },
+    {
+      "id": 2,
+      "sourceId": "b01-q002",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Sau khi đo thân nhiệt bệnh nhân, dụng cụ đo (nhiệt kế) sẽ được khử khuẩn để làm sạch bằng cách:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đun sôi"
+        },
+        {
+          "key": "B",
+          "text": "Sấy"
+        },
+        {
+          "key": "C",
+          "text": "Hấp"
+        },
+        {
+          "key": "D",
+          "text": "Ngâm Ampholysine"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A, B, C: nhiệt có thể làm hỏng nhiệt kế tùy loại. D: ngâm dung dịch tương thích là phương án đề hướng tới; thời gian và nồng độ theo nhà sản xuất.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 3, 7–9, 46–47. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 3,
+      "sourceId": "b01-q003",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Kềm Kelly sau khi rửa vết thương trên bệnh nhân sẽ được:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gói gửi hấp"
+        },
+        {
+          "key": "B",
+          "text": "Ngâm dung dịch khử khuẩn"
+        },
+        {
+          "key": "C",
+          "text": "Rửa lại bằng nước sạch"
+        },
+        {
+          "key": "D",
+          "text": "Ngâm vào xà phòng"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: phải làm sạch trước khi đóng gói hấp. B: xử lý dụng cụ nhiễm theo quy trình khử nhiễm và làm sạch trước tiệt khuẩn. C: nước đơn thuần không đủ. D: xà phòng có thể hỗ trợ làm sạch nhưng không thay thế quy trình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 12–13."
+    },
+    {
+      "id": 4,
+      "sourceId": "b01-q004",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dụng cụ đã hấp được đặt trong tủ kín không mở sẽ được mang đi hấp lại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 tuần"
+        },
+        {
+          "key": "B",
+          "text": "2 tuần"
+        },
+        {
+          "key": "C",
+          "text": "3 tuần"
+        },
+        {
+          "key": "D",
+          "text": "4 tuần"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, B, C: không phù hợp mốc 4 tuần trong đáp án tự luận đã gửi. D: 4 tuần theo tài liệu người học; hiện nay hạn vô khuẩn còn phụ thuộc bao gói, bảo quản và sự kiện làm mất vô khuẩn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 15."
+    },
+    {
+      "id": 5,
+      "sourceId": "b01-q005",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Mục đích của rửa tay nội khoa:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chuẩn bị mang găng vô khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Chuẩn bị mang găng sạch"
+        },
+        {
+          "key": "C",
+          "text": "Chạm vào đồ vô khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Tránh lây nhiễm chéo"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A, B, C: là tình huống cần vệ sinh tay chứ không phải mục đích chính. D: giảm truyền vi sinh vật giữa người bệnh, nhân viên và môi trường.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 16."
+    },
+    {
+      "id": 6,
+      "sourceId": "b01-q006",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Sau khi sát khuẩn da bằng cồn iode 1‰ cần:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lau khô ngay"
+        },
+        {
+          "key": "B",
+          "text": "Để tự khô"
+        },
+        {
+          "key": "C",
+          "text": "Rửa lại bằng xà phòng"
+        },
+        {
+          "key": "D",
+          "text": "Rửa lại bằng nước muối"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: lau ngay làm giảm thời gian tiếp xúc. B: để khô tự nhiên giúp sát khuẩn đủ thời gian. C, D: rửa lại làm mất tác dụng sát khuẩn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 16."
+    },
+    {
+      "id": 7,
+      "sourceId": "b01-q007",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Công tác xử lý chất thải thuộc khoa nào sau đây quản lý:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoa xét nghiệm"
+        },
+        {
+          "key": "B",
+          "text": "Khoa cận lâm sàng"
+        },
+        {
+          "key": "C",
+          "text": "Khoa chống nhiễm khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Khoa ngoại"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A, B, D: không phải đơn vị chuyên trách kiểm soát nhiễm khuẩn. C: khoa chống nhiễm khuẩn phối hợp quản lý, giám sát xử lý chất thải.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 23."
+    },
+    {
+      "id": 8,
+      "sourceId": "b01-q008",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Gòn, gạc theo quy định được phân loại là chất thải:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sinh hoạt"
+        },
+        {
+          "key": "B",
+          "text": "Phóng xạ"
+        },
+        {
+          "key": "C",
+          "text": "Lâm sàng"
+        },
+        {
+          "key": "D",
+          "text": "Hóa học"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: gòn gạc sạch có thể là rác thông thường. B, D: không mặc nhiên có tính phóng xạ hoặc hóa học. C: gòn gạc nhiễm máu/dịch là chất thải lây nhiễm; đề thiếu điều kiện nhiễm bẩn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 23."
+    },
+    {
+      "id": 9,
+      "sourceId": "b01-q009",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Theo quy định về túi, thùng chứa chất thải thì màu đen sẽ dùng để:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứa chất thải sinh hoạt"
+        },
+        {
+          "key": "B",
+          "text": "Chứa vật sắc nhọn"
+        },
+        {
+          "key": "C",
+          "text": "Chứa chất thải lâm sàng"
+        },
+        {
+          "key": "D",
+          "text": "Chứa các chất phóng xạ"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, B, C: không phù hợp cách phân loại màu cũ mà đề có thể sử dụng. D: dự kiến theo đề cũ; quy định hiện hành cần đối chiếu, màu đen dùng cho chất thải nguy hại không lây nhiễm, không đồng nhất với chất thải phóng xạ.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 24–25."
+    },
+    {
+      "id": 10,
+      "sourceId": "b01-q010",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Theo quy định về quy chế chống nhiễm khuẩn bệnh viện, khoảng cách giữa 2 giường bệnh là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,8 – 0,5 m"
+        },
+        {
+          "key": "B",
+          "text": "1,2 – 1,5 m"
+        },
+        {
+          "key": "C",
+          "text": "0,8 – 1,5 m"
+        },
+        {
+          "key": "D",
+          "text": "1 – 1,2 m"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: sai khoảng cách và đảo thứ tự. B: đúng, giáo trình quy định 1,2–1,5 m. C, D: không khớp khoảng quy định.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 30."
+    },
+    {
+      "id": 11,
+      "sourceId": "b01-q011",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Hãy trình bày những điểm lưu ý khi gói dụng cụ gởi hấp và cất dụng cụ đã hấp?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nKhi gói dụng cụ:\nKhăn hoặc giấy gói phải sạch, không thủng\n khăn vải phải may hai lớp\nGói kín hoàn toàn để tránh nhiễm khuẩn khi cất giữ\nKềm, kéo, nhíp phải bọc đầu bằng gạc và để hở khớp\nGói chắc nhưng không quá chặt\n cột dây hoặc dán băng keo chứng nghiệm\nGhi tên dụng cụ, ngày giờ gói hấp và khoa phòng\nKhông gập các ống cao su để hơi ẩm đi vào trong ống\nKhi gói dụng cụ thủy tinh hoặc cao su chung với dụng cụ kim loại, phải che chở bằng gạc\nKhi cất dụng cụ đã hấp:\nKiểm tra gói dụng cụ có nhãn và ngày hấp hay không\nTủ cất phải kín, mát, sạch, khô\n để riêng với dụng cụ chưa hấp\nDụng cụ mới hấp đặt phía sau dụng cụ đã hấp trước để tránh quá hạn\nHấp lại sau 4 tuần nếu tủ kín không mở\n sau 1 tuần nếu để trên kệ hoặc tủ mở\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 14–15."
+    },
+    {
+      "id": 12,
+      "sourceId": "b01-q012",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê những chỉ định cần thiết của rửa tay nội khoa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nTrước khi đến phòng bệnh hoặc trước khi rời khỏi phòng.\nTrước và sau khi tiếp xúc với bệnh nhân trong thăm khám, chăm sóc.\nTrước, trong và sau khi thực hiện kỹ thuật chăm sóc bệnh nhân.\nSau khi tiếp xúc với dụng cụ nhiễm, chất thải, mẫu xét nghiệm.\nBất cứ khi nào tay bẩn trong sinh hoạt thường ngày.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 16–17."
+    },
+    {
+      "id": 13,
+      "sourceId": "b01-q013",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Có bao nhiêu loại chất thải trong bệnh viện? Hãy liệt kê tên các loại chất thải?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nChất thải lâm sàng, chất thải phóng xạ ,chất thải hóa học, chất thải dạng khí, bình chứa khí, chất thải sinh hoạt.\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 23–26. Giáo trình phân 5 nhóm; chất thải dạng khí và bình chứa khí là một nhóm."
+    },
+    {
+      "id": 14,
+      "sourceId": "b01-q014",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Trình bày các tiêu chuẩn thực hành chống nhiễm khuẩn bệnh viện?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nRửa tay thường quy.\nÁp dụng biện pháp cách ly.\nÁp dụng tiêu chuẩn phòng bệnh.\nKhử khuẩn và tiệt khuẩn dụng cụ.\nVệ sinh môi trường.\nXử lý đồ vải.\nXử lý chất thải.\nTập huấn, giáo dục phòng chống nhiễm khuẩn cho nhân viên y tế.\nKhoa chống nhiễm khuẩn đề ra yêu cầu, theo dõi, giúp đỡ và giám sát việc áp dụng các biện pháp phòng chống nhiễm khuẩn bệnh viện.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 31."
+    },
+    {
+      "id": 15,
+      "sourceId": "b01-q015",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Những dụng cụ sau khi tiệt khuẩn được gọi là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiệt khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Khử khuẩn"
+        },
+        {
+          "key": "C",
+          "text": "Vô khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Sát khuẩn"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: tên quá trình. B: khử khuẩn không nhất thiết loại bỏ nha bào. C: vô khuẩn là trạng thái sau tiệt khuẩn thành công. D: sát khuẩn áp dụng cho mô sống.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 4."
+    },
+    {
+      "id": 16,
+      "sourceId": "b01-q016",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Phương pháp nào dưới đây phù hợp cho dụng cụ bằng kim loại?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiệt khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Khử khuẩn"
+        },
+        {
+          "key": "C",
+          "text": "Tiệt khuẩn bằng hơi nóng khô"
+        },
+        {
+          "key": "D",
+          "text": "Tiệt khuẩn bằng hơi nóng ẩm"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: quá chung. B: không phải tiệt khuẩn. C: giáo trình nêu sấy phù hợp kim loại và thủy tinh. D: hấp là phương pháp tiệt khuẩn tốt nhất nói chung, cũng có thể phù hợp với kim loại chịu nhiệt; câu có khả năng mơ hồ.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 8–9."
+    },
+    {
+      "id": 17,
+      "sourceId": "b01-q017",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trong môi trường bệnh viện rửa tay nhằm mục đích?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tránh lây nhiễm chéo"
+        },
+        {
+          "key": "B",
+          "text": "Không nhiễm trùng bệnh viện"
+        },
+        {
+          "key": "C",
+          "text": "Diệt trừ vi khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đúng"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: mục tiêu trực tiếp. B: giảm nguy cơ chứ không bảo đảm không nhiễm trùng. C: không diệt hết vi khuẩn. D: không đúng nếu hiểu B và C tuyệt đối; đề cũ có thể kỳ vọng D.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 6–7, 16. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 18,
+      "sourceId": "b01-q018",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dung dịch ngâm dụng cụ trong 5 phút là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aniosyme 0.5% (25ml pha trong 5 lít nước)"
+        },
+        {
+          "key": "B",
+          "text": "Formol 1%"
+        },
+        {
+          "key": "C",
+          "text": "Crezol 5%"
+        },
+        {
+          "key": "D",
+          "text": "Ampholysyne 25ml pha trong 5 lít nước"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: dung dịch enzym làm sạch, có thể có thời gian ngâm 5 phút tùy sản phẩm. B, C, D: không thể suy ra thời gian chỉ từ tên và nồng độ. Cần xác minh hướng dẫn sản phẩm và giáo trình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 8."
+    },
+    {
+      "id": 19,
+      "sourceId": "b01-q019",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Để phòng và chống nhiễm khuẩn, việc nào sau đây là cần thiết?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phá vỡ chuỗi nhiễm khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Cách ly hoàn toàn bệnh nhân"
+        },
+        {
+          "key": "C",
+          "text": "Không để bệnh nhân tiếp xúc với vi khuẩn"
+        },
+        {
+          "key": "D",
+          "text": "Sử dụng tia cực tím trong phòng bệnh"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: cắt đứt đường truyền tác nhân là nguyên lý chung. B: không phải mọi bệnh nhân cần cách ly hoàn toàn. C: không thể loại bỏ mọi tiếp xúc. D: tia UV chỉ là biện pháp bổ trợ.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 6–7."
+    },
+    {
+      "id": 20,
+      "sourceId": "b01-q020",
+      "chapter": 1,
+      "chapterName": "LÝ THUYẾT KHỬ KHUẨN - TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trình tự của rửa tay nội khoa gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lưng bàn tay, lòng bàn tay, ngón cái, gốc các ngón, chụm các đầu ngón, cổ tay"
+        },
+        {
+          "key": "B",
+          "text": "Lưng bàn tay, lòng bàn tay, gốc các ngón, ngón cái, chụm các đầu ngón, cổ tay"
+        },
+        {
+          "key": "C",
+          "text": "Lòng bàn tay, lưng bàn tay, gốc các ngón, ngón cái, chụm các đầu ngón, cổ tay"
+        },
+        {
+          "key": "D",
+          "text": "Lưng bàn tay, lòng bàn tay, gốc các ngón, chụm các đầu ngón, ngón cái, cổ tay"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "C: bắt đầu từ lòng bàn tay, tiếp theo mu tay và các vùng ngón. A, B, D: khởi đầu mu tay, thứ tự không phù hợp mẫu đề. Quy trình chuẩn hiện hành cần học theo hướng dẫn cơ sở.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 17–18."
+    },
+    {
+      "id": 21,
+      "sourceId": "b02-q001",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Khi thực hiện đo nhiệt độ ở nách, thời gian đặt nhiệt kế cần phải đạt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 phút"
+        },
+        {
+          "key": "B",
+          "text": "5 phút"
+        },
+        {
+          "key": "C",
+          "text": "10 phút"
+        },
+        {
+          "key": "D",
+          "text": "15 phút"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Nhiệt kế thủy ngân ở nách thường cần thời gian dài hơn ở miệng; C là mốc dự kiến 10 phút. A, B ngắn hơn; D dài hơn. Nhiệt kế điện tử theo hướng dẫn thiết bị.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 46."
+    },
+    {
+      "id": 22,
+      "sourceId": "b02-q002",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dùng công thức đổi nhiệt độ, 39°C sẽ tương đương với:",
+      "options": [
+        {
+          "key": "A",
+          "text": "102,2°F"
+        },
+        {
+          "key": "B",
+          "text": "100,2°F"
+        },
+        {
+          "key": "C",
+          "text": "99,2°F"
+        },
+        {
+          "key": "D",
+          "text": "105,2°F"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "F = C × 9/5 + 32 = 102,2°F. B, C, D đều không khớp phép tính.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 35."
+    },
+    {
+      "id": 23,
+      "sourceId": "b02-q003",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Những yếu tố sinh lý sau đây sẽ ảnh hưởng đến mạch của người bệnh, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuổi"
+        },
+        {
+          "key": "B",
+          "text": "Giới tính"
+        },
+        {
+          "key": "C",
+          "text": "Vận động"
+        },
+        {
+          "key": "D",
+          "text": "Tình cảm"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, B, C: tuổi, giới tính, vận động đều được liệt kê. D: tình cảm không nằm trong danh sách tại trang 36–37; không đồng nghĩa không ảnh hưởng mạch trong thực tế.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 36–37."
+    },
+    {
+      "id": 24,
+      "sourceId": "b02-q004",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Các yếu tố cần nhận định khi thực hiện đếm mạch cho người bệnh bao gồm, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tần số"
+        },
+        {
+          "key": "B",
+          "text": "Sức bền"
+        },
+        {
+          "key": "C",
+          "text": "Cường độ"
+        },
+        {
+          "key": "D",
+          "text": "Nhịp điệu"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: tần số là số lần/phút. B: sức bền không phải thông số mạch chuẩn. C: cường độ là độ mạnh. D: nhịp điệu là tính đều đặn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 36."
+    },
+    {
+      "id": 25,
+      "sourceId": "b02-q005",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Các trường hợp sau đây không được áp dụng đo nhiệt độ ở miệng, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người bệnh khó chịu"
+        },
+        {
+          "key": "B",
+          "text": "Người bệnh tâm thần"
+        },
+        {
+          "key": "C",
+          "text": "Người bệnh là trẻ em"
+        },
+        {
+          "key": "D",
+          "text": "Người bệnh có vết thương ở miệng"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: khó chịu đơn thuần không phải chống chỉ định tuyệt đối. B, C: người không hợp tác hoặc trẻ nhỏ có nguy cơ cắn nhiệt kế. D: tổn thương miệng làm phương pháp không phù hợp. Tuổi và khả năng hợp tác cần xét cụ thể.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 44."
+    },
+    {
+      "id": 26,
+      "sourceId": "b02-q006",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Khi thực hiện đo nhiệt độ ở miệng, thời gian đặt nhiệt kế cần phải đạt:",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 phút"
+        },
+        {
+          "key": "B",
+          "text": "5 phút"
+        },
+        {
+          "key": "C",
+          "text": "10 phút"
+        },
+        {
+          "key": "D",
+          "text": "15 phút"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: ngắn hơn quy định. B: đúng, chờ 5 phút. C, D: dài hơn thời gian nêu trong sách.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 46."
+    },
+    {
+      "id": 27,
+      "sourceId": "b02-q007",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Các yếu tố sau đây góp phần tạo nên huyết áp, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sức co bóp của tim"
+        },
+        {
+          "key": "B",
+          "text": "Độ đàn hồi của động mạch"
+        },
+        {
+          "key": "C",
+          "text": "Thể tích máu"
+        },
+        {
+          "key": "D",
+          "text": "Yếu tố tâm thần"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: co bóp ảnh hưởng cung lượng tim. B: độ đàn hồi ảnh hưởng huyết áp. C: thể tích máu ảnh hưởng huyết động. D: tâm thần tác động gián tiếp qua thần kinh, không phải yếu tố cơ học trực tiếp.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 39."
+    },
+    {
+      "id": 28,
+      "sourceId": "b02-q008",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Những yếu tố sinh lý sau đây sẽ ảnh hưởng đến huyết áp của người bệnh, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cân nặng"
+        },
+        {
+          "key": "B",
+          "text": "Xúc cảm"
+        },
+        {
+          "key": "C",
+          "text": "Lao động"
+        },
+        {
+          "key": "D",
+          "text": "Thời tiết"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: giáo trình đề cập béo phì. B: cảm xúc, lo lắng. C: vận động. D: thời tiết không được liệt kê ở mục này.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 39–40."
+    },
+    {
+      "id": 29,
+      "sourceId": "b02-q009",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Những yếu tố sinh lý sau đây sẽ ảnh hưởng đến nhịp thở của người bệnh, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lao động"
+        },
+        {
+          "key": "B",
+          "text": "Thời tiết môi trường"
+        },
+        {
+          "key": "C",
+          "text": "Xúc cảm"
+        },
+        {
+          "key": "D",
+          "text": "Nhiệt độ cơ thể"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: lao động, B: trời nắng, C: xúc động đều được nêu ở phần thay đổi sinh lý. D: sốt cao được trình bày trong phần thay đổi bệnh lý.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 38."
+    },
+    {
+      "id": 30,
+      "sourceId": "b02-q010",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Những thay đổi bệnh lý thường gặp ở mạch, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mạch cứng"
+        },
+        {
+          "key": "B",
+          "text": "Mạch mềm"
+        },
+        {
+          "key": "C",
+          "text": "Mạch nhanh"
+        },
+        {
+          "key": "D",
+          "text": "Mạch so le"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A, C, D: mạch cứng, nhanh, so le đều được liệt kê trong mục thay đổi bệnh lý. B: mạch mềm là mô tả sức căng, không nằm trong danh sách này.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 36–37."
+    },
+    {
+      "id": 31,
+      "sourceId": "b02-q011",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "BN được đo nhiệt độ ở miệng kết quả 98,6 độ F tương đương với bao nhiêu độ C?",
+      "options": [
+        {
+          "key": "A",
+          "text": "36,5 độ C"
+        },
+        {
+          "key": "B",
+          "text": "36,7 độ C"
+        },
+        {
+          "key": "C",
+          "text": "37 độ C"
+        },
+        {
+          "key": "D",
+          "text": "37,5 độ C"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "C = (98,6 − 32) × 5/9 = 37°C. A, B, D không đúng phép đổi.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 34–35."
+    },
+    {
+      "id": 32,
+      "sourceId": "b02-q012",
+      "chapter": 2,
+      "chapterName": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Khi nhận định mạch ngoại biên cần phải biết các tính chất nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tần số, cường độ"
+        },
+        {
+          "key": "B",
+          "text": "Cường độ, nhịp điệu"
+        },
+        {
+          "key": "C",
+          "text": "Nhịp điệu, sức căng"
+        },
+        {
+          "key": "D",
+          "text": "Tần số, cường độ, nhịp điệu, sức căng"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A, B, C chỉ nêu hai tính chất. D đầy đủ bốn đặc điểm: tần số, cường độ, nhịp điệu, sức căng.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 1, trang PDF 36."
+    },
+    {
+      "id": 33,
+      "sourceId": "b03-q001",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê các loại dung dịch sử dụng thay băng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nNước hấp vô khuẩn.\nNaCl 0,9% ,Betadine 10% ,Thuốc tím 1/4000 ,Eau Dakin ,Oxy già 8–12 thể tích ,Cồn iod 1%.\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 49–50."
+    },
+    {
+      "id": 34,
+      "sourceId": "b03-q002",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Mục đích của việc chăm sóc vết thương, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thấm hút các dịch tiết."
+        },
+        {
+          "key": "B",
+          "text": "Đắp thuốc vào vết thương."
+        },
+        {
+          "key": "C",
+          "text": "Giảm lo lắng"
+        },
+        {
+          "key": "D",
+          "text": "Che chở ngăn ngừa sự nhiễm khuẩn."
+        },
+        {
+          "key": "E",
+          "text": "Giữ vết thương sạch mau lành."
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: thấm dịch. B: đưa thuốc tại chỗ khi có chỉ định. C: giảm lo lắng không phải mục đích trực tiếp về vết thương. D: bảo vệ khỏi nhiễm khuẩn. E: duy trì sạch, hỗ trợ lành thương.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47."
+    },
+    {
+      "id": 35,
+      "sourceId": "b03-q003",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Kể tên, nồng độ các loại dung dịch dùng để chăm sóc vết thương vô khuẩn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nCồn iod 1% và Betadine 10%\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 49–50, 55. Ký hiệu nồng độ cồn iod trong bản OCR không nhất quán; cần kiểm tra ảnh trang gốc."
+    },
+    {
+      "id": 36,
+      "sourceId": "b03-q004",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Kể tên, nồng độ các loại dung dịch dùng để chăm sóc vết thương nhiễm khuẩn:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nEau Dakin ,Thuốc tím 1/4000,Betadine 10% pha loãng,Cồn iod 1%,Oxy già 8–12 thể tích\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 49–50, 63–66. Ký hiệu nồng độ cồn iod trong bản OCR không nhất quán; cần kiểm tra ảnh trang gốc."
+    },
+    {
+      "id": 37,
+      "sourceId": "b03-q005",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Nguyên tắc CHUNG của chăm sóc vết thương:",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q005-i01",
+          "statement": "Làm nhanh không để trống vết thương lâu.",
+          "answer": true,
+          "explanation": "Đ: thao tác nhanh tránh phơi nhiễm"
+        },
+        {
+          "id": "b03-q005-i02",
+          "statement": "Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì.",
+          "answer": false,
+          "explanation": "S*: là nguyên tắc riêng của dẫn lưu"
+        },
+        {
+          "id": "b03-q005-i03",
+          "statement": "Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong).",
+          "answer": true,
+          "explanation": "Đ: làm sạch từ sạch đến bẩn, thay dụng cụ khi cần"
+        },
+        {
+          "id": "b03-q005-i04",
+          "statement": "Thực hiện đúng chỉ thị về thời gian và dung dịch dùng.",
+          "answer": true,
+          "explanation": "Đ: tuân thủ chỉ định"
+        },
+        {
+          "id": "b03-q005-i05",
+          "statement": "Không thay băng hàng ngày.",
+          "answer": false,
+          "explanation": "S: tần suất tùy tình trạng"
+        },
+        {
+          "id": "b03-q005-i06",
+          "statement": "Dịch tiết phải được thấm hút hết.",
+          "answer": true,
+          "explanation": "Đ: kiểm soát dịch tiết"
+        },
+        {
+          "id": "b03-q005-i07",
+          "statement": "Quan sát vết thương trước khi chăm sóc.",
+          "answer": true,
+          "explanation": "Đ: đánh giá trước chăm sóc"
+        },
+        {
+          "id": "b03-q005-i08",
+          "statement": "Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương.",
+          "answer": false,
+          "explanation": "Chưa chính xác nếu chỉ xét mục nguyên tắc chung; nằm ở mục dẫn lưu (tr. 73)."
+        },
+        {
+          "id": "b03-q005-i09",
+          "statement": "Không nên rửa với dung dịch chậm bốc hơi.",
+          "answer": false,
+          "explanation": "Chưa chính xác nếu chỉ xét mục nguyên tắc chung; là nguyên tắc riêng vết thương vô khuẩn (tr. 54)."
+        },
+        {
+          "id": "b03-q005-i10",
+          "statement": "Giữ đúng phương pháp vô khuẩn tuyệt đối.",
+          "answer": true,
+          "explanation": "Đ: giữ vô khuẩn"
+        },
+        {
+          "id": "b03-q005-i11",
+          "statement": "Không cần bôi, thoa thuốc sát khuẩn lên vết may (thuốc đỏ, pomade…)",
+          "answer": false,
+          "explanation": "S*: nguyên tắc riêng vết may vô khuẩn"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Đúng] Làm nhanh không để trống vết thương lâu. — Đ: thao tác nhanh tránh phơi nhiễm\n2. [Sai] Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì. — S*: là nguyên tắc riêng của dẫn lưu\n3. [Đúng] Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong). — Đ: làm sạch từ sạch đến bẩn, thay dụng cụ khi cần\n4. [Đúng] Thực hiện đúng chỉ thị về thời gian và dung dịch dùng. — Đ: tuân thủ chỉ định\n5. [Sai] Không thay băng hàng ngày. — S: tần suất tùy tình trạng\n6. [Đúng] Dịch tiết phải được thấm hút hết. — Đ: kiểm soát dịch tiết\n7. [Đúng] Quan sát vết thương trước khi chăm sóc. — Đ: đánh giá trước chăm sóc\n8. [Sai] Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương. — Chưa chính xác nếu chỉ xét mục nguyên tắc chung; nằm ở mục dẫn lưu (tr. 73).\n9. [Sai] Không nên rửa với dung dịch chậm bốc hơi. — Chưa chính xác nếu chỉ xét mục nguyên tắc chung; là nguyên tắc riêng vết thương vô khuẩn (tr. 54).\n10. [Đúng] Giữ đúng phương pháp vô khuẩn tuyệt đối. — Đ: giữ vô khuẩn\n11. [Sai] Không cần bôi, thoa thuốc sát khuẩn lên vết may (thuốc đỏ, pomade…) — S*: nguyên tắc riêng vết may vô khuẩn\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47, 54, 73. Phân biệt mục nguyên tắc chung và nguyên tắc riêng; các mệnh đề thiếu vế xử trí không đủ điều kiện chấm chắc chắn."
+    },
+    {
+      "id": 38,
+      "sourceId": "b03-q006",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Nguyên tắc khi chăm sóc vết thương vô khuẩn:",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q006-i01",
+          "statement": "Không cần bôi, thoa thuốc sát khuẩn lên vết may (thuốc đỏ, pomade…)",
+          "answer": true,
+          "explanation": "Đ: không tự ý bôi thuốc"
+        },
+        {
+          "id": "b03-q006-i02",
+          "statement": "Rửa với dung dịch chậm bốc hơi.",
+          "answer": false,
+          "explanation": "S*: không chọn theo tốc độ bay hơi"
+        },
+        {
+          "id": "b03-q006-i03",
+          "statement": "Làm nhanh không để trống vết thương lâu.",
+          "answer": true,
+          "explanation": "Đ: giảm thời gian phơi nhiễm"
+        },
+        {
+          "id": "b03-q006-i04",
+          "statement": "Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì.",
+          "answer": false,
+          "explanation": "S*: nguyên tắc riêng dẫn lưu"
+        },
+        {
+          "id": "b03-q006-i05",
+          "statement": "Thực hiện đúng chỉ thị về thời gian và dung dịch dùng.",
+          "answer": true,
+          "explanation": "Đ: tuân thủ chỉ định"
+        },
+        {
+          "id": "b03-q006-i06",
+          "statement": "Không thay băng hàng ngày.",
+          "answer": true,
+          "explanation": "Đ*: không bắt buộc thay mỗi ngày nếu băng sạch, tùy quy trình"
+        },
+        {
+          "id": "b03-q006-i07",
+          "statement": "Dịch tiết phải được thấm hút hết.",
+          "answer": true,
+          "explanation": "Đ: kiểm soát dịch"
+        },
+        {
+          "id": "b03-q006-i08",
+          "statement": "Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương.",
+          "answer": null,
+          "explanation": "Nội dung nằm trong nguyên tắc riêng của dẫn lưu (trang PDF 73); phạm vi câu hỏi không rõ nên không tự chấm."
+        },
+        {
+          "id": "b03-q006-i09",
+          "statement": "Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong).",
+          "answer": true,
+          "explanation": "Đ*: ưu tiên sạch đến bẩn"
+        },
+        {
+          "id": "b03-q006-i10",
+          "statement": "Thời gian qui định cắt chỉ từ 7 – 12 ngày, ở mặt có thể cắt sớm hơn vào ngày thứ 5 để tránh sẹo.",
+          "answer": true,
+          "explanation": "Đ*: thời điểm cắt chỉ tùy vị trí và y lệnh"
+        },
+        {
+          "id": "b03-q006-i11",
+          "statement": "Quan sát vết thương trước khi chăm sóc.",
+          "answer": true,
+          "explanation": "Đ: đánh giá"
+        },
+        {
+          "id": "b03-q006-i12",
+          "statement": "Giữ đúng phương pháp vô khuẩn tuyệt đối.",
+          "answer": true,
+          "explanation": "Đ: vô khuẩn"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Đúng] Không cần bôi, thoa thuốc sát khuẩn lên vết may (thuốc đỏ, pomade…) — Đ: không tự ý bôi thuốc\n2. [Sai] Rửa với dung dịch chậm bốc hơi. — S*: không chọn theo tốc độ bay hơi\n3. [Đúng] Làm nhanh không để trống vết thương lâu. — Đ: giảm thời gian phơi nhiễm\n4. [Sai] Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì. — S*: nguyên tắc riêng dẫn lưu\n5. [Đúng] Thực hiện đúng chỉ thị về thời gian và dung dịch dùng. — Đ: tuân thủ chỉ định\n6. [Đúng] Không thay băng hàng ngày. — Đ*: không bắt buộc thay mỗi ngày nếu băng sạch, tùy quy trình\n7. [Đúng] Dịch tiết phải được thấm hút hết. — Đ: kiểm soát dịch\n8. [Cần rà soát] Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương. — Nội dung nằm trong nguyên tắc riêng của dẫn lưu (trang PDF 73); phạm vi câu hỏi không rõ nên không tự chấm.\n9. [Đúng] Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong). — Đ*: ưu tiên sạch đến bẩn\n10. [Đúng] Thời gian qui định cắt chỉ từ 7 – 12 ngày, ở mặt có thể cắt sớm hơn vào ngày thứ 5 để tránh sẹo. — Đ*: thời điểm cắt chỉ tùy vị trí và y lệnh\n11. [Đúng] Quan sát vết thương trước khi chăm sóc. — Đ: đánh giá\n12. [Đúng] Giữ đúng phương pháp vô khuẩn tuyệt đối. — Đ: vô khuẩn\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47, 54–55. Phân biệt mục nguyên tắc chung và nguyên tắc riêng; các mệnh đề thiếu vế xử trí không đủ điều kiện chấm chắc chắn."
+    },
+    {
+      "id": 39,
+      "sourceId": "b03-q007",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Nguyên tắc khi chăm sóc vết thương nhiễm khuẩn:",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q007-i01",
+          "statement": "Không thay băng hàng ngày.",
+          "answer": false,
+          "explanation": "S: tần suất tùy dịch và nhiễm khuẩn"
+        },
+        {
+          "id": "b03-q007-i02",
+          "statement": "Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì.",
+          "answer": false,
+          "explanation": "S*: riêng dẫn lưu"
+        },
+        {
+          "id": "b03-q007-i03",
+          "statement": "Dịch tiết phải được thấm hút hết.",
+          "answer": true,
+          "explanation": "Đ: kiểm soát dịch"
+        },
+        {
+          "id": "b03-q007-i04",
+          "statement": "Làm nhanh không để trống vết thương lâu.",
+          "answer": true,
+          "explanation": "Đ: tránh phơi nhiễm"
+        },
+        {
+          "id": "b03-q007-i05",
+          "statement": "Hàng ngày thay băng quan sát xem vết thương tiến triển tốt hay xấu để thay đổi dung dịch sát khuẩn cho thích hợp.",
+          "answer": true,
+          "explanation": "Đ*: theo dõi thường xuyên, không nhất thiết mọi vết thương thay hàng ngày"
+        },
+        {
+          "id": "b03-q007-i06",
+          "statement": "Thời gian qui định cắt chỉ từ 7 – 12 ngày, ở mặt có thể cắt sớm hơn vào ngày thứ 5 để tránh sẹo.",
+          "answer": false,
+          "explanation": "S*: mốc cắt chỉ không áp dụng chung vết nhiễm"
+        },
+        {
+          "id": "b03-q007-i07",
+          "statement": "Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong).",
+          "answer": true,
+          "explanation": "Đ*: sạch đến bẩn"
+        },
+        {
+          "id": "b03-q007-i08",
+          "statement": "Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt.",
+          "answer": true,
+          "explanation": "Theo PNT Tập 2 trang PDF 63: vết thương rịn máu có thể rửa bằng oxy già rồi đắp gạc và băng nén. Đây là hướng dẫn trong giáo trình cũ, không mặc nhiên áp dụng lâm sàng."
+        },
+        {
+          "id": "b03-q007-i09",
+          "statement": "Quan sát vết thương trước khi chăm sóc.",
+          "answer": true,
+          "explanation": "Đ: đánh giá"
+        },
+        {
+          "id": "b03-q007-i10",
+          "statement": "Nếu chất bài tiết ở vết thương quá đặc, mặt vết thương đóng một lớp mủ khó rửa hoặc vết thương có nhiều chất nhầy",
+          "answer": null,
+          "explanation": "?: mệnh đề chưa hoàn chỉnh"
+        },
+        {
+          "id": "b03-q007-i11",
+          "statement": "Nếu nhiều dịch tiết, phải đắp nhiều gòn bao thấm hút.",
+          "answer": true,
+          "explanation": "Đ*: dùng băng thấm hút thích hợp"
+        },
+        {
+          "id": "b03-q007-i12",
+          "statement": "Không nên rửa với dung dịch chậm bốc hơi.",
+          "answer": false,
+          "explanation": "S*: không lấy tốc độ bay hơi làm tiêu chí chung"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Sai] Không thay băng hàng ngày. — S: tần suất tùy dịch và nhiễm khuẩn\n2. [Sai] Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì. — S*: riêng dẫn lưu\n3. [Đúng] Dịch tiết phải được thấm hút hết. — Đ: kiểm soát dịch\n4. [Đúng] Làm nhanh không để trống vết thương lâu. — Đ: tránh phơi nhiễm\n5. [Đúng] Hàng ngày thay băng quan sát xem vết thương tiến triển tốt hay xấu để thay đổi dung dịch sát khuẩn cho thích hợp. — Đ*: theo dõi thường xuyên, không nhất thiết mọi vết thương thay hàng ngày\n6. [Sai] Thời gian qui định cắt chỉ từ 7 – 12 ngày, ở mặt có thể cắt sớm hơn vào ngày thứ 5 để tránh sẹo. — S*: mốc cắt chỉ không áp dụng chung vết nhiễm\n7. [Đúng] Rửa trong vết thương trước, xung quanh sau (làm ngược lại khi vết thương quá dơ, nhưng phải thay kềm khi rửa bên trong). — Đ*: sạch đến bẩn\n8. [Đúng] Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt. — Theo PNT Tập 2 trang PDF 63: vết thương rịn máu có thể rửa bằng oxy già rồi đắp gạc và băng nén. Đây là hướng dẫn trong giáo trình cũ, không mặc nhiên áp dụng lâm sàng.\n9. [Đúng] Quan sát vết thương trước khi chăm sóc. — Đ: đánh giá\n10. [Cần rà soát] Nếu chất bài tiết ở vết thương quá đặc, mặt vết thương đóng một lớp mủ khó rửa hoặc vết thương có nhiều chất nhầy — ?: mệnh đề chưa hoàn chỉnh\n11. [Đúng] Nếu nhiều dịch tiết, phải đắp nhiều gòn bao thấm hút. — Đ*: dùng băng thấm hút thích hợp\n12. [Sai] Không nên rửa với dung dịch chậm bốc hơi. — S*: không lấy tốc độ bay hơi làm tiêu chí chung\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47, 63–64. Phân biệt mục nguyên tắc chung và nguyên tắc riêng; các mệnh đề thiếu vế xử trí không đủ điều kiện chấm chắc chắn."
+    },
+    {
+      "id": 40,
+      "sourceId": "b03-q008",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Nguyên tắc khi chăm sóc vết thương dẫn lưu tim vải:",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q008-i01",
+          "statement": "Thấm ướt tim vải trước khi nhét vào (bằng dung dịch sát khuẩn).",
+          "answer": true,
+          "explanation": "Đ*: làm ẩm theo chỉ định vật liệu"
+        },
+        {
+          "id": "b03-q008-i02",
+          "statement": "Quan sát vết thương trước khi chăm sóc.",
+          "answer": true,
+          "explanation": "Đ: đánh giá"
+        },
+        {
+          "id": "b03-q008-i03",
+          "statement": "Không nên rửa với dung dịch chậm bốc hơi.",
+          "answer": false,
+          "explanation": "S*: không lấy độ bay hơi làm tiêu chí"
+        },
+        {
+          "id": "b03-q008-i04",
+          "statement": "Làm nhanh không để trống vết thương lâu.",
+          "answer": true,
+          "explanation": "Đ: tránh phơi nhiễm"
+        },
+        {
+          "id": "b03-q008-i05",
+          "statement": "Những ngày đầu nhiều dịch nhét tận đáy, những ngày sau bớt dịch thì nhét tim vải cạn dần.",
+          "answer": true,
+          "explanation": "Đ*: mức nhét theo khoang và đánh giá, không ép"
+        },
+        {
+          "id": "b03-q008-i06",
+          "statement": "Nếu chất bài tiết ở vết thương quá đặc, mặt vết thương đóng một lớp mủ khó rửa hoặc vết thương có nhiều chất nhầy",
+          "answer": null,
+          "explanation": "?: mệnh đề thiếu phần kết"
+        },
+        {
+          "id": "b03-q008-i07",
+          "statement": "Khi nhét không nén chặt để tim vải dễ thấm hút dịch tiết.",
+          "answer": true,
+          "explanation": "Đ: không nén chặt"
+        },
+        {
+          "id": "b03-q008-i08",
+          "statement": "Nếu nhiều dịch tiết, phải đắp nhiều gòn bao thấm hút.",
+          "answer": true,
+          "explanation": "Đ: kiểm soát dịch bằng băng phù hợp"
+        },
+        {
+          "id": "b03-q008-i09",
+          "statement": "Có thể nhét nhiều tim vải nhưng mỗi tim vải phải chừa mối bên ngoài.",
+          "answer": true,
+          "explanation": "Đ: chừa đầu để lấy ra và kiểm đếm"
+        },
+        {
+          "id": "b03-q008-i10",
+          "statement": "Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt.",
+          "answer": false,
+          "explanation": "S*: oxy già không dùng thường quy"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Đúng] Thấm ướt tim vải trước khi nhét vào (bằng dung dịch sát khuẩn). — Đ*: làm ẩm theo chỉ định vật liệu\n2. [Đúng] Quan sát vết thương trước khi chăm sóc. — Đ: đánh giá\n3. [Sai] Không nên rửa với dung dịch chậm bốc hơi. — S*: không lấy độ bay hơi làm tiêu chí\n4. [Đúng] Làm nhanh không để trống vết thương lâu. — Đ: tránh phơi nhiễm\n5. [Đúng] Những ngày đầu nhiều dịch nhét tận đáy, những ngày sau bớt dịch thì nhét tim vải cạn dần. — Đ*: mức nhét theo khoang và đánh giá, không ép\n6. [Cần rà soát] Nếu chất bài tiết ở vết thương quá đặc, mặt vết thương đóng một lớp mủ khó rửa hoặc vết thương có nhiều chất nhầy — ?: mệnh đề thiếu phần kết\n7. [Đúng] Khi nhét không nén chặt để tim vải dễ thấm hút dịch tiết. — Đ: không nén chặt\n8. [Đúng] Nếu nhiều dịch tiết, phải đắp nhiều gòn bao thấm hút. — Đ: kiểm soát dịch bằng băng phù hợp\n9. [Đúng] Có thể nhét nhiều tim vải nhưng mỗi tim vải phải chừa mối bên ngoài. — Đ: chừa đầu để lấy ra và kiểm đếm\n10. [Sai] Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt. — S*: oxy già không dùng thường quy\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47, 63–64, 68. Phân biệt mục nguyên tắc chung và nguyên tắc riêng; các mệnh đề thiếu vế xử trí không đủ điều kiện chấm chắc chắn."
+    },
+    {
+      "id": 41,
+      "sourceId": "b03-q009",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Nguyên tắc khi chăm sóc vết thương có ống dẫn lưu (drain):",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q009-i01",
+          "statement": "Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt.",
+          "answer": false,
+          "explanation": "S*: oxy già không phải nguyên tắc dẫn lưu"
+        },
+        {
+          "id": "b03-q009-i02",
+          "statement": "Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì.",
+          "answer": true,
+          "explanation": "Đ: xác định loại dẫn lưu"
+        },
+        {
+          "id": "b03-q009-i03",
+          "statement": "Nên theo đúng chỉ thị của BS về xoay ống, rút ống, rút lên cắt bớt ống.",
+          "answer": true,
+          "explanation": "Đ: theo y lệnh"
+        },
+        {
+          "id": "b03-q009-i04",
+          "statement": "Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương.",
+          "answer": true,
+          "explanation": "Đ: theo dõi dịch"
+        },
+        {
+          "id": "b03-q009-i05",
+          "statement": "Thấm ướt tim vải trước khi nhét vào (bằng dung dịch sát khuẩn).",
+          "answer": false,
+          "explanation": "S: riêng tim vải"
+        },
+        {
+          "id": "b03-q009-i06",
+          "statement": "Những ngày đầu nhiều dịch nhét tận đáy, những ngày sau bớt dịch thì nhét tim vải cạn dần.",
+          "answer": false,
+          "explanation": "S: riêng tim vải"
+        },
+        {
+          "id": "b03-q009-i07",
+          "statement": "Khi nhét không nén chặt để tim vải dễ thấm hút dịch tiết.",
+          "answer": false,
+          "explanation": "S: riêng tim vải"
+        },
+        {
+          "id": "b03-q009-i08",
+          "statement": "Có thể nhét nhiều tim vải nhưng mỗi tim vải phải chừa mối bên ngoài.",
+          "answer": false,
+          "explanation": "S: riêng tim vải"
+        },
+        {
+          "id": "b03-q009-i09",
+          "statement": "Khi thay băng phải đảm bảo vô khuẩn, nếu không vi khuẩn có thể theo ống vào làm nhiễm trùng ngược dòng.",
+          "answer": true,
+          "explanation": "Đ: ngăn nhiễm ngược dòng"
+        },
+        {
+          "id": "b03-q009-i10",
+          "statement": "Đặt BN thường xuyên nghiêng về phía có ống dẫn lưu để dịch tiết dễ chảy ra.",
+          "answer": true,
+          "explanation": "Theo PNT Tập 2 trang PDF 73, đặt BN nghiêng về phía có ống dẫn lưu để dịch dễ chảy. Tư thế thực tế tùy tình trạng và loại dẫn lưu."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Sai] Đối với vết thương rịn máu có thể rửa bằng oxy già, sau đó đắp gạc và băng nén chặt. — S*: oxy già không phải nguyên tắc dẫn lưu\n2. [Đúng] Khi chăm sóc vết thương có ống dẫn lưu phải biết rõ dẫn lưu gì và BN mổ gì. — Đ: xác định loại dẫn lưu\n3. [Đúng] Nên theo đúng chỉ thị của BS về xoay ống, rút ống, rút lên cắt bớt ống. — Đ: theo y lệnh\n4. [Đúng] Khi thay băng phải quan sát, so sánh lượng dịch tiết ra để theo dõi diễn tiến của vết thương. — Đ: theo dõi dịch\n5. [Sai] Thấm ướt tim vải trước khi nhét vào (bằng dung dịch sát khuẩn). — S: riêng tim vải\n6. [Sai] Những ngày đầu nhiều dịch nhét tận đáy, những ngày sau bớt dịch thì nhét tim vải cạn dần. — S: riêng tim vải\n7. [Sai] Khi nhét không nén chặt để tim vải dễ thấm hút dịch tiết. — S: riêng tim vải\n8. [Sai] Có thể nhét nhiều tim vải nhưng mỗi tim vải phải chừa mối bên ngoài. — S: riêng tim vải\n9. [Đúng] Khi thay băng phải đảm bảo vô khuẩn, nếu không vi khuẩn có thể theo ống vào làm nhiễm trùng ngược dòng. — Đ: ngăn nhiễm ngược dòng\n10. [Đúng] Đặt BN thường xuyên nghiêng về phía có ống dẫn lưu để dịch tiết dễ chảy ra. — Theo PNT Tập 2 trang PDF 73, đặt BN nghiêng về phía có ống dẫn lưu để dịch dễ chảy. Tư thế thực tế tùy tình trạng và loại dẫn lưu.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 73. Phân biệt mục nguyên tắc chung và nguyên tắc riêng; các mệnh đề thiếu vế xử trí không đủ điều kiện chấm chắc chắn."
+    },
+    {
+      "id": 42,
+      "sourceId": "b03-q010",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "true_false_checklist",
+      "question": "Khi thay băng vết thương nên rửa từ ngoài vào trong:",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b03-q010-i01",
+          "statement": "Khi thay băng vết thương nên rửa từ ngoài vào trong:",
+          "answer": false,
+          "explanation": "Sai: ưu tiên rửa từ vùng sạch đến vùng bẩn; không mặc định từ ngoài vào trong."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "1. [Sai] Khi thay băng vết thương nên rửa từ ngoài vào trong: — Sai: ưu tiên rửa từ vùng sạch đến vùng bẩn; không mặc định từ ngoài vào trong.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 47, 53."
+    },
+    {
+      "id": 43,
+      "sourceId": "b03-q011",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dấu hiệu sớm nhất của vết thương vô khuẩn bị nhiễm trùng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đỏ chân chỉ"
+        },
+        {
+          "key": "B",
+          "text": "Sưng nề vết thương"
+        },
+        {
+          "key": "C",
+          "text": "Đau tại vết thương"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đúng"
+        }
+      ],
+      "answer": null,
+      "answerLabels": [],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: đỏ chân chỉ. B: sưng nề. C: đau tăng. Cả ba có thể là dấu hiệu sớm; không thể khẳng định một dấu hiệu xuất hiện sớm nhất trong mọi trường hợp. D là đáp án bao quát.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 55. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 44,
+      "sourceId": "b03-q012",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Bệnh nhân Nguyễn Thị A ,70 tuổi nhập viện với chẩn đoán viêm phúc mạc do thủng dạ dày BN đã được phẩu thuật. Hiện tại BN sốt cao 39 độ C ,than đau nhiều nơi vết thương, bạn nên làm điều gì trước tiên cho BN",
+      "options": [
+        {
+          "key": "A",
+          "text": "Báo bác sĩ vết thương bị nhiễm trùng"
+        },
+        {
+          "key": "B",
+          "text": "Mở băng quan sát vết thương"
+        },
+        {
+          "key": "C",
+          "text": "Lấy dấu hiệu sinh tồn cho bệnh nhân"
+        },
+        {
+          "key": "D",
+          "text": "Mở băng quan sát vết thương và trao đổi với bác sĩ"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: chưa xác định được nhiễm trùng. B: quan sát cần thiết nhưng không ưu tiên hơn đánh giá toàn thân. C: kiểm tra sinh hiệu và đánh giá nhanh nguy cơ nhiễm khuẩn nặng. D: thực hiện sau hoặc song song với đánh giá và báo bác sĩ khi cần.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 51–52, 55."
+    },
+    {
+      "id": 45,
+      "sourceId": "b03-q013",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Bệnh nhân Nguyễn Văn B 70 tuổi nhập viện với chẩn đoán viêm phúc mạc do ruột thừa vỡ BN đã được phẩu thuật  Hiện tại BN có vết thương vô khuẩn vùng bụng dài 10cm ,ống dẫn lưu vùng túi cung douglas và 1 vết loét hoại tử vùng xương cùng. Hãy chọn dung dịch dùng để rửa vết thương loét",
+      "options": [
+        {
+          "key": "A",
+          "text": "Betadin 10%"
+        },
+        {
+          "key": "B",
+          "text": "Cồn iode 1%"
+        },
+        {
+          "key": "C",
+          "text": "Nước muối hoặc Prontosan"
+        },
+        {
+          "key": "D",
+          "text": "Nước muối sinh lý hoặc Prontosan"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A, B: sát khuẩn mạnh có thể gây độc tế bào, không dùng thường quy để rửa loét. C: nước muối không rõ nồng độ. D: NaCl 0,9% hoặc dung dịch rửa phù hợp như Prontosan là lựa chọn cụ thể hơn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 49–50. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 46,
+      "sourceId": "b03-q014",
+      "chapter": 3,
+      "chapterName": "CHĂM SÓC VẾT THƯƠNG",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dung dịch nào sau đây dùng để rửa vết thương vô khuẩn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Betadin 10%"
+        },
+        {
+          "key": "B",
+          "text": "Cồn iode 1%"
+        },
+        {
+          "key": "C",
+          "text": "Nước muối sinh lý"
+        },
+        {
+          "key": "D",
+          "text": "Thuốc tím 1/4000"
+        }
+      ],
+      "answer": null,
+      "answerLabels": [],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A, B: sát khuẩn da hoặc dùng theo chỉ định, không phải lựa chọn rửa thường quy. C: NaCl 0,9% làm sạch ít gây tổn thương mô. D: thuốc tím không dùng thường quy.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 49–50, 53, 55. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 47,
+      "sourceId": "b04-q001",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trong trường hợp người bệnh không ăn uống được thì dung dịch nào sau đây dùng để nuôi dưỡng người bệnh:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lactate Ringer"
+        },
+        {
+          "key": "B",
+          "text": "Alversin"
+        },
+        {
+          "key": "C",
+          "text": "NaCl 0,9%"
+        },
+        {
+          "key": "D",
+          "text": "NaHCO3 1,4%"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A, C: bù dịch và điện giải, không đủ dinh dưỡng. B: Alversin là dung dịch acid amin. D: bicarbonat điều chỉnh kiềm toan.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 138."
+    },
+    {
+      "id": 48,
+      "sourceId": "b04-q002",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dung dịch nào sau đây là dung dịch đẳng trương:",
+      "options": [
+        {
+          "key": "A",
+          "text": "NaCl 0,9%"
+        },
+        {
+          "key": "B",
+          "text": "NaCl 10%"
+        },
+        {
+          "key": "C",
+          "text": "Glucose 10%"
+        },
+        {
+          "key": "D",
+          "text": "NaHCO3 8,4%"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: NaCl 0,9% gần đẳng trương huyết tương. B, C, D: đều là dung dịch ưu trương ở nồng độ nêu.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 139."
+    },
+    {
+      "id": 49,
+      "sourceId": "b04-q003",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Tai biến có thể xảy ra khi truyền dịch, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sốc"
+        },
+        {
+          "key": "B",
+          "text": "Cong kim"
+        },
+        {
+          "key": "C",
+          "text": "Phồng nơi tiêm"
+        },
+        {
+          "key": "D",
+          "text": "Phù phổi cấp"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: sốc là tai biến toàn thân. B: cong kim là sự cố dụng cụ, không phải tai biến trực tiếp của người bệnh trong phân loại này. C: thoát dịch. D: quá tải tuần hoàn gây phù phổi.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140."
+    },
+    {
+      "id": 50,
+      "sourceId": "b04-q004",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trường hợp nào sau đây sẽ không được truyền dịch:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hôn mê"
+        },
+        {
+          "key": "B",
+          "text": "Ngộ độc"
+        },
+        {
+          "key": "C",
+          "text": "Bệnh tim nặng"
+        },
+        {
+          "key": "D",
+          "text": "Mất nước, mất máu"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, B, D: có thể cần truyền dịch tùy nguyên nhân. C: bệnh tim nặng có nguy cơ quá tải; không phải chống chỉ định tuyệt đối mọi truyền dịch, cần chỉ định và theo dõi.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140."
+    },
+    {
+      "id": 51,
+      "sourceId": "b04-q005",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Truyền dịch nhằm mục đích:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bù lượng máu mất"
+        },
+        {
+          "key": "B",
+          "text": "Lợi tiểu"
+        },
+        {
+          "key": "C",
+          "text": "Cầm máu"
+        },
+        {
+          "key": "D",
+          "text": "Cung cấp oxy cho tế bào"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: có thể hiểu là hồi phục khối lượng tuần hoàn khi mất máu, nên dễ gây tranh luận. B: lợi tiểu được liệt kê trực tiếp. C, D: thuộc mục đích truyền máu tại trang 141.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 138, 141."
+    },
+    {
+      "id": 52,
+      "sourceId": "b04-q006",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Hãy liệt kê các tai biến có thể xảy ra cho bệnh nhân khi truyền dịch?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nDịch không chảy\nPhồng nơi tiêm\nNhiễm khuẩn nơi tiêm\nSốc\nPhù phổi cấp\nTắc mạch phổi\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140."
+    },
+    {
+      "id": 53,
+      "sourceId": "b04-q007",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Trình bày những nguyên tắc khi truyền dung dịch?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nDịch truyền và các dụng cụ phải tuyệt đối vô khuẩn.\nKhi tiến hành kỹ thuật phải đúng quy cách, bảo đảm vô khuẩn đến khi kết thúc.\nĐảm bảo áp lực dịch truyền cao hơn áp lực máu bệnh nhân.\nTốc độ chảy của dịch truyền phải theo đúng y lệnh.\nKiểm soát dây truyền không còn bóng khí mới truyền cho bệnh nhân.\nChọn tĩnh mạch thẳng, tránh khớp (để giữ được lâu) và tiêm từ dưới lên.\nTheo dõi chặt chẽ tình trạng bệnh nhân trước, trong và sau khi truyền.\nPhát hiện sớm các dấu hiệu phản ứng để xử lý kịp thời.\nKhông để lưu kim quá 24 giờ trong cùng một vị trí.\nNơi tiếp xúc giữa kim và mặt da phải giữ vô khuẩn.\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 139–140."
+    },
+    {
+      "id": 54,
+      "sourceId": "b04-q008",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Một số bệnh lý khi truyền dung dịch người Điều dưỡng cần để ý theo dõi sát:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suy tim"
+        },
+        {
+          "key": "B",
+          "text": "Tăng áp lực nội sọ"
+        },
+        {
+          "key": "C",
+          "text": "Tiêu chảy"
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: suy tim dễ quá tải dịch. B: tăng áp lực nội sọ cần kiểm soát loại dịch và huyết động. C: tiêu chảy cũng cần theo dõi, nhưng A và B là nhóm nguy cơ đặc biệt theo đề. D: bao gồm A và B.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 55,
+      "sourceId": "b04-q009",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Chai dịch truyền không được để quá:",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 giờ"
+        },
+        {
+          "key": "B",
+          "text": "12 giờ"
+        },
+        {
+          "key": "C",
+          "text": "24 giờ"
+        },
+        {
+          "key": "D",
+          "text": "48 giờ"
+        }
+      ],
+      "answer": null,
+      "answerLabels": [],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): C: dự kiến 24 giờ theo đề. A, B, D: không thể dùng chung cho mọi loại dịch. Thời hạn thực tế tùy loại dịch, thuốc pha, bộ dây và quy định cơ sở.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 147–151. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 56,
+      "sourceId": "b04-q010",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Kim luồn chỉ được dùng khi người bệnh:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hôn mê"
+        },
+        {
+          "key": "B",
+          "text": "Truyền dịch kéo dài nhiều ngày"
+        },
+        {
+          "key": "C",
+          "text": "Dùng thuốc qua đường tĩnh mạch nhiều lần/ngày"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: hôn mê có thể cần đường truyền. B: truyền nhiều ngày. C: dùng thuốc tĩnh mạch lặp lại. D: bao quát, nhưng hôn mê đơn thuần không bắt buộc đặt kim luồn.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 139, 151. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 57,
+      "sourceId": "b04-q011",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Kim luồn chỉ được thay mỗi:",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 giờ"
+        },
+        {
+          "key": "B",
+          "text": "48 giờ"
+        },
+        {
+          "key": "C",
+          "text": "72 giờ"
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: 24 giờ được nêu cho lưu kim thông thường tại trang 140. B: 48 giờ không được nêu ở mục kim luồn. C: 72 giờ được nêu tại trang 151. D: không phù hợp vì B chưa có căn cứ.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140, 151."
+    },
+    {
+      "id": 58,
+      "sourceId": "b04-q012",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Tai biến khi truyền dịch do kỹ thuật của Điều dưỡng, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuyên tắc mạch do khí"
+        },
+        {
+          "key": "B",
+          "text": "Viêm tĩnh mạch"
+        },
+        {
+          "key": "C",
+          "text": "Phù nơi tiêm"
+        },
+        {
+          "key": "D",
+          "text": "Hoại tử mô"
+        }
+      ],
+      "answer": null,
+      "answerLabels": [],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: khí vào đường truyền. B: viêm tĩnh mạch có thể liên quan kỹ thuật hoặc thuốc. C: thoát dịch do lệch kim. D: đề có thể xếp hoại tử vào tác dụng thuốc, nhưng thoát mạch do kỹ thuật cũng có thể gây hoại tử; không có ngoại trừ tuyệt đối.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 140. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 59,
+      "sourceId": "b04-q013",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Vị trí thường để thử phản ứng thuốc cho BN? Giải thích lý do chọn vị trí đó?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\n1/3 trên mặt trước trong cẳng tay vì ùng da tương đối mỏng, dễ quan sát và đánh giá phản ứng tại chỗ sau tiêm trong da.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 117–118."
+    },
+    {
+      "id": 60,
+      "sourceId": "b04-q014",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Sau khi tiêm thuốc 5 phút, BN cảm giác khó thở, nặng ngực, đo huyết áp 80/50 mmHg, mạch 100 lần/phút. Hãy cho biết lý do BN xuất hiện triệu chứng trên và trình bày cách xử trí.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nNghi sốc phản vệ do thuốc\nCách xử trí:\n1. Ngừng ngay việc tiêm thuốc hoặc tiếp xúc với dị nguyên\n2. Gọi hỗ trợ cấp cứu, báo bác sĩ và kích hoạt quy trình cấp cứu phản vệ\n3. Cho bệnh nhân nằm tại chỗ, tư thế phù hợp tình trạng hô hấp và huyết động\n4. Tiêm bắp adrenalin ngay theo phác đồ phản vệ của Bộ Y tế\n5. Đánh giá và đảm bảo đường thở, hỗ trợ thở oxy, theo dõi SpO₂, huyết áp, mạch và nhịp thở\n6. Thiết lập đường truyền tĩnh mạch, bù dịch phù hợp theo phác đồ\n7. Theo dõi liên tục, chuẩn bị hồi sức tim phổi nếu tình trạng diễn tiến nặng\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 119–120."
+    },
+    {
+      "id": 61,
+      "sourceId": "b04-q015",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Tại sao khi tiêm tĩnh mạch phải lùi nòng, kéo nhẹ ra ngoài để kiểm tra có máu hay không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nĐể kiểm tra đầu kim đã nằm trong lòng tĩnh mạch hay chưa\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 135."
+    },
+    {
+      "id": 62,
+      "sourceId": "b04-q016",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dấu hiệu nào dưới đây cần phải lưu ý đến tình trạng tổn thương thần kinh khi tiêm bắp:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đau trong quá trình tiêm"
+        },
+        {
+          "key": "B",
+          "text": "Nổi mề đay, khó thở"
+        },
+        {
+          "key": "C",
+          "text": "Nôn mửa"
+        },
+        {
+          "key": "D",
+          "text": "Đau, ngứa và tê bì tại vị trí tiêm"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: đau đơn thuần không đặc hiệu. B: gợi ý phản vệ. C: không đặc hiệu tổn thương thần kinh. D: đau kèm dị cảm, tê bì gợi ý kích thích hoặc tổn thương thần kinh.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 101. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 63,
+      "sourceId": "b04-q017",
+      "chapter": 4,
+      "chapterName": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Chọn hành động an toàn nhất của người điều dưỡng để ngăn ngừa sự lây nhiễm bệnh sau khi rút kim ra khỏi vị trí tiêm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng nắp kim lại, bỏ vào thùng hủy kim"
+        },
+        {
+          "key": "B",
+          "text": "Yêu cầu BN đóng nắp kim lại"
+        },
+        {
+          "key": "C",
+          "text": "Để nắp kim trên giường bệnh, đậy nắp lại"
+        },
+        {
+          "key": "D",
+          "text": "Cho bơm tiêm vừa rút ra khỏi vị trí tiêm vào thùng hủy kim"
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A, B, C: đậy nắp kim bằng tay làm tăng nguy cơ kim đâm. D: bỏ ngay cả bơm kim vào hộp sắc nhọn phù hợp, không đậy lại.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 115, 127, 130. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 64,
+      "sourceId": "b05-q001",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Trình bày tầm quan trọng của dinh dưỡng đối với cơ thể người bệnh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nThức ăn là thành phần chính cung cấp các chất và năng lượng cho cơ thể con người.\nĂn uống có vai trò ngang như thuốc trong điều trị bệnh, vì thế người bệnh phải tuân thủ chế độ ăn mà thầy thuốc quy định và tùy thuộc mức độ dung nạp.\nĐể đáp ứng nhu cầu vật chất và năng lượng, có thể đưa chất dinh dưỡng vào cơ thể qua đường miệng, ống thông mũi (miệng)-dạ dày, đường tĩnh mạch, ống thông trực tràng hoặc mở dạ dày ra da.\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 5–6."
+    },
+    {
+      "id": 65,
+      "sourceId": "b05-q002",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê các ưu điểm và khuyết điểm của các phương pháp nuôi dưỡng qua đường tiêm truyền tĩnh mạch.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nƯu điểm:\nĐưa ngay vào máu một số chất có thể sử dụng được.\nKhuyết điểm:\nĐắt tiền.\nKhông đủ hết các loại dinh dưỡng.\nKhông dùng lâu dài được.\nLàm cho cơ quan tiêu hóa kém hoạt động.\nGây ra nhiều biến cố như sốc, nhiễm trùng (viêm đường tĩnh mạch, tắc mạch, dị ứng...).\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 12."
+    },
+    {
+      "id": 66,
+      "sourceId": "b05-q003",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Liệt kê các KHUYẾT ĐIỂM của phương pháp nuôi ăn qua ống thông mũi - dạ dày.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q003-i01",
+          "statement": "Đưa ống vào nhầm đường.",
+          "answer": true,
+          "explanation": "Đ: nguy cơ đặt nhầm đường"
+        },
+        {
+          "id": "b05-q003-i02",
+          "statement": "Thức ăn đầy đủ chất dinh dưỡng và năng lượng.",
+          "answer": false,
+          "explanation": "S: đây là ưu điểm"
+        },
+        {
+          "id": "b05-q003-i03",
+          "statement": "Người bệnh có cảm giác khó chịu khi đặt và lưu ống.",
+          "answer": true,
+          "explanation": "Đ: kích thích mũi họng"
+        },
+        {
+          "id": "b05-q003-i04",
+          "statement": "Ống dễ bị tuột ra ngoài.",
+          "answer": true,
+          "explanation": "Đ: nguy cơ tuột"
+        },
+        {
+          "id": "b05-q003-i05",
+          "statement": "Xảy ra nhiều biến cố như: sốc, nhiễm trùng",
+          "answer": false,
+          "explanation": "S*: sốc không phải biến cố điển hình riêng, nhiễm trùng có thể xảy ra"
+        },
+        {
+          "id": "b05-q003-i06",
+          "statement": "Không có cảm giác ăn ngon miệng.",
+          "answer": true,
+          "explanation": "Đ: mất trải nghiệm ăn uống"
+        },
+        {
+          "id": "b05-q003-i07",
+          "statement": "Có thể áp dụng lâu dài.",
+          "answer": false,
+          "explanation": "S: không phải khuyết điểm"
+        },
+        {
+          "id": "b05-q003-i08",
+          "statement": "Viêm nhiễm mũi do cọ sát nơi cố định.",
+          "answer": true,
+          "explanation": "Đ: kích ứng và viêm mũi"
+        },
+        {
+          "id": "b05-q003-i09",
+          "statement": "Dễ bị rối loạn tiêu hóa do dịch tiêu hóa bài tiết kém.",
+          "answer": true,
+          "explanation": "Đ*: rối loạn tiêu hóa có thể xảy ra, cơ chế không chỉ do giảm tiết"
+        },
+        {
+          "id": "b05-q003-i10",
+          "statement": "Thức ăn dễ thực hiện, phù hợp với kinh tế của người bệnh.",
+          "answer": false,
+          "explanation": "S: đây là ưu điểm"
+        },
+        {
+          "id": "b05-q003-i11",
+          "statement": "Thức ăn dễ bị trào ngược dẫn đến viêm phổi hít.",
+          "answer": true,
+          "explanation": "Đ: trào ngược và hít sặc"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Đúng] Đưa ống vào nhầm đường. — Đ: nguy cơ đặt nhầm đường\n2. [Sai] Thức ăn đầy đủ chất dinh dưỡng và năng lượng. — S: đây là ưu điểm\n3. [Đúng] Người bệnh có cảm giác khó chịu khi đặt và lưu ống. — Đ: kích thích mũi họng\n4. [Đúng] Ống dễ bị tuột ra ngoài. — Đ: nguy cơ tuột\n5. [Sai] Xảy ra nhiều biến cố như: sốc, nhiễm trùng — S*: sốc không phải biến cố điển hình riêng, nhiễm trùng có thể xảy ra\n6. [Đúng] Không có cảm giác ăn ngon miệng. — Đ: mất trải nghiệm ăn uống\n7. [Sai] Có thể áp dụng lâu dài. — S: không phải khuyết điểm\n8. [Đúng] Viêm nhiễm mũi do cọ sát nơi cố định. — Đ: kích ứng và viêm mũi\n9. [Đúng] Dễ bị rối loạn tiêu hóa do dịch tiêu hóa bài tiết kém. — Đ*: rối loạn tiêu hóa có thể xảy ra, cơ chế không chỉ do giảm tiết\n10. [Sai] Thức ăn dễ thực hiện, phù hợp với kinh tế của người bệnh. — S: đây là ưu điểm\n11. [Đúng] Thức ăn dễ bị trào ngược dẫn đến viêm phổi hít. — Đ: trào ngược và hít sặc\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 10–12."
+    },
+    {
+      "id": 67,
+      "sourceId": "b05-q004",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê những nguy cơ ở người bệnh có ống mở dạ dày ra da.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nDễ bị nhiễm trùng chân ống dẫn lưu.\nỐng dễ bị tuột ra ngoài.\nDễ xuất huyết nơi mở dạ dày ra da.\nMột số bất lợi giống phương pháp cho ăn qua ống thông.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 13."
+    },
+    {
+      "id": 68,
+      "sourceId": "b05-q005",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Trình bày những đặc tính của thức ăn khi nuôi ăn qua ống thông mũi - dạ dày.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q005-i01",
+          "statement": "Đưa ngay vào máu một số chất có thể sử dụng được",
+          "answer": false,
+          "explanation": "S: là đường tĩnh mạch"
+        },
+        {
+          "id": "b05-q005-i02",
+          "statement": "Nhiệt độ của thức ăn khoảng 37 - 40 độ C.",
+          "answer": true,
+          "explanation": "Đ*: nhiệt độ theo quy trình và dung nạp"
+        },
+        {
+          "id": "b05-q005-i03",
+          "statement": "Thức ăn dạng lỏng, nghiền nát và lược qua vải thưa.",
+          "answer": true,
+          "explanation": "Đ: thức ăn cần phù hợp đường kính ống"
+        },
+        {
+          "id": "b05-q005-i04",
+          "statement": "Sau khi truyền dặn người bệnh không được đi ngoài trong vòng 2 giờ.",
+          "answer": false,
+          "explanation": "S: không liên quan nuôi ăn dạ dày"
+        },
+        {
+          "id": "b05-q005-i05",
+          "statement": "Lấy cơm và thức ăn vào bát",
+          "answer": false,
+          "explanation": "S: mô tả ăn đường miệng"
+        },
+        {
+          "id": "b05-q005-i06",
+          "statement": "Số lượng 150 - 300 ml trong khoảng 2 - 3 giờ/lần",
+          "answer": true,
+          "explanation": "Đ*: lượng và khoảng cách theo đề, thực tế cá thể hóa"
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Sai] Đưa ngay vào máu một số chất có thể sử dụng được — S: là đường tĩnh mạch\n2. [Đúng] Nhiệt độ của thức ăn khoảng 37 - 40 độ C. — Đ*: nhiệt độ theo quy trình và dung nạp\n3. [Đúng] Thức ăn dạng lỏng, nghiền nát và lược qua vải thưa. — Đ: thức ăn cần phù hợp đường kính ống\n4. [Sai] Sau khi truyền dặn người bệnh không được đi ngoài trong vòng 2 giờ. — S: không liên quan nuôi ăn dạ dày\n5. [Sai] Lấy cơm và thức ăn vào bát — S: mô tả ăn đường miệng\n6. [Đúng] Số lượng 150 - 300 ml trong khoảng 2 - 3 giờ/lần — Đ*: lượng và khoảng cách theo đề, thực tế cá thể hóa\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 11–13."
+    },
+    {
+      "id": 69,
+      "sourceId": "b05-q006",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Trong kỹ thuật cho ăn bằng ống, nếu dùng phương pháp bơm hơi để thử, lượng khí bơm vào không quá 30ml ở người lớn và 10ml ở trẻ sơ sinh.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q006-i01",
+          "statement": "Trong kỹ thuật cho ăn bằng ống, nếu dùng phương pháp bơm hơi để thử, lượng khí bơm vào không quá 30ml ở người lớn và 10ml ở trẻ sơ sinh.",
+          "answer": null,
+          "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Đúng dự kiến theo kỹ thuật cũ. Bơm hơi nghe vùng thượng vị không đáng tin để xác nhận vị trí ống; không dùng làm căn cứ bắt đầu cho ăn. Mốc thể tích chưa kiểm chứng giáo trình."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Cần rà soát] Trong kỹ thuật cho ăn bằng ống, nếu dùng phương pháp bơm hơi để thử, lượng khí bơm vào không quá 30ml ở người lớn và 10ml ở trẻ sơ sinh. — Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Đúng dự kiến theo kỹ thuật cũ. Bơm hơi nghe vùng thượng vị không đáng tin để xác nhận vị trí ống; không dùng làm căn cứ bắt đầu cho ăn. Mốc thể tích chưa kiểm chứng giáo trình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 18–20. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 70,
+      "sourceId": "b05-q007",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Trong kỹ thuật cho ăn bằng ống, cho thức ăn vào với áp lực nhẹ: tránh bơm mạnh thức ăn vì có thể làm người bệnh nôn ói do dạ dày bị kích thích.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q007-i01",
+          "statement": "Trong kỹ thuật cho ăn bằng ống, cho thức ăn vào với áp lực nhẹ: tránh bơm mạnh thức ăn vì có thể làm người bệnh nôn ói do dạ dày bị kích thích.",
+          "answer": true,
+          "explanation": "Đúng: áp lực nhẹ giúp giảm khó chịu, trào ngược, nôn; tránh bơm ép khi có cản trở."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "1. [Đúng] Trong kỹ thuật cho ăn bằng ống, cho thức ăn vào với áp lực nhẹ: tránh bơm mạnh thức ăn vì có thể làm người bệnh nôn ói do dạ dày bị kích thích. — Đúng: áp lực nhẹ giúp giảm khó chịu, trào ngược, nôn; tránh bơm ép khi có cản trở.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 19–20."
+    },
+    {
+      "id": 71,
+      "sourceId": "b05-q008",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Trong kỹ thuật cho ăn bằng ống, khi cho nước hoặc thức ăn, không cần cho vào liên tục",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q008-i01",
+          "statement": "Trong kỹ thuật cho ăn bằng ống, khi cho nước hoặc thức ăn, không cần cho vào liên tục",
+          "answer": false,
+          "explanation": "Sai dự kiến theo kỹ thuật cho ăn từng lần: đưa từ từ, tránh gián đoạn làm khí vào ống. Nuôi ăn có thể liên tục hoặc gián đoạn theo chỉ định, nên câu dễ hiểu nhầm."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Sai] Trong kỹ thuật cho ăn bằng ống, khi cho nước hoặc thức ăn, không cần cho vào liên tục — Sai dự kiến theo kỹ thuật cho ăn từng lần: đưa từ từ, tránh gián đoạn làm khí vào ống. Nuôi ăn có thể liên tục hoặc gián đoạn theo chỉ định, nên câu dễ hiểu nhầm.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 19–20."
+    },
+    {
+      "id": 72,
+      "sourceId": "b05-q009",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "true_false_checklist",
+      "question": "Trong kỹ thuật cho ăn bằng ống, nếu dịch dạ dày hóa đỏ thì chắc chắn ống Levin vào đúng vị trí",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b05-q009-i01",
+          "statement": "Trong kỹ thuật cho ăn bằng ống, nếu dịch dạ dày hóa đỏ thì chắc chắn ống Levin vào đúng vị trí",
+          "answer": false,
+          "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Sai: dịch có tính acid làm quỳ xanh hóa đỏ nhưng không chứng minh chắc chắn vị trí; cần phương pháp xác nhận phù hợp, nhất là trước lần sử dụng đầu tiên."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Sai] Trong kỹ thuật cho ăn bằng ống, nếu dịch dạ dày hóa đỏ thì chắc chắn ống Levin vào đúng vị trí — Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Sai: dịch có tính acid làm quỳ xanh hóa đỏ nhưng không chứng minh chắc chắn vị trí; cần phương pháp xác nhận phù hợp, nhất là trước lần sử dụng đầu tiên.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 18–20. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 73,
+      "sourceId": "b05-q010",
+      "chapter": 5,
+      "chapterName": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trong kỹ thuật cho ăn bằng ống, cách thử chính xác nhất để biết tube Levin đã vào trong dạ dày",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để đuôi tube Levin vào ly nước."
+        },
+        {
+          "key": "B",
+          "text": "Rút dịch từ tube Levin, thử trên giấy quì."
+        },
+        {
+          "key": "C",
+          "text": "Bơm hơi vào dạ dày, nghe vùng thượng vị."
+        },
+        {
+          "key": "D",
+          "text": "Chụp X-quang."
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): A: thử bọt khí không đáng tin. B: pH dịch hút có ích nhưng không tuyệt đối. C: nghe tiếng hơi không phân biệt chính xác. D: X-quang xác định đường đi và đầu ống khi được đọc đúng.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 18–20. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 74,
+      "sourceId": "b06-q001",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê 2 trường hợp không thông tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nDập rách niệu đạo hoặc chấn thương tiền liệt tuyến\nNhiễm khuẩn niệu đạo\n\nLưu ý (*): giữ nguyên nội dung đã gửi; một số chi tiết thuộc cách dạy cũ hoặc phụ thuộc quy trình, không dùng như hướng dẫn thực hành hiện hành.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27."
+    },
+    {
+      "id": 75,
+      "sourceId": "b06-q002",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Kể tên 2 loại ống thông thường dùng khi thông tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nỐng Nelaton: thông tiểu thường.\nỐng Foley: thông tiểu giữ lại.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 26."
+    },
+    {
+      "id": 76,
+      "sourceId": "b06-q003",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê 3 trường hợp thông tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nNgười bệnh bí tiểu, áp dụng phản xạ có điều kiện kích thích không hiệu quả.\nTrước khi mổ, trước khi sinh (nếu cần).\nKhi cần lấy nước tiểu vô khuẩn để tìm vi trùng.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27."
+    },
+    {
+      "id": 77,
+      "sourceId": "b06-q004",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "fill_blank",
+      "selfAssessment": true,
+      "question": "Liệt kê 3 biến chứng sau thông tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xem đáp án mẫu"
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "Đáp án mẫu:\nTổn thương niệu đạo.\nChảy máu.\nNhiễm trùng.\n\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 30."
+    },
+    {
+      "id": 78,
+      "sourceId": "b06-q005",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trường hợp áp dụng thông tiểu thường.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bí tiểu thường xuyên."
+        },
+        {
+          "key": "B",
+          "text": "Trước và sau những cuộc mổ."
+        },
+        {
+          "key": "C",
+          "text": "Khi cần lấy nước tiểu vô khuẩn để tìm vi trùng."
+        },
+        {
+          "key": "D",
+          "text": "Ngăn chặn sự chảy máu."
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: bí tiểu thường xuyên có thể cần kế hoạch thông ngắt quãng hoặc lưu. B: trước/sau mổ tùy chỉ định, không đặc hiệu. C: lấy mẫu vô khuẩn khi thật sự cần là chỉ định thông một lần. D: không phải mục đích thường quy.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27–30."
+    },
+    {
+      "id": 79,
+      "sourceId": "b06-q006",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Khi thông tiểu thường, sử dụng ống thông:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nelaton."
+        },
+        {
+          "key": "B",
+          "text": "Foley."
+        },
+        {
+          "key": "C",
+          "text": "Faucher."
+        },
+        {
+          "key": "D",
+          "text": "Cannula."
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: Nelaton không có bóng giữ, phù hợp thông ngắt quãng. B: Foley có bóng giữ. C: Faucher là ống dạ dày. D: cannula không phải ống thông tiểu thường.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 26."
+    },
+    {
+      "id": 80,
+      "sourceId": "b06-q007",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Mục đích quan trọng nhất của thông tiểu thường",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đưa nước tiểu ra ngoài."
+        },
+        {
+          "key": "B",
+          "text": "Điều trị tại chỗ."
+        },
+        {
+          "key": "C",
+          "text": "Chẩn đoán bệnh."
+        },
+        {
+          "key": "D",
+          "text": "Giảm đau."
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: dẫn nước tiểu ra khỏi bàng quang. B, C: mục tiêu phụ tùy chỉ định. D: giảm đau do bí tiểu là hệ quả của dẫn lưu.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27."
+    },
+    {
+      "id": 81,
+      "sourceId": "b06-q008",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Phương pháp \"Thông tiểu thường\" được chỉ định trong trường hợp.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiểu không được."
+        },
+        {
+          "key": "B",
+          "text": "Tiểu ít."
+        },
+        {
+          "key": "C",
+          "text": "Tiểu buốt."
+        },
+        {
+          "key": "D",
+          "text": "Tiểu không tự chủ."
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: bí tiểu là chỉ định điển hình. B: tiểu ít cần xác định nguyên nhân. C: tiểu buốt không tự động chỉ định đặt ống. D: không tự chủ không phải chỉ định thường quy.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27."
+    },
+    {
+      "id": 82,
+      "sourceId": "b06-q009",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Lấy nước tiểu vô trùng xét nghiệm bằng cách.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đưa ống nghiệm cho BN tự lấy."
+        },
+        {
+          "key": "B",
+          "text": "Áp dụng kỹ thuật sạch."
+        },
+        {
+          "key": "C",
+          "text": "Áp dụng kỹ thuật vô khuẩn."
+        },
+        {
+          "key": "D",
+          "text": "Gửi ngay bệnh phẩm đến phòng xét nghiệm."
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: mẫu tự lấy không bảo đảm vô khuẩn tuyệt đối. B: kỹ thuật sạch không đồng nghĩa vô khuẩn. C: lấy mẫu bằng kỹ thuật vô khuẩn khi thông tiểu. D: gửi nhanh là bước bảo quản sau lấy.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27, 32–35."
+    },
+    {
+      "id": 83,
+      "sourceId": "b06-q010",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "true_false_checklist",
+      "question": "Sonde Foley dùng trong thông tiểu thường.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b06-q010-i01",
+          "statement": "Sonde Foley dùng trong thông tiểu thường.",
+          "answer": false,
+          "explanation": "Sai: Foley có bóng cố định, dùng điển hình cho thông lưu; Nelaton dùng thông thường."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "1. [Sai] Sonde Foley dùng trong thông tiểu thường. — Sai: Foley có bóng cố định, dùng điển hình cho thông lưu; Nelaton dùng thông thường.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 26."
+    },
+    {
+      "id": 84,
+      "sourceId": "b06-q011",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "true_false_checklist",
+      "question": "Cần thay dây dẫn và túi chứa nước tiểu khi thay thông tiểu.",
+      "options": [],
+      "checklist": [
+        {
+          "id": "b06-q011-i01",
+          "statement": "Cần thay dây dẫn và túi chứa nước tiểu khi thay thông tiểu.",
+          "answer": null,
+          "explanation": "Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Đúng: khi thay catheter cần duy trì hệ thống dẫn lưu kín và vô khuẩn, thay bộ phù hợp theo quy trình."
+        }
+      ],
+      "answer": "CHECKLIST",
+      "answerLabels": [
+        "CHECKLIST"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "1. [Cần rà soát] Cần thay dây dẫn và túi chứa nước tiểu khi thay thông tiểu. — Phân tích tham khảo (không phải kết luận trực tiếp từ giáo trình): Đúng: khi thay catheter cần duy trì hệ thống dẫn lưu kín và vô khuẩn, thay bộ phù hợp theo quy trình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 28. Các trang này là phạm vi đã đọc, không nhất thiết hỗ trợ toàn bộ phương án."
+    },
+    {
+      "id": 85,
+      "sourceId": "b06-q012",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Mục đích của thông tiểu giữ lại, NGOẠI TRỪ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dẫn nước tiểu ra ngoài được liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Ngăn chặn sự chảy máu ở thành niệu đạo."
+        },
+        {
+          "key": "C",
+          "text": "Định bệnh về đường nước tiểu."
+        },
+        {
+          "key": "D",
+          "text": "Áp dụng phản xạ có điều kiện."
+        }
+      ],
+      "answer": "D",
+      "answerLabels": [
+        "D"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: dẫn lưu liên tục. B: chèn ép cầm máu chỉ trong tình huống chuyên biệt. C: hỗ trợ theo dõi/chẩn đoán đường tiểu khi có chỉ định. D: kích thích phản xạ tiểu không phải mục đích của thông lưu.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27–28."
+    },
+    {
+      "id": 86,
+      "sourceId": "b06-q013",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Các biến chứng có thể xảy ra khi đặt thông tiểu lưu.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổn thương niệu đạo."
+        },
+        {
+          "key": "B",
+          "text": "Teo niệu quản."
+        },
+        {
+          "key": "C",
+          "text": "Tiểu nhiều."
+        },
+        {
+          "key": "D",
+          "text": "Viêm niệu quản."
+        }
+      ],
+      "answer": "A",
+      "answerLabels": [
+        "A"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: tổn thương niệu đạo do đặt hoặc kéo ống. B: teo niệu quản không phải biến chứng điển hình. C: tiểu nhiều không phải tai biến cơ học thường gặp. D: nhiễm khuẩn có thể lan lên trên nhưng viêm niệu quản không phải lựa chọn điển hình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 30."
+    },
+    {
+      "id": 87,
+      "sourceId": "b06-q014",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Dung dịch sát khuẩn được dùng khi thông tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cồn 70 độ."
+        },
+        {
+          "key": "B",
+          "text": "Cồn Iod."
+        },
+        {
+          "key": "C",
+          "text": "Betadin 10%"
+        },
+        {
+          "key": "D",
+          "text": "Xanh Methylen."
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, B: dung dịch cồn gây kích ứng niêm mạc. C: Betadin 10% là đáp án dự kiến, dùng chế phẩm và cách sát khuẩn phù hợp quy trình cơ sở. D: xanh methylen không phải lựa chọn thường quy.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 41, 44."
+    },
+    {
+      "id": 88,
+      "sourceId": "b06-q015",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Thông tiểu KHÔNG được thực hiện khi BN",
+      "options": [
+        {
+          "key": "A",
+          "text": "Viêm bàng quang."
+        },
+        {
+          "key": "B",
+          "text": "Viêm niệu đạo."
+        },
+        {
+          "key": "C",
+          "text": "Viêm thận."
+        },
+        {
+          "key": "D",
+          "text": "Áp xe thận."
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A, C, D: không tự động chống chỉ định thông tiểu khi có chỉ định. B: viêm niệu đạo là chống chỉ định tương đối trong cách dạy cũ; đánh giá lâm sàng và hội chẩn khi cần.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 27."
+    },
+    {
+      "id": 89,
+      "sourceId": "b06-q016",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Vô niệu khi nước tiểu",
+      "options": [
+        {
+          "key": "A",
+          "text": "< 500ml/ 24 giờ."
+        },
+        {
+          "key": "B",
+          "text": "<100ml/ 24 giờ."
+        },
+        {
+          "key": "C",
+          "text": "<50ml/ 24 giờ."
+        },
+        {
+          "key": "D",
+          "text": "<10ml/ 24 giờ."
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": true,
+      "explanation": "A: thường gần ngưỡng thiểu niệu. B: vô niệu thường được định nghĩa dưới 100 ml/24 giờ ở người lớn. C, D: ngưỡng thấp hơn, có tài liệu dùng 50 ml; cần đối chiếu giáo trình.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 25."
+    },
+    {
+      "id": 90,
+      "sourceId": "b06-q017",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trong kỹ thuật thông tiểu giữ lại, vị trí cố định ống thông tiểu:",
+      "options": [
+        {
+          "key": "A",
+          "text": "BN nam: Ngay nếp bẹn."
+        },
+        {
+          "key": "B",
+          "text": "BN nữ: Mặt trong đùi."
+        },
+        {
+          "key": "C",
+          "text": "Tùy theo BN thuận tay nào."
+        },
+        {
+          "key": "D",
+          "text": "Không quan trọng."
+        }
+      ],
+      "answer": "B",
+      "answerLabels": [
+        "B"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: nam thường cố định vùng bụng dưới hoặc đùi tùy quy trình, tránh kéo căng niệu đạo; nếp bẹn không phải vị trí chuẩn duy nhất. B: nữ cố định mặt trong đùi. C, D: không dựa vào tay thuận, cố định rất quan trọng.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 43."
+    },
+    {
+      "id": 91,
+      "sourceId": "b06-q018",
+      "chapter": 6,
+      "chapterName": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "type": "multiple_choice",
+      "selfAssessment": false,
+      "question": "Trong kỹ thuật thông tiểu giữ lại, dung dịch bơm vào bong bóng cố định tốt nhất là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dung dịch sát khuẩn"
+        },
+        {
+          "key": "B",
+          "text": "Nước muối"
+        },
+        {
+          "key": "C",
+          "text": "Nước cất"
+        },
+        {
+          "key": "D",
+          "text": "Dinh dịch đẳng trương"
+        }
+      ],
+      "answer": "C",
+      "answerLabels": [
+        "C"
+      ],
+      "multiSelect": false,
+      "needsReview": false,
+      "explanation": "A: dung dịch sát khuẩn không phù hợp bóng. B, D: nước muối có nguy cơ kết tinh tùy loại. C: nước cất vô khuẩn theo hướng dẫn nhà sản xuất.\nNguồn đối chiếu: PNT, Điều dưỡng cơ bản, Tập 2, trang PDF 41–42."
+    }
+  ]
+}

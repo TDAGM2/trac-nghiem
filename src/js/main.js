@@ -1,7 +1,9 @@
 // Main Application Orchestrator
 import {
   loadSubjectBank,
+  loadSubjectPractice,
   loadSubjectsRegistry,
+  loadSubjectVocabulary,
   loadSubjectYearExams,
   normalizeQuestionBank
 } from "./dataLoader.js";
@@ -19,6 +21,10 @@ import {
   renderSidebarProgress,
   renderSidebarSubjects
 } from "./sidebarView.js";
+import {
+  renderPracticeChecklistView,
+  renderVocabularyFlashcardsView
+} from "./subjectExtrasView.js";
 import {
   addCustomSubject,
   clearChapterAnswers,
@@ -53,8 +59,10 @@ const appState = {
   currentSubject: null,
   currentBank: null,
   currentYearExams: [],
+  currentPractice: null,
+  currentVocab: null,
   activeChapterId: null,
-  view: "home", // "home" | "quiz" | "exam-center"
+  view: "home", // "home" | "quiz" | "exam-center" | "practice" | "vocab"
   examCenterTab: "presets",
   filter: "all",
   bookmarkOnly: false,
@@ -296,6 +304,8 @@ function goHome() {
   appState.currentSubject = null;
   appState.currentBank = null;
   appState.currentYearExams = [];
+  appState.currentPractice = null;
+  appState.currentVocab = null;
   appState.bookmarkOnly = false;
   appState.searchQuery = "";
   document.getElementById("searchInput").value = "";
@@ -314,14 +324,18 @@ async function openSubject(subjectId) {
 
   try {
     showToast(`Đang mở ${subject.name}…`);
-    const [bank, yearExams] = await Promise.all([
+    const [bank, yearExams, practiceData, vocabData] = await Promise.all([
       loadSubjectBank(subject),
-      loadSubjectYearExams(subject)
+      loadSubjectYearExams(subject),
+      loadSubjectPractice(subject),
+      loadSubjectVocabulary(subject)
     ]);
 
     appState.currentSubject = subject;
     appState.currentBank = bank;
     appState.currentYearExams = yearExams;
+    appState.currentPractice = practiceData;
+    appState.currentVocab = vocabData;
     appState.view = "quiz";
     appState.filter = "all";
     appState.bookmarkOnly = false;
@@ -360,6 +374,13 @@ function selectChapter(chapterId) {
 function openExamCenter(tab = "presets") {
   appState.view = "exam-center";
   appState.examCenterTab = tab;
+  closeMobileMenu();
+  refreshAll();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function openExtraTool(kind) {
+  appState.view = kind;
   closeMobileMenu();
   refreshAll();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -426,6 +447,18 @@ function updateTopbarMeta() {
     return;
   }
 
+  if (appState.view === "practice") {
+    eyebrow.textContent = appState.currentSubject.name.toUpperCase();
+    title.textContent = "Checklist thực hành lâm sàng";
+    return;
+  }
+
+  if (appState.view === "vocab") {
+    eyebrow.textContent = appState.currentSubject.name.toUpperCase();
+    title.textContent = "Flashcards & Từ vựng TACN";
+    return;
+  }
+
   const chapter = appState.currentBank?.chapters.find(
     (c) => String(c.id) === String(appState.activeChapterId)
   );
@@ -439,10 +472,14 @@ function refreshAll() {
   shell.classList.toggle("home-layout", isHome);
 
   document.getElementById("homeSection").hidden = !isHome;
-  document.getElementById("heroPanel").hidden = isHome || appState.view === "exam-center";
+  document.getElementById("heroPanel").hidden = isHome || appState.view !== "quiz";
   document.getElementById("quizToolbar").hidden = isHome || appState.view !== "quiz";
   document.getElementById("quizLayout").hidden = isHome || appState.view !== "quiz";
   document.getElementById("examCenter").hidden = isHome || appState.view !== "exam-center";
+  const practiceEl = document.getElementById("practiceCenter");
+  const vocabEl = document.getElementById("vocabCenter");
+  if (practiceEl) practiceEl.hidden = isHome || appState.view !== "practice";
+  if (vocabEl) vocabEl.hidden = isHome || appState.view !== "vocab";
 
   updateTopbarMeta();
 
@@ -460,12 +497,41 @@ function refreshAll() {
     subject,
     bank,
     yearExams: appState.currentYearExams,
+    practiceData: appState.currentPractice,
+    vocabData: appState.currentVocab,
     activeChapterId: appState.activeChapterId,
     inExamCenter: appState.view === "exam-center",
+    inExtraView: appState.view === "practice" || appState.view === "vocab" ? appState.view : null,
     onSelectChapter: selectChapter,
     onOpenExamCenter: openExamCenter,
-    onOpenYearExam: openYearExamSession
+    onOpenYearExam: openYearExamSession,
+    onOpenExtraTool: openExtraTool
   });
+
+  if (appState.view === "practice" && practiceEl) {
+    renderPracticeChecklistView({
+      container: practiceEl,
+      practiceData: appState.currentPractice,
+      subjectId: subject.id,
+      onBackToQuiz: () => {
+        appState.view = "quiz";
+        refreshAll();
+      }
+    });
+    return;
+  }
+
+  if (appState.view === "vocab" && vocabEl) {
+    renderVocabularyFlashcardsView({
+      container: vocabEl,
+      vocabData: appState.currentVocab,
+      onBackToQuiz: () => {
+        appState.view = "quiz";
+        refreshAll();
+      }
+    });
+    return;
+  }
 
   if (appState.view === "exam-center") {
     renderExamCenter({

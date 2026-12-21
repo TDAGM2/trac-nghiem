@@ -1374,3 +1374,244 @@ html[data-ui-style="gamified"] .home-stat-chip {
     display: none;
   }
 }
+
+/* ============================================================================
+   TACN READING SPLIT-VIEW LAYOUT (Passage Left + Questions Right, both scrollable)
+   ============================================================================ */
+.quiz-layout.reading-split {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  grid-template-areas:
+    "passage card"
+    "passage nav";
+  gap: 16px;
+  align-items: start;
+}
+
+.quiz-layout.reading-split .reading-passage-pane {
+  grid-area: passage;
+  position: sticky;
+  top: 84px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 100px);
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--ui-radius-lg);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--ui-shadow-md);
+}
+
+.quiz-layout.reading-split .quiz-card {
+  grid-area: card;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.quiz-layout.reading-split .navigator {
+  grid-area: nav;
+  position: static;
+  width: 100%;
+}
+
+.quiz-layout.reading-split .question-grid {
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  max-height: 240px;
+}
+
+.quiz-layout.reading-split .continuous-item {
+  scroll-margin-top: 16px;
+}
+
+.quiz-layout.reading-split .nav-actions {
+  position: sticky;
+  bottom: -24px;
+  margin-bottom: -8px;
+  padding-bottom: 12px;
+}
+
+.reading-passage-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  flex: 0 0 auto;
+}
+
+.reading-passage-title-wrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.reading-passage-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 3px;
+}
+
+.reading-passage-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reading-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface-sub);
+}
+
+.reading-zoom-btn {
+  height: 28px;
+  min-width: 28px;
+  padding: 0 7px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.reading-zoom-btn:hover:not(:disabled) {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.reading-zoom-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.reading-zoom-reset {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  min-width: 46px;
+}
+
+.reading-passage-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px;
+  background: var(--surface-sub);
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+}
+
+.reading-passage-body::-webkit-scrollbar,
+.quiz-layout.reading-split .quiz-card::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.reading-passage-body::-webkit-scrollbar-thumb,
+.quiz-layout.reading-split .quiz-card::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 999px;
+}
+
+.reading-passage-body::-webkit-scrollbar-thumb:hover,
+.quiz-layout.reading-split .quiz-card::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+.reading-passage-body .reading-passage-img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #E7E5E4;
+  background: #FFFFFF;
+  cursor: zoom-in;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.reading-passage-body .reading-passage-img + .reading-passage-img {
+  margin-top: 12px;
+}
+
+/* Also display TACN reading images cleanly (full-width scrollable) when appearing in Exam view */
+.question-images img.reading-passage-img {
+  width: 100%;
+  max-width: 100%;
+  max-height: none;
+  height: auto;
+  padding: 0;
+  object-fit: contain;
+}
+
+.exam-overlay .question-images:has(img.reading-passage-img) {
+  max-height: 62vh;
+  overflow-y: auto;
+  max-width: 100%;
+  padding: 8px;
+  align-items: flex-start;
+}
+
+@media (max-width: 1100px) {
+  .quiz-layout.reading-split {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "passage"
+      "card"
+      "nav";
+  }
+
+  .quiz-layout.reading-split .reading-passage-pane {
+    position: static;
+    max-height: 60vh;
+  }
+
+  .quiz-layout.reading-split .quiz-card {
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 640px) {
+  .reading-passage-head {
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+
+  .reading-passage-title {
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .reading-passage-body {
+    padding: 8px;
+  }
+
+  .quiz-layout.reading-split .reading-passage-pane {
+    max-height: 55vh;
+  }
+}

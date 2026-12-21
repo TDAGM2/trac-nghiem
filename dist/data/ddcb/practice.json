@@ -1,0 +1,3355 @@
+{
+  "title": "Checklist thực hành",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "KHỬ KHUẨN – TIỆT KHUẨN; XỬ LÝ CHẤT THẢI; KIỂM SOÁT NHIỄM KHUẨN BỆNH VIỆN",
+      "checklists": [
+        {
+          "id": "1.1",
+          "title": "Rửa tay thường quy",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 18.",
+          "steps": [
+            {
+              "id": "1-1-1",
+              "number": "1",
+              "text": "Bỏ trang sức, cắt ngắn móng"
+            },
+            {
+              "id": "1-1-2",
+              "number": "2",
+              "text": "Trang phục chỉnh tề, mang nón và khẩu trang"
+            },
+            {
+              "id": "1-1-3",
+              "number": "3",
+              "text": "Làm ướt tay"
+            },
+            {
+              "id": "1-1-4",
+              "number": "4",
+              "text": "Xoa dung dịch giữa hai lòng bàn tay"
+            },
+            {
+              "id": "1-1-5",
+              "number": "5",
+              "text": "Chà mu tay và kẽ ngoài ngón hai bên"
+            },
+            {
+              "id": "1-1-6",
+              "number": "6",
+              "text": "Miết kẽ trong các ngón khi chà hai lòng bàn tay"
+            },
+            {
+              "id": "1-1-7",
+              "number": "7",
+              "text": "Chà mặt ngoài các ngón hai bên"
+            },
+            {
+              "id": "1-1-8",
+              "number": "8",
+              "text": "Xoay rửa từng ngón cái"
+            },
+            {
+              "id": "1-1-9",
+              "number": "9",
+              "text": "Xoay các đầu ngón chụm trong lòng bàn tay đối diện"
+            },
+            {
+              "id": "1-1-10",
+              "number": "10",
+              "text": "Chà hai cổ tay"
+            },
+            {
+              "id": "1-1-11",
+              "number": "11",
+              "text": "Xả sạch dưới vòi nước"
+            },
+            {
+              "id": "1-1-12",
+              "number": "12",
+              "text": "Lau khô tay"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Rửa tay trước khi thực hiện kỹ thuật",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 20.",
+          "steps": [
+            {
+              "id": "1-2-1",
+              "number": "1",
+              "text": "Bỏ trang sức, cắt ngắn móng"
+            },
+            {
+              "id": "1-2-2",
+              "number": "2",
+              "text": "Trang phục chỉnh tề, mang nón và khẩu trang"
+            },
+            {
+              "id": "1-2-3",
+              "number": "3",
+              "text": "Làm ướt tay"
+            },
+            {
+              "id": "1-2-4",
+              "number": "4",
+              "text": "Xoa dung dịch giữa hai lòng bàn tay"
+            },
+            {
+              "id": "1-2-5",
+              "number": "5",
+              "text": "Chà mu tay và kẽ ngoài ngón hai bên"
+            },
+            {
+              "id": "1-2-6",
+              "number": "6",
+              "text": "Miết kẽ trong các ngón khi chà hai lòng bàn tay"
+            },
+            {
+              "id": "1-2-7",
+              "number": "7",
+              "text": "Chà mặt ngoài các ngón hai bên"
+            },
+            {
+              "id": "1-2-8",
+              "number": "8",
+              "text": "Xoay rửa từng ngón cái"
+            },
+            {
+              "id": "1-2-9",
+              "number": "9",
+              "text": "Xoay các đầu ngón chụm trong lòng bàn tay đối diện"
+            },
+            {
+              "id": "1-2-10",
+              "number": "10",
+              "text": "Chà hai cổ tay"
+            },
+            {
+              "id": "1-2-11",
+              "number": "11",
+              "text": "Xả sạch dưới vòi nước"
+            },
+            {
+              "id": "1-2-12",
+              "number": "12",
+              "text": "Dùng bàn chải vô khuẩn với dung dịch rửa tay, theo thứ tự móng, ngón, bàn và cẳng tay"
+            },
+            {
+              "id": "1-2-13",
+              "number": "13",
+              "text": "Xả sạch dưới vòi nước"
+            },
+            {
+              "id": "1-2-14",
+              "number": "14",
+              "text": "Lau bằng khăn vô khuẩn"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Mang găng vô khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 22.",
+          "steps": [
+            {
+              "id": "1-3-1",
+              "number": "1",
+              "text": "Mở bao găng, giữ vùng vô khuẩn"
+            },
+            {
+              "id": "1-3-2",
+              "number": "2",
+              "text": "Tay trần chỉ cầm mặt trong nếp gấp cổ găng để mang găng đầu tiên"
+            },
+            {
+              "id": "1-3-3",
+              "number": "3",
+              "text": "Luồn bốn ngón tay đã mang găng vào mặt ngoài nếp gấp găng còn lại, ngón cái dang"
+            },
+            {
+              "id": "1-3-4",
+              "number": "4",
+              "text": "Mang găng thứ hai không chạm vật sạch"
+            },
+            {
+              "id": "1-3-5",
+              "number": "5",
+              "text": "Chỉnh găng vừa các ngón"
+            },
+            {
+              "id": "1-3-6",
+              "number": "6",
+              "text": "Giữ hai tay phía trước, trên thắt lưng"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "Cởi găng nhiễm khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 22.",
+          "steps": [
+            {
+              "id": "1-4-1",
+              "number": "1",
+              "text": "Nắm mặt ngoài cổ găng và lộn mặt trong ra ngoài"
+            },
+            {
+              "id": "1-4-2",
+              "number": "2",
+              "text": "Luồn tay đã tháo vào mặt trong cổ găng còn lại, lộn găng"
+            },
+            {
+              "id": "1-4-3",
+              "number": "3",
+              "text": "Bỏ găng vào túi rác y tế"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "THEO DÕI DẤU HIỆU SINH TỒN",
+      "checklists": [
+        {
+          "id": "2.1",
+          "title": "Soạn dụng cụ",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 49.",
+          "steps": [
+            {
+              "id": "2-1-1",
+              "number": "1",
+              "text": "Mâm sạch"
+            },
+            {
+              "id": "2-1-2",
+              "number": "2",
+              "text": "Bồn hạt đậu lót gạc"
+            },
+            {
+              "id": "2-1-3",
+              "number": "3",
+              "text": "Bồn hạt đậu lót gạc chứa dung dịch sát khuẩn"
+            },
+            {
+              "id": "2-1-4",
+              "number": "4",
+              "text": "Phiếu theo dõi"
+            },
+            {
+              "id": "2-1-5",
+              "number": "5",
+              "text": "Túi rác"
+            },
+            {
+              "id": "2-1-6",
+              "number": "6",
+              "text": "Bút xanh, đỏ, thước"
+            },
+            {
+              "id": "2-1-7",
+              "number": "7",
+              "text": "Nhiệt kế miệng; nhiệt kế hậu môn, vải phủ, chất trơn; nhiệt kế nách, khăn lau"
+            },
+            {
+              "id": "2-1-8",
+              "number": "8",
+              "text": "Máy huyết áp và ống nghe"
+            },
+            {
+              "id": "2-1-9",
+              "number": "9",
+              "text": "Đồng hồ có kim giây"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Đo nhiệt độ miệng",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 50.",
+          "steps": [
+            {
+              "id": "2-2-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi, báo vị trí đo"
+            },
+            {
+              "id": "2-2-2",
+              "number": "2",
+              "text": "Hỏi ăn uống nóng lạnh trong 15 phút trước đo"
+            },
+            {
+              "id": "2-2-3",
+              "number": "3",
+              "text": "Vẩy thủy ngân xuống dưới 35°C hoặc 94°F"
+            },
+            {
+              "id": "2-2-4",
+              "number": "4",
+              "text": "Đặt nhiệt kế dưới lưỡi"
+            },
+            {
+              "id": "2-2-5",
+              "number": "5",
+              "text": "BN hạ lưỡi, ngậm miệng, giữ yên 3 phút"
+            },
+            {
+              "id": "2-2-6",
+              "number": "6",
+              "text": "Lau sạch nhiệt kế từ trên xuống"
+            },
+            {
+              "id": "2-2-7",
+              "number": "7",
+              "text": "Đọc ngang tầm mắt, ghi nháp"
+            },
+            {
+              "id": "2-2-8",
+              "number": "8",
+              "text": "Đặt nhiệt kế vào bồn dung dịch sát khuẩn"
+            },
+            {
+              "id": "2-2-9",
+              "number": "9",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "2-2-10",
+              "number": "10",
+              "text": "Ghi phiếu theo dõi"
+            },
+            {
+              "id": "2-2-11",
+              "number": "11",
+              "text": "Thu dọn, rửa và khử khuẩn nhiệt kế"
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Đo nhiệt độ nách",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 51.",
+          "steps": [
+            {
+              "id": "2-3-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi, báo vị trí đo"
+            },
+            {
+              "id": "2-3-2",
+              "number": "2",
+              "text": "Lau khô hõm nách"
+            },
+            {
+              "id": "2-3-3",
+              "number": "3",
+              "text": "Vẩy nhiệt kế xuống dưới 35°C hoặc 94°F"
+            },
+            {
+              "id": "2-3-4",
+              "number": "4",
+              "text": "Đặt bầu thủy ngân vào hõm nách, áp cánh tay vào thân và giữ 10 phút"
+            },
+            {
+              "id": "2-3-5",
+              "number": "5",
+              "text": "Lau sạch nhiệt kế từ trên xuống"
+            },
+            {
+              "id": "2-3-6",
+              "number": "6",
+              "text": "Đọc ngang tầm mắt, ghi nháp"
+            },
+            {
+              "id": "2-3-7",
+              "number": "7",
+              "text": "Đặt nhiệt kế vào bồn dung dịch sát khuẩn"
+            },
+            {
+              "id": "2-3-8",
+              "number": "8",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "2-3-9",
+              "number": "9",
+              "text": "Ghi phiếu theo dõi"
+            },
+            {
+              "id": "2-3-10",
+              "number": "10",
+              "text": "Thu dọn, rửa và khử khuẩn nhiệt kế"
+            }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Đo nhiệt độ hậu môn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 52.",
+          "steps": [
+            {
+              "id": "2-4-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi, báo vị trí đo"
+            },
+            {
+              "id": "2-4-2",
+              "number": "2",
+              "text": "Cho BN nằm nghiêng"
+            },
+            {
+              "id": "2-4-3",
+              "number": "3",
+              "text": "Vẩy nhiệt kế dưới 35°C hoặc 94°F"
+            },
+            {
+              "id": "2-4-4",
+              "number": "4",
+              "text": "Bôi trơn bầu thủy ngân khoảng 2–3 cm"
+            },
+            {
+              "id": "2-4-5",
+              "number": "5",
+              "text": "Bộc lộ hậu môn"
+            },
+            {
+              "id": "2-4-6",
+              "number": "6",
+              "text": "Đặt nhiệt kế theo hướng hậu môn – rốn khoảng 2–3 cm (trẻ em 1,5 cm), giữ khoảng 3 phút"
+            },
+            {
+              "id": "2-4-7",
+              "number": "7",
+              "text": "Lau sạch nhiệt kế từ trên xuống"
+            },
+            {
+              "id": "2-4-8",
+              "number": "8",
+              "text": "Đọc ngang tầm mắt, ghi nháp"
+            },
+            {
+              "id": "2-4-9",
+              "number": "9",
+              "text": "Đặt nhiệt kế vào bồn dung dịch sát khuẩn"
+            },
+            {
+              "id": "2-4-10",
+              "number": "10",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "2-4-11",
+              "number": "11",
+              "text": "Ghi phiếu theo dõi"
+            },
+            {
+              "id": "2-4-12",
+              "number": "12",
+              "text": "Thu dọn, rửa và khử khuẩn nhiệt kế"
+            }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Đếm mạch",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 53.",
+          "steps": [
+            {
+              "id": "2-5-1",
+              "number": "1",
+              "text": "Giải thích, để BN nghỉ tại giường 15 phút"
+            },
+            {
+              "id": "2-5-2",
+              "number": "2",
+              "text": "Đặt nhẹ ba ngón lên động mạch, đếm một phút"
+            },
+            {
+              "id": "2-5-3",
+              "number": "3",
+              "text": "Nhận định tần số, cường độ, nhịp điệu, sức căng; ghi kết quả và bất thường"
+            },
+            {
+              "id": "2-5-4",
+              "number": "4",
+              "text": "Giúp BN tiện nghi"
+            }
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "Đếm nhịp thở",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 53.",
+          "steps": [
+            {
+              "id": "2-6-1",
+              "number": "1",
+              "text": "Giải thích việc làm, để BN nghỉ 15 phút"
+            },
+            {
+              "id": "2-6-2",
+              "number": "2",
+              "text": "Giữ tay BN như bắt mạch và đặt lên bụng"
+            },
+            {
+              "id": "2-6-3",
+              "number": "3",
+              "text": "Đếm nhịp thở trong một phút"
+            },
+            {
+              "id": "2-6-4",
+              "number": "4",
+              "text": "Nhận định tần số, nhịp điệu, biên độ, âm sắc"
+            },
+            {
+              "id": "2-6-5",
+              "number": "5",
+              "text": "Ghi kết quả và bất thường"
+            },
+            {
+              "id": "2-6-6",
+              "number": "6",
+              "text": "Giúp BN tiện nghi"
+            }
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "Đo huyết áp",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 1, trang PDF 54.",
+          "steps": [
+            {
+              "id": "2-7-1",
+              "number": "1",
+              "text": "Kiểm tra BN, giải thích"
+            },
+            {
+              "id": "2-7-2",
+              "number": "2",
+              "text": "Cho BN nghỉ nằm hoặc ngồi 15 phút"
+            },
+            {
+              "id": "2-7-3",
+              "number": "3",
+              "text": "Bộc lộ vùng đo"
+            },
+            {
+              "id": "2-7-4",
+              "number": "4",
+              "text": "Đặt vùng đo ngang tim"
+            },
+            {
+              "id": "2-7-5",
+              "number": "5",
+              "text": "Quấn băng cách nếp khuỷu 3–5 cm, dây theo động mạch"
+            },
+            {
+              "id": "2-7-6",
+              "number": "6",
+              "text": "Khóa van bóng cao su"
+            },
+            {
+              "id": "2-7-7",
+              "number": "7",
+              "text": "Đeo ống nghe"
+            },
+            {
+              "id": "2-7-8",
+              "number": "8",
+              "text": "Xác định mạch"
+            },
+            {
+              "id": "2-7-9",
+              "number": "9",
+              "text": "Bơm đến khi mất mạch, đặt ống nghe tại vị trí bắt mạch, bơm thêm 30 mmHg"
+            },
+            {
+              "id": "2-7-10",
+              "number": "10",
+              "text": "Xả từ từ: nhận định tâm thu và tâm trương theo tiếng mạch"
+            },
+            {
+              "id": "2-7-11",
+              "number": "11",
+              "text": "Xả hết hơi, tháo băng, xếp máy"
+            },
+            {
+              "id": "2-7-12",
+              "number": "12",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "2-7-13",
+              "number": "13",
+              "text": "Ghi phiếu"
+            },
+            {
+              "id": "2-7-14",
+              "number": "14",
+              "text": "Thu dọn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "CHĂM SÓC VẾT THƯƠNG",
+      "checklists": [
+        {
+          "id": "3.1",
+          "title": "Soạn dụng cụ – vết thương vô khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 57.",
+          "steps": [
+            {
+              "id": "3-1-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-1-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-1-3",
+              "number": "3",
+              "text": "Kềm Kelly hoặc nhíp, ly dung dịch sát khuẩn (cồn iod hoặc Betadine 10%), gòn viên và gạc"
+            },
+            {
+              "id": "3-1-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh"
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Thực hiện – vết thương vô khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 58.",
+          "steps": [
+            {
+              "id": "3-2-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-2-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-2-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-2-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-2-5",
+              "number": "5",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-2-6",
+              "number": "6",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-2-7",
+              "number": "7",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-2-8",
+              "number": "8",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-2-9",
+              "number": "9",
+              "text": "Gỡ băng bẩn bằng tay"
+            },
+            {
+              "id": "3-2-10",
+              "number": "10",
+              "text": "Rửa vết thương trước 48 giờ đúng cách"
+            },
+            {
+              "id": "3-2-11",
+              "number": "11",
+              "text": "Rửa vết may sau 48 giờ đúng cách"
+            },
+            {
+              "id": "3-2-12",
+              "number": "12",
+              "text": "Rửa quanh đường may rộng 5 cm"
+            },
+            {
+              "id": "3-2-13",
+              "number": "13",
+              "text": "Đắp gạc kín"
+            },
+            {
+              "id": "3-2-14",
+              "number": "14",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-2-15",
+              "number": "15",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-2-16",
+              "number": "16",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-2-17",
+              "number": "17",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Soạn dụng cụ – cắt chỉ",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 61.",
+          "steps": [
+            {
+              "id": "3-3-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-3-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-3-3",
+              "number": "3",
+              "text": "Kềm Kelly hoặc nhíp, ly dung dịch sát khuẩn (cồn iod hoặc Betadine 10%), gòn viên và gạc, kéo cắt chỉ"
+            },
+            {
+              "id": "3-3-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, băng cuộn nếu cắt chỉ bụng"
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Thực hiện – cắt chỉ",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 61–62.",
+          "steps": [
+            {
+              "id": "3-4-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-4-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-4-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-4-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-4-5",
+              "number": "5",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-4-6",
+              "number": "6",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-4-7",
+              "number": "7",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-4-8",
+              "number": "8",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-4-9",
+              "number": "9",
+              "text": "Gỡ băng bẩn bằng tay"
+            },
+            {
+              "id": "3-4-10",
+              "number": "10",
+              "text": "Sát khuẩn dọc đường may bằng gòn thấm dung dịch"
+            },
+            {
+              "id": "3-4-11",
+              "number": "11",
+              "text": "Rửa chân mối chỉ"
+            },
+            {
+              "id": "3-4-12",
+              "number": "12",
+              "text": "Rửa quanh đường may rộng 5 cm"
+            },
+            {
+              "id": "3-4-13",
+              "number": "13",
+              "text": "Đặt gạc gần vết may"
+            },
+            {
+              "id": "3-4-14",
+              "number": "14",
+              "text": "Kẹp mối chỉ, luồn kéo dưới chỉ để cắt"
+            },
+            {
+              "id": "3-4-15",
+              "number": "15",
+              "text": "Rút chỉ và đặt lên gạc"
+            },
+            {
+              "id": "3-4-16",
+              "number": "16",
+              "text": "Cắt theo chỉ định; nếu cắt nửa thì xen kẽ, giữ hai mối đầu"
+            },
+            {
+              "id": "3-4-17",
+              "number": "17",
+              "text": "Đếm mối chỉ đã cắt"
+            },
+            {
+              "id": "3-4-18",
+              "number": "18",
+              "text": "Sát khuẩn lại đường may và xung quanh"
+            },
+            {
+              "id": "3-4-19",
+              "number": "19",
+              "text": "Đắp kín gạc"
+            },
+            {
+              "id": "3-4-20",
+              "number": "20",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-4-21",
+              "number": "21",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-4-22",
+              "number": "22",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-4-23",
+              "number": "23",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "Soạn dụng cụ – vết thương nhiễm khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 66.",
+          "steps": [
+            {
+              "id": "3-5-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-5-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-5-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, gạc"
+            },
+            {
+              "id": "3-5-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "Thực hiện – vết thương nhiễm khuẩn",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 67.",
+          "steps": [
+            {
+              "id": "3-6-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-6-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-6-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-6-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-6-5",
+              "number": "5",
+              "text": "Lót nylon"
+            },
+            {
+              "id": "3-6-6",
+              "number": "6",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-6-7",
+              "number": "7",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-6-8",
+              "number": "8",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-6-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-6-10",
+              "number": "10",
+              "text": "Gỡ băng bẩn bằng kềm sạch"
+            },
+            {
+              "id": "3-6-11",
+              "number": "11",
+              "text": "Rửa từ trong ra ngoài bằng gòn thấm dung dịch"
+            },
+            {
+              "id": "3-6-12",
+              "number": "12",
+              "text": "Rửa bờ"
+            },
+            {
+              "id": "3-6-13",
+              "number": "13",
+              "text": "Rửa quanh rộng 5 cm"
+            },
+            {
+              "id": "3-6-14",
+              "number": "14",
+              "text": "Thấm khô mặt trong bằng gạc"
+            },
+            {
+              "id": "3-6-15",
+              "number": "15",
+              "text": "Lau khô da quanh bằng gòn; dùng gạc nếu rơm lở"
+            },
+            {
+              "id": "3-6-16",
+              "number": "16",
+              "text": "Sát khuẩn da lành bằng cồn iod; nếu rơm lở dùng chất trơn"
+            },
+            {
+              "id": "3-6-17",
+              "number": "17",
+              "text": "Đắp gòn bao"
+            },
+            {
+              "id": "3-6-18",
+              "number": "18",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-6-19",
+              "number": "19",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-6-20",
+              "number": "20",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-6-21",
+              "number": "21",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-6-22",
+              "number": "22",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "Soạn dụng cụ – dẫn lưu tim vải",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 71.",
+          "steps": [
+            {
+              "id": "3-7-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-7-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-7-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, gạc, ít nhất ba tim vải"
+            },
+            {
+              "id": "3-7-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.8",
+          "title": "Thực hiện – dẫn lưu tim vải",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 71–72.",
+          "steps": [
+            {
+              "id": "3-8-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-8-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-8-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-8-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-8-5",
+              "number": "5",
+              "text": "Lót nylon"
+            },
+            {
+              "id": "3-8-6",
+              "number": "6",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-8-7",
+              "number": "7",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-8-8",
+              "number": "8",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-8-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-8-10",
+              "number": "10",
+              "text": "Gỡ băng bẩn bằng kềm sạch"
+            },
+            {
+              "id": "3-8-11",
+              "number": "11",
+              "text": "Rút tim vải cũ bằng kềm"
+            },
+            {
+              "id": "3-8-12",
+              "number": "12",
+              "text": "Rửa quanh miệng vết thương rộng 5 cm"
+            },
+            {
+              "id": "3-8-13",
+              "number": "13",
+              "text": "Lấy dịch trong vết thương"
+            },
+            {
+              "id": "3-8-14",
+              "number": "14",
+              "text": "Rửa bên trong bằng tim vải"
+            },
+            {
+              "id": "3-8-15",
+              "number": "15",
+              "text": "Rửa miệng và vùng quanh rộng 5 cm"
+            },
+            {
+              "id": "3-8-16",
+              "number": "16",
+              "text": "Lau khô da quanh"
+            },
+            {
+              "id": "3-8-17",
+              "number": "17",
+              "text": "Sát khuẩn da quanh bằng cồn iod"
+            },
+            {
+              "id": "3-8-18",
+              "number": "18",
+              "text": "Đặt tim vải dẫn lưu mới"
+            },
+            {
+              "id": "3-8-19",
+              "number": "19",
+              "text": "Đặt mối tim vải trên gạc"
+            },
+            {
+              "id": "3-8-20",
+              "number": "20",
+              "text": "Đắp gòn bao"
+            },
+            {
+              "id": "3-8-21",
+              "number": "21",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-8-22",
+              "number": "22",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-8-23",
+              "number": "23",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-8-24",
+              "number": "24",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-8-25",
+              "number": "25",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.9",
+          "title": "Soạn dụng cụ – ống dẫn lưu, chăm sóc thường",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 76.",
+          "steps": [
+            {
+              "id": "3-9-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-9-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-9-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, kéo"
+            },
+            {
+              "id": "3-9-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.10",
+          "title": "Thực hiện – ống dẫn lưu, chăm sóc thường",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 77.",
+          "steps": [
+            {
+              "id": "3-10-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-10-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-10-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-10-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-10-5",
+              "number": "5",
+              "text": "Lót nylon"
+            },
+            {
+              "id": "3-10-6",
+              "number": "6",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-10-7",
+              "number": "7",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-10-8",
+              "number": "8",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-10-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-10-10",
+              "number": "10",
+              "text": "Gỡ băng bẩn bằng kềm sạch"
+            },
+            {
+              "id": "3-10-11",
+              "number": "11",
+              "text": "Rửa chân, thân và miệng ống (tiếp liệu khi rửa)"
+            },
+            {
+              "id": "3-10-12",
+              "number": "12",
+              "text": "Rửa da quanh ống rộng 5 cm"
+            },
+            {
+              "id": "3-10-13",
+              "number": "13",
+              "text": "Lau khô da quanh"
+            },
+            {
+              "id": "3-10-14",
+              "number": "14",
+              "text": "Sát khuẩn da quanh bằng cồn iod"
+            },
+            {
+              "id": "3-10-15",
+              "number": "15",
+              "text": "Luồn gòn bao đã xẻ qua ống, che kín chân"
+            },
+            {
+              "id": "3-10-16",
+              "number": "16",
+              "text": "Đắp gòn bao che miệng ống"
+            },
+            {
+              "id": "3-10-17",
+              "number": "17",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-10-18",
+              "number": "18",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-10-19",
+              "number": "19",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-10-20",
+              "number": "20",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-10-21",
+              "number": "21",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.11",
+          "title": "Soạn dụng cụ – nới hoặc cắt bớt ống",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 80–81.",
+          "steps": [
+            {
+              "id": "3-11-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-11-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-11-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, kéo, một hoặc hai kim băng"
+            },
+            {
+              "id": "3-11-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.12",
+          "title": "Thực hiện – nới hoặc cắt bớt ống",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 81–82.",
+          "steps": [
+            {
+              "id": "3-12-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-12-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-12-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-12-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-12-5",
+              "number": "5",
+              "text": "Lót nylon"
+            },
+            {
+              "id": "3-12-6",
+              "number": "6",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-12-7",
+              "number": "7",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-12-8",
+              "number": "8",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-12-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-12-10",
+              "number": "10",
+              "text": "Gỡ băng bẩn bằng kềm sạch"
+            },
+            {
+              "id": "3-12-11",
+              "number": "11",
+              "text": "Rửa chân, thân và miệng ống (tiếp liệu khi rửa)"
+            },
+            {
+              "id": "3-12-12",
+              "number": "12",
+              "text": "Rửa da quanh ống rộng 5 cm"
+            },
+            {
+              "id": "3-12-13",
+              "number": "13",
+              "text": "Cắt mối chỉ"
+            },
+            {
+              "id": "3-12-14",
+              "number": "14",
+              "text": "Xoay và nới ống theo y lệnh"
+            },
+            {
+              "id": "3-12-15",
+              "number": "15",
+              "text": "Ghim kim băng ngang ống"
+            },
+            {
+              "id": "3-12-16",
+              "number": "16",
+              "text": "Cắt phần ống trên kim băng"
+            },
+            {
+              "id": "3-12-17",
+              "number": "17",
+              "text": "Rửa lại chân, thân, miệng và da quanh 5 cm"
+            },
+            {
+              "id": "3-12-18",
+              "number": "18",
+              "text": "Lau khô da"
+            },
+            {
+              "id": "3-12-19",
+              "number": "19",
+              "text": "Sát khuẩn da quanh bằng cồn iod"
+            },
+            {
+              "id": "3-12-20",
+              "number": "20",
+              "text": "Luồn gòn bao đã xẻ dưới kim băng"
+            },
+            {
+              "id": "3-12-21",
+              "number": "21",
+              "text": "Đặt kim băng ngang trên gòn bao"
+            },
+            {
+              "id": "3-12-22",
+              "number": "22",
+              "text": "Che kín vết thương và kim băng"
+            },
+            {
+              "id": "3-12-23",
+              "number": "23",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-12-24",
+              "number": "24",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-12-25",
+              "number": "25",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-12-26",
+              "number": "26",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-12-27",
+              "number": "27",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.13",
+          "title": "Soạn dụng cụ – rút ống dẫn lưu",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 85.",
+          "steps": [
+            {
+              "id": "3-13-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-13-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-13-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, kéo nếu cần, ít nhất ba tim vải"
+            },
+            {
+              "id": "3-13-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.14",
+          "title": "Thực hiện – rút ống dẫn lưu",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 86–87.",
+          "steps": [
+            {
+              "id": "3-14-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-14-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-14-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-14-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-14-5",
+              "number": "5",
+              "text": "Lót nylon"
+            },
+            {
+              "id": "3-14-6",
+              "number": "6",
+              "text": "Gỡ băng keo còn lại"
+            },
+            {
+              "id": "3-14-7",
+              "number": "7",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "3-14-8",
+              "number": "8",
+              "text": "Mở khăn phủ mâm"
+            },
+            {
+              "id": "3-14-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-14-10",
+              "number": "10",
+              "text": "Gỡ băng bẩn bằng kềm sạch"
+            },
+            {
+              "id": "3-14-11",
+              "number": "11",
+              "text": "Rửa chân, thân và miệng ống (tiếp liệu khi rửa)"
+            },
+            {
+              "id": "3-14-12",
+              "number": "12",
+              "text": "Rửa da quanh ống rộng 5 cm"
+            },
+            {
+              "id": "3-14-13",
+              "number": "13",
+              "text": "Cắt mối chỉ"
+            },
+            {
+              "id": "3-14-14",
+              "number": "14",
+              "text": "Xoay và rút ống từ từ đến hết"
+            },
+            {
+              "id": "3-14-15",
+              "number": "15",
+              "text": "Rửa miệng vết thương"
+            },
+            {
+              "id": "3-14-16",
+              "number": "16",
+              "text": "Nặn dịch"
+            },
+            {
+              "id": "3-14-17",
+              "number": "17",
+              "text": "Rửa bên trong bằng tim vải"
+            },
+            {
+              "id": "3-14-18",
+              "number": "18",
+              "text": "Rửa lại miệng"
+            },
+            {
+              "id": "3-14-19",
+              "number": "19",
+              "text": "Rửa quanh rộng 5 cm"
+            },
+            {
+              "id": "3-14-20",
+              "number": "20",
+              "text": "Lau khô da"
+            },
+            {
+              "id": "3-14-21",
+              "number": "21",
+              "text": "Sát khuẩn da quanh bằng cồn iod"
+            },
+            {
+              "id": "3-14-22",
+              "number": "22",
+              "text": "Đặt tim vải nếu cần"
+            },
+            {
+              "id": "3-14-23",
+              "number": "23",
+              "text": "Đắp gòn bao"
+            },
+            {
+              "id": "3-14-24",
+              "number": "24",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-14-25",
+              "number": "25",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-14-26",
+              "number": "26",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-14-27",
+              "number": "27",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-14-28",
+              "number": "28",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "3.15",
+          "title": "Soạn dụng cụ – ống dẫn lưu dài",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 90–91.",
+          "steps": [
+            {
+              "id": "3-15-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "3-15-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "3-15-3",
+              "number": "3",
+              "text": "Hai kềm Kelly, ly dung dịch sát khuẩn (Eau Dakin, thuốc tím 1/4000, Betadine 10% pha loãng), ly cồn iod, gòn viên, gòn bao; chất trơn nếu cần, kéo, gạc, dây câu và túi chứa dịch"
+            },
+            {
+              "id": "3-15-4",
+              "number": "4",
+              "text": "Mâm, băng keo, bồn hạt đậu hoặc túi rác lâm sàng, găng, dung dịch sát khuẩn tay nhanh, kềm sạch, tấm nylon nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "3.16",
+          "title": "Thực hiện – ống dẫn lưu dài",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 91–92.",
+          "steps": [
+            {
+              "id": "3-16-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "3-16-2",
+              "number": "2",
+              "text": "Thông báo, giải thích"
+            },
+            {
+              "id": "3-16-3",
+              "number": "3",
+              "text": "Đặt mâm gần vết thương"
+            },
+            {
+              "id": "3-16-4",
+              "number": "4",
+              "text": "Bộc lộ vết thương"
+            },
+            {
+              "id": "3-16-5",
+              "number": "5",
+              "text": "Lót nylon, chuẩn bị dây câu, treo túi dịch ở thành giường"
+            },
+            {
+              "id": "3-16-6",
+              "number": "6",
+              "text": "Gỡ băng keo"
+            },
+            {
+              "id": "3-16-7",
+              "number": "7",
+              "text": "Sát khuẩn tay"
+            },
+            {
+              "id": "3-16-8",
+              "number": "8",
+              "text": "Mở khăn vô khuẩn"
+            },
+            {
+              "id": "3-16-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "3-16-10",
+              "number": "10",
+              "text": "Gỡ băng bằng kềm sạch"
+            },
+            {
+              "id": "3-16-11",
+              "number": "11",
+              "text": "Rửa chân ống lên thân ống 5 cm"
+            },
+            {
+              "id": "3-16-12",
+              "number": "12",
+              "text": "Rửa da quanh 5 cm"
+            },
+            {
+              "id": "3-16-13",
+              "number": "13",
+              "text": "Lau khô"
+            },
+            {
+              "id": "3-16-14",
+              "number": "14",
+              "text": "Sát khuẩn da quanh bằng cồn iod"
+            },
+            {
+              "id": "3-16-15",
+              "number": "15",
+              "text": "Luồn gòn bao che chân ống"
+            },
+            {
+              "id": "3-16-16",
+              "number": "16",
+              "text": "Mở băng keo chỗ nối"
+            },
+            {
+              "id": "3-16-17",
+              "number": "17",
+              "text": "Dùng gạc giữ hai đầu, tháo dây câu"
+            },
+            {
+              "id": "3-16-18",
+              "number": "18",
+              "text": "Che đầu dây cũ bằng gạc"
+            },
+            {
+              "id": "3-16-19",
+              "number": "19",
+              "text": "Sát khuẩn miệng dẫn lưu"
+            },
+            {
+              "id": "3-16-20",
+              "number": "20",
+              "text": "Sát khuẩn từ miệng lên thân 5 cm"
+            },
+            {
+              "id": "3-16-21",
+              "number": "21",
+              "text": "Nối dây câu mới"
+            },
+            {
+              "id": "3-16-22",
+              "number": "22",
+              "text": "Dặn BN nghiêng về phía dẫn lưu"
+            },
+            {
+              "id": "3-16-23",
+              "number": "23",
+              "text": "Rút nylon"
+            },
+            {
+              "id": "3-16-24",
+              "number": "24",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "3-16-25",
+              "number": "25",
+              "text": "Dán băng keo"
+            },
+            {
+              "id": "3-16-26",
+              "number": "26",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "3-16-27",
+              "number": "27",
+              "text": "Thu dọn dụng cụ về phòng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "TRUYỀN DỊCH VÀ CÁC KỸ THUẬT TIÊM THUỐC",
+      "checklists": [
+        {
+          "id": "4.1",
+          "title": "Tiêm trong da",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 121.",
+          "steps": [
+            {
+              "id": "4-1-1",
+              "number": "1",
+              "text": "Nhận y lệnh"
+            },
+            {
+              "id": "4-1-2",
+              "number": "2",
+              "text": "Đối chiếu BN, thông báo và giải thích"
+            },
+            {
+              "id": "4-1-3",
+              "number": "3",
+              "text": "Vệ sinh tay, soạn dụng cụ"
+            },
+            {
+              "id": "4-1-4",
+              "number": "4",
+              "text": "Chuẩn bị thuốc đúng cách"
+            },
+            {
+              "id": "4-1-5",
+              "number": "5",
+              "text": "Mang mâm đến giường, đối chiếu lại"
+            },
+            {
+              "id": "4-1-6",
+              "number": "6",
+              "text": "Đặt BN tư thế thích hợp"
+            },
+            {
+              "id": "4-1-7",
+              "number": "7",
+              "text": "Bộc lộ, chọn vị trí tiêm"
+            },
+            {
+              "id": "4-1-8",
+              "number": "8",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "4-1-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "4-1-10",
+              "number": "10",
+              "text": "Sát khuẩn vị trí"
+            },
+            {
+              "id": "4-1-11",
+              "number": "11",
+              "text": "Đuổi khí"
+            },
+            {
+              "id": "4-1-12",
+              "number": "12",
+              "text": "Căng da, mặt vát hướng lên"
+            },
+            {
+              "id": "4-1-13",
+              "number": "13",
+              "text": "Đưa kim góc 10–15°"
+            },
+            {
+              "id": "4-1-14",
+              "number": "14",
+              "text": "Bơm khoảng 0,1 ml"
+            },
+            {
+              "id": "4-1-15",
+              "number": "15",
+              "text": "Rút kim"
+            },
+            {
+              "id": "4-1-16",
+              "number": "16",
+              "text": "Đánh dấu vòng quanh, ghi thuốc và giờ"
+            },
+            {
+              "id": "4-1-17",
+              "number": "17",
+              "text": "Dặn BN"
+            },
+            {
+              "id": "4-1-18",
+              "number": "18",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "4-1-19",
+              "number": "19",
+              "text": "Chờ 15 phút"
+            },
+            {
+              "id": "4-1-20",
+              "number": "20",
+              "text": "Đọc kết quả"
+            },
+            {
+              "id": "4-1-21",
+              "number": "21",
+              "text": "Thu dọn"
+            },
+            {
+              "id": "4-1-22",
+              "number": "22",
+              "text": "Ghi hồ sơ"
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Tiêm dưới da",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 126.",
+          "steps": [
+            {
+              "id": "4-2-1",
+              "number": "1",
+              "text": "Nhận y lệnh"
+            },
+            {
+              "id": "4-2-2",
+              "number": "2",
+              "text": "Đối chiếu BN, thông báo và giải thích"
+            },
+            {
+              "id": "4-2-3",
+              "number": "3",
+              "text": "Vệ sinh tay, soạn dụng cụ"
+            },
+            {
+              "id": "4-2-4",
+              "number": "4",
+              "text": "Chuẩn bị thuốc đúng cách"
+            },
+            {
+              "id": "4-2-5",
+              "number": "5",
+              "text": "Mang mâm đến giường, đối chiếu lại"
+            },
+            {
+              "id": "4-2-6",
+              "number": "6",
+              "text": "Đặt BN tư thế thích hợp"
+            },
+            {
+              "id": "4-2-7",
+              "number": "7",
+              "text": "Bộc lộ, chọn vị trí tiêm"
+            },
+            {
+              "id": "4-2-8",
+              "number": "8",
+              "text": "Sát khuẩn tay nhanh và mang găng"
+            },
+            {
+              "id": "4-2-9",
+              "number": "9",
+              "text": "Sát khuẩn vị trí"
+            },
+            {
+              "id": "4-2-10",
+              "number": "10",
+              "text": "Đuổi khí"
+            },
+            {
+              "id": "4-2-11",
+              "number": "11",
+              "text": "Véo da, mặt vát hướng lên"
+            },
+            {
+              "id": "4-2-12",
+              "number": "12",
+              "text": "Đưa kim góc 30–45°"
+            },
+            {
+              "id": "4-2-13",
+              "number": "13",
+              "text": "Kéo nhẹ nòng kiểm tra"
+            },
+            {
+              "id": "4-2-14",
+              "number": "14",
+              "text": "Bơm chậm, quan sát BN"
+            },
+            {
+              "id": "4-2-15",
+              "number": "15",
+              "text": "Rút kim"
+            },
+            {
+              "id": "4-2-16",
+              "number": "16",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "4-2-17",
+              "number": "17",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "4-2-18",
+              "number": "18",
+              "text": "Thu dọn"
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Tiêm bắp",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 131.",
+          "steps": [
+            {
+              "id": "4-3-1",
+              "number": "1",
+              "text": "Nhận y lệnh"
+            },
+            {
+              "id": "4-3-2",
+              "number": "2",
+              "text": "Đối chiếu BN, thông báo và giải thích"
+            },
+            {
+              "id": "4-3-3",
+              "number": "3",
+              "text": "Vệ sinh tay, soạn dụng cụ"
+            },
+            {
+              "id": "4-3-4",
+              "number": "4",
+              "text": "Chuẩn bị thuốc đúng cách"
+            },
+            {
+              "id": "4-3-5",
+              "number": "5",
+              "text": "Mang mâm đến giường, đối chiếu lại"
+            },
+            {
+              "id": "4-3-6",
+              "number": "6",
+              "text": "Đặt BN tư thế thích hợp"
+            },
+            {
+              "id": "4-3-7",
+              "number": "7",
+              "text": "Bộc lộ, chọn vị trí tiêm"
+            },
+            {
+              "id": "4-3-8",
+              "number": "8",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "4-3-9",
+              "number": "9",
+              "text": "Mang găng"
+            },
+            {
+              "id": "4-3-10",
+              "number": "10",
+              "text": "Sát khuẩn vị trí"
+            },
+            {
+              "id": "4-3-11",
+              "number": "11",
+              "text": "Đuổi khí"
+            },
+            {
+              "id": "4-3-12",
+              "number": "12",
+              "text": "Căng da"
+            },
+            {
+              "id": "4-3-13",
+              "number": "13",
+              "text": "Đưa kim góc 45–60° (nông) hoặc 90° (sâu)"
+            },
+            {
+              "id": "4-3-14",
+              "number": "14",
+              "text": "Kéo nhẹ nòng kiểm tra"
+            },
+            {
+              "id": "4-3-15",
+              "number": "15",
+              "text": "Bơm chậm, quan sát BN"
+            },
+            {
+              "id": "4-3-16",
+              "number": "16",
+              "text": "Rút kim"
+            },
+            {
+              "id": "4-3-17",
+              "number": "17",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "4-3-18",
+              "number": "18",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "4-3-19",
+              "number": "19",
+              "text": "Thu dọn"
+            },
+            {
+              "id": "4-3-20",
+              "number": "20",
+              "text": "Ghi hồ sơ"
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Tiêm tĩnh mạch",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 136–137.",
+          "steps": [
+            {
+              "id": "4-4-1",
+              "number": "1",
+              "text": "Nhận y lệnh"
+            },
+            {
+              "id": "4-4-2",
+              "number": "2",
+              "text": "Đối chiếu BN, thông báo và giải thích"
+            },
+            {
+              "id": "4-4-3",
+              "number": "3",
+              "text": "Vệ sinh tay, soạn dụng cụ"
+            },
+            {
+              "id": "4-4-4",
+              "number": "4",
+              "text": "Chuẩn bị thuốc đúng cách"
+            },
+            {
+              "id": "4-4-5",
+              "number": "5",
+              "text": "Mang mâm đến giường, đối chiếu lại"
+            },
+            {
+              "id": "4-4-6",
+              "number": "6",
+              "text": "Đặt BN tư thế thích hợp"
+            },
+            {
+              "id": "4-4-7",
+              "number": "7",
+              "text": "Bộc lộ, chọn vị trí tiêm"
+            },
+            {
+              "id": "4-4-8",
+              "number": "8",
+              "text": "Chọn tĩnh mạch to, rõ, thẳng, ít di động"
+            },
+            {
+              "id": "4-4-9",
+              "number": "9",
+              "text": "Lót cao su nếu cần"
+            },
+            {
+              "id": "4-4-10",
+              "number": "10",
+              "text": "Kê gối nếu cần"
+            },
+            {
+              "id": "4-4-11",
+              "number": "11",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "4-4-12",
+              "number": "12",
+              "text": "Mang găng"
+            },
+            {
+              "id": "4-4-13",
+              "number": "13",
+              "text": "Buộc garô"
+            },
+            {
+              "id": "4-4-14",
+              "number": "14",
+              "text": "BN nắm tay"
+            },
+            {
+              "id": "4-4-15",
+              "number": "15",
+              "text": "Sát khuẩn vùng tiêm"
+            },
+            {
+              "id": "4-4-16",
+              "number": "16",
+              "text": "Đuổi khí"
+            },
+            {
+              "id": "4-4-17",
+              "number": "17",
+              "text": "Căng da, mặt vát hướng lên"
+            },
+            {
+              "id": "4-4-18",
+              "number": "18",
+              "text": "Đưa kim góc 15–30°, luồn 2/3 kim"
+            },
+            {
+              "id": "4-4-19",
+              "number": "19",
+              "text": "Kéo nhẹ nòng kiểm tra"
+            },
+            {
+              "id": "4-4-20",
+              "number": "20",
+              "text": "Mở garô, BN buông tay"
+            },
+            {
+              "id": "4-4-21",
+              "number": "21",
+              "text": "Bơm chậm, quan sát"
+            },
+            {
+              "id": "4-4-22",
+              "number": "22",
+              "text": "Rút kim"
+            },
+            {
+              "id": "4-4-23",
+              "number": "23",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "4-4-24",
+              "number": "24",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "4-4-25",
+              "number": "25",
+              "text": "Thu dọn"
+            },
+            {
+              "id": "4-4-26",
+              "number": "26",
+              "text": "Ghi hồ sơ"
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "Soạn dụng cụ truyền dung dịch",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 151–152.",
+          "steps": [
+            {
+              "id": "4-5-1",
+              "number": "1",
+              "text": "Chai dịch đúng y lệnh"
+            },
+            {
+              "id": "4-5-2",
+              "number": "2",
+              "text": "Bộ dây truyền có kim thông khí"
+            },
+            {
+              "id": "4-5-3",
+              "number": "3",
+              "text": "Thuốc pha, bơm tiêm, nước cất nếu có chỉ định"
+            },
+            {
+              "id": "4-5-4",
+              "number": "4",
+              "text": "Gạc che kim hoặc băng cá nhân"
+            },
+            {
+              "id": "4-5-5",
+              "number": "5",
+              "text": "Hộp gòn sát khuẩn"
+            },
+            {
+              "id": "4-5-6",
+              "number": "6",
+              "text": "Kềm Kelly và bình kềm"
+            },
+            {
+              "id": "4-5-7",
+              "number": "7",
+              "text": "Hộp chống sốc"
+            },
+            {
+              "id": "4-5-8",
+              "number": "8",
+              "text": "Mâm, bồn hạt đậu, garô, băng keo, găng, cao su lót tay"
+            },
+            {
+              "id": "4-5-9",
+              "number": "9",
+              "text": "Dung dịch sát khuẩn tay nhanh"
+            },
+            {
+              "id": "4-5-10",
+              "number": "10",
+              "text": "Bút lông"
+            },
+            {
+              "id": "4-5-11",
+              "number": "11",
+              "text": "Dụng cụ lấy sinh hiệu"
+            },
+            {
+              "id": "4-5-12",
+              "number": "12",
+              "text": "Đồng hồ"
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "title": "Chuẩn bị chai dịch truyền",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 152.",
+          "steps": [
+            {
+              "id": "4-6-1",
+              "number": "1",
+              "text": "Đối chiếu BN, giải thích"
+            },
+            {
+              "id": "4-6-2",
+              "number": "2",
+              "text": "Lấy sinh hiệu, cho BN đi tiêu tiểu, chuẩn bị trụ"
+            },
+            {
+              "id": "4-6-3",
+              "number": "3",
+              "text": "Vệ sinh tay, soạn và mang dụng cụ đến giường"
+            },
+            {
+              "id": "4-6-4",
+              "number": "4",
+              "text": "Kiểm tra lại tên tuổi"
+            },
+            {
+              "id": "4-6-5",
+              "number": "5",
+              "text": "Đọc nhãn lần hai, ghi y lệnh lên chai"
+            },
+            {
+              "id": "4-6-6",
+              "number": "6",
+              "text": "Sát khuẩn nút, khóa dây, cắm dây"
+            },
+            {
+              "id": "4-6-7",
+              "number": "7",
+              "text": "Treo chai và đuổi khí vào bồn"
+            },
+            {
+              "id": "4-6-8",
+              "number": "8",
+              "text": "Kiểm tra hết khí, khóa dây"
+            },
+            {
+              "id": "4-6-9",
+              "number": "9",
+              "text": "Pha thuốc nếu có y lệnh"
+            },
+            {
+              "id": "4-6-10",
+              "number": "10",
+              "text": "Đọc nhãn lần ba"
+            }
+          ]
+        },
+        {
+          "id": "4.7",
+          "title": "Thực hiện truyền dung dịch",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 153–154.",
+          "steps": [
+            {
+              "id": "4-7-1",
+              "number": "1",
+              "text": "Đặt BN tư thế thích hợp, bộc lộ vị trí"
+            },
+            {
+              "id": "4-7-2",
+              "number": "2",
+              "text": "Chọn tĩnh mạch to, rõ, thẳng, ít di động, tránh khớp"
+            },
+            {
+              "id": "4-7-3",
+              "number": "3",
+              "text": "Kê gối, lót cao su nếu cần"
+            },
+            {
+              "id": "4-7-4",
+              "number": "4",
+              "text": "Sát khuẩn tay nhanh"
+            },
+            {
+              "id": "4-7-5",
+              "number": "5",
+              "text": "Mang găng"
+            },
+            {
+              "id": "4-7-6",
+              "number": "6",
+              "text": "Buộc garô cách vị trí 7–10 cm, BN nắm tay"
+            },
+            {
+              "id": "4-7-7",
+              "number": "7",
+              "text": "Sát khuẩn xoắn ốc từ trong ra ngoài 5 cm"
+            },
+            {
+              "id": "4-7-8",
+              "number": "8",
+              "text": "Đưa kim góc 15–30°, luồn 2/3 kim"
+            },
+            {
+              "id": "4-7-9",
+              "number": "9",
+              "text": "Kiểm tra máu hồi lưu bằng bầu cao su"
+            },
+            {
+              "id": "4-7-10",
+              "number": "10",
+              "text": "Mở garô, mở khóa, BN buông tay"
+            },
+            {
+              "id": "4-7-11",
+              "number": "11",
+              "text": "Cố định kim và dây, che bằng gạc vô khuẩn"
+            },
+            {
+              "id": "4-7-12",
+              "number": "12",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "4-7-13",
+              "number": "13",
+              "text": "Điều chỉnh tốc độ theo y lệnh, ghi giờ"
+            },
+            {
+              "id": "4-7-14",
+              "number": "14",
+              "text": "Giúp BN tiện nghi, thu gọn dụng cụ"
+            },
+            {
+              "id": "4-7-15",
+              "number": "15",
+              "text": "Dặn báo khi dịch sắp hết, không chảy, phù đau, lạnh run, mệt, khó thở; không tự chỉnh khóa hay cử động mạnh"
+            },
+            {
+              "id": "4-7-16",
+              "number": "16",
+              "text": "Thăm và quan sát mỗi 30 phút"
+            },
+            {
+              "id": "4-7-17",
+              "number": "17",
+              "text": "Khi còn khoảng 15–20 ml, khóa, rút kim, ấn gòn"
+            },
+            {
+              "id": "4-7-18",
+              "number": "18",
+              "text": "Thu dọn và xử lý rác"
+            },
+            {
+              "id": "4-7-19",
+              "number": "19",
+              "text": "Ghi hồ sơ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "KỸ THUẬT NUÔI DƯỠNG NGƯỜI BỆNH",
+      "checklists": [
+        {
+          "id": "5.1",
+          "title": "Soạn dụng cụ cho ăn bằng ống",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 21.",
+          "steps": [
+            {
+              "id": "5-1-1",
+              "number": "1",
+              "text": "Vệ sinh tay"
+            },
+            {
+              "id": "5-1-2",
+              "number": "2",
+              "text": "Mâm sạch"
+            },
+            {
+              "id": "5-1-3",
+              "number": "3",
+              "text": "Khăn sạch hoặc bồn hạt đậu sạch"
+            },
+            {
+              "id": "5-1-4",
+              "number": "4",
+              "text": "Gạc, que gòn, cây đè lưỡi nếu cần, chất trơn"
+            },
+            {
+              "id": "5-1-5",
+              "number": "5",
+              "text": "Ống Levine (người lớn 14–18 Fr, trẻ em 6–12 Fr), bơm 50 ml, ống nghe, ly thức ăn theo y lệnh, ly nước, khăn lông, nylon, bồn hạt đậu"
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Thực hiện cho ăn bằng ống",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 22–23.",
+          "steps": [
+            {
+              "id": "5-2-1",
+              "number": "1",
+              "text": "Đối chiếu phòng, giường, tên tuổi; giải thích"
+            },
+            {
+              "id": "5-2-2",
+              "number": "2",
+              "text": "Che bình phong"
+            },
+            {
+              "id": "5-2-3",
+              "number": "3",
+              "text": "Đặt tư thế theo bảng kiểm"
+            },
+            {
+              "id": "5-2-4",
+              "number": "4",
+              "text": "Choàng nylon và khăn lông qua cổ ngực"
+            },
+            {
+              "id": "5-2-5",
+              "number": "5",
+              "text": "Nghiêng mặt về phía điều dưỡng, kê bồn dưới cằm"
+            },
+            {
+              "id": "5-2-6",
+              "number": "6",
+              "text": "Vệ sinh hai mũi"
+            },
+            {
+              "id": "5-2-7",
+              "number": "7",
+              "text": "Chuẩn bị ba miếng băng keo"
+            },
+            {
+              "id": "5-2-8",
+              "number": "8",
+              "text": "Vệ sinh tay, mang găng sạch"
+            },
+            {
+              "id": "5-2-9",
+              "number": "9",
+              "text": "Đo từ đỉnh mũi đến trái tai rồi đến cuối xương ức"
+            },
+            {
+              "id": "5-2-10",
+              "number": "10",
+              "text": "Đánh dấu chiều dài"
+            },
+            {
+              "id": "5-2-11",
+              "number": "11",
+              "text": "Cho hớp nước nếu tỉnh"
+            },
+            {
+              "id": "5-2-12",
+              "number": "12",
+              "text": "Bôi trơn hoặc nhúng ướt đầu ống"
+            },
+            {
+              "id": "5-2-13",
+              "number": "13",
+              "text": "Đưa ống qua mũi đúng kỹ thuật"
+            },
+            {
+              "id": "5-2-14",
+              "number": "14",
+              "text": "Rút ngay nếu ho sặc, tím tái, khó chịu"
+            },
+            {
+              "id": "5-2-15",
+              "number": "15",
+              "text": "Kiểm tra ống không cuộn trong miệng"
+            },
+            {
+              "id": "5-2-16",
+              "number": "16",
+              "text": "Kiểm tra vị trí ống"
+            },
+            {
+              "id": "5-2-17",
+              "number": "17",
+              "text": "Cố định tại mũi"
+            },
+            {
+              "id": "5-2-18",
+              "number": "18",
+              "text": "Lắp bơm tiêm lớn"
+            },
+            {
+              "id": "5-2-19",
+              "number": "19",
+              "text": "Tráng ống bằng nước chín"
+            },
+            {
+              "id": "5-2-20",
+              "number": "20",
+              "text": "Cho thức ăn liên tục tránh khí"
+            },
+            {
+              "id": "5-2-21",
+              "number": "21",
+              "text": "Quan sát BN khi ăn"
+            },
+            {
+              "id": "5-2-22",
+              "number": "22",
+              "text": "Xử trí nghẹt theo quy trình"
+            },
+            {
+              "id": "5-2-23",
+              "number": "23",
+              "text": "Tráng sạch bằng nước chín"
+            },
+            {
+              "id": "5-2-24",
+              "number": "24",
+              "text": "Gập đuôi, tháo bơm"
+            },
+            {
+              "id": "5-2-25",
+              "number": "25",
+              "text": "Bọc đuôi bằng gạc"
+            },
+            {
+              "id": "5-2-26",
+              "number": "26",
+              "text": "Cố định bên má"
+            },
+            {
+              "id": "5-2-27",
+              "number": "27",
+              "text": "Lau mặt miệng"
+            },
+            {
+              "id": "5-2-28",
+              "number": "28",
+              "text": "Thu bồn, khăn, nylon"
+            },
+            {
+              "id": "5-2-29",
+              "number": "29",
+              "text": "Tháo găng"
+            },
+            {
+              "id": "5-2-30",
+              "number": "30",
+              "text": "Theo dõi sau ăn"
+            },
+            {
+              "id": "5-2-31",
+              "number": "31",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "5-2-32",
+              "number": "32",
+              "text": "Thu dọn, vệ sinh tay, ghi hồ sơ"
+            },
+            {
+              "id": "5-2-33",
+              "number": "33",
+              "text": "Rút ống đúng cách khi có chỉ định"
+            },
+            {
+              "id": "5-2-34",
+              "number": "34",
+              "text": "Giúp BN tiện nghi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "KỸ THUẬT THÔNG TIỂU THƯỜNG VÀ GIỮ LẠI",
+      "checklists": [
+        {
+          "id": "6.1",
+          "title": "Soạn dụng cụ thông tiểu thường",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 36.",
+          "steps": [
+            {
+              "id": "6-1-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "6-1-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "6-1-3",
+              "number": "3",
+              "text": "Bồn hạt đậu gói trong khăn, Nelaton (người lớn 14–18 Fr, trẻ em 8–12 Fr), Kelly, Betadine 10%, gòn viên, gạc, chất trơn, khăn lỗ, găng, ống nghiệm nếu cần"
+            },
+            {
+              "id": "6-1-4",
+              "number": "4",
+              "text": "Mâm, drap hoặc mền, nylon, túi rác lâm sàng, dung dịch sát khuẩn tay nhanh, bình phong"
+            }
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "Thông tiểu thường – nam",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 37–38.",
+          "steps": [
+            {
+              "id": "6-2-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "6-2-2",
+              "number": "2",
+              "text": "Thông báo và giải thích"
+            },
+            {
+              "id": "6-2-3",
+              "number": "3",
+              "text": "Trải nylon dưới mông"
+            },
+            {
+              "id": "6-2-4",
+              "number": "4",
+              "text": "Phủ drap, bỏ quần và xếp phía chân"
+            },
+            {
+              "id": "6-2-5",
+              "number": "5",
+              "text": "Xoay góc drap, quấn hai góc vào chân"
+            },
+            {
+              "id": "6-2-6",
+              "number": "6",
+              "text": "Cho BN chống chân, dang hai bên"
+            },
+            {
+              "id": "6-2-7",
+              "number": "7",
+              "text": "Đặt mâm giữa hai chân"
+            },
+            {
+              "id": "6-2-8",
+              "number": "8",
+              "text": "Dặn không đạp mâm"
+            },
+            {
+              "id": "6-2-9",
+              "number": "9",
+              "text": "Vệ sinh tay"
+            },
+            {
+              "id": "6-2-10",
+              "number": "10",
+              "text": "Bộc lộ bộ phận sinh dục"
+            },
+            {
+              "id": "6-2-11",
+              "number": "11",
+              "text": "Đặt túi rác vừa tầm"
+            },
+            {
+              "id": "6-2-12",
+              "number": "12",
+              "text": "Mở khăn vô khuẩn"
+            },
+            {
+              "id": "6-2-13",
+              "number": "13",
+              "text": "Mang găng"
+            },
+            {
+              "id": "6-2-14",
+              "number": "14",
+              "text": "Lấy gòn và gạc từ bồn ra mâm"
+            },
+            {
+              "id": "6-2-15",
+              "number": "15",
+              "text": "Bôi trơn ống 7–10 cm"
+            },
+            {
+              "id": "6-2-16",
+              "number": "16",
+              "text": "Trải khăn lỗ"
+            },
+            {
+              "id": "6-2-17",
+              "number": "17",
+              "text": "Dùng kềm lấy gạc bao đầu dương vật"
+            },
+            {
+              "id": "6-2-18",
+              "number": "18",
+              "text": "Giữ dương vật, kéo bao quy đầu để lộ lỗ tiểu"
+            },
+            {
+              "id": "6-2-19",
+              "number": "19",
+              "text": "Rửa lỗ tiểu rồi ra quy đầu theo vòng xoắn"
+            },
+            {
+              "id": "6-2-20",
+              "number": "20",
+              "text": "Giữ bao quy đầu không chạm lỗ tiểu"
+            },
+            {
+              "id": "6-2-21",
+              "number": "21",
+              "text": "Đặt bồn hứng"
+            },
+            {
+              "id": "6-2-22",
+              "number": "22",
+              "text": "Đưa đuôi ống vào bồn"
+            },
+            {
+              "id": "6-2-23",
+              "number": "23",
+              "text": "Đặt ống đúng kỹ thuật"
+            },
+            {
+              "id": "6-2-24",
+              "number": "24",
+              "text": "Lấy mẫu nếu cần"
+            },
+            {
+              "id": "6-2-25",
+              "number": "25",
+              "text": "Khi hết nước tiểu, gập đuôi, rút nhẹ, trút dịch và bỏ ống"
+            },
+            {
+              "id": "6-2-26",
+              "number": "26",
+              "text": "Lau khô dương vật"
+            },
+            {
+              "id": "6-2-27",
+              "number": "27",
+              "text": "Trả bao quy đầu về vị trí cũ"
+            },
+            {
+              "id": "6-2-28",
+              "number": "28",
+              "text": "Lấy bồn nước tiểu ra"
+            },
+            {
+              "id": "6-2-29",
+              "number": "29",
+              "text": "Lấy khăn lỗ"
+            },
+            {
+              "id": "6-2-30",
+              "number": "30",
+              "text": "Tháo găng vào túi rác"
+            },
+            {
+              "id": "6-2-31",
+              "number": "31",
+              "text": "Phủ drap"
+            },
+            {
+              "id": "6-2-32",
+              "number": "32",
+              "text": "Thu dụng cụ vào mâm để trên bàn con"
+            },
+            {
+              "id": "6-2-33",
+              "number": "33",
+              "text": "Tháo hai góc drap"
+            },
+            {
+              "id": "6-2-34",
+              "number": "34",
+              "text": "Mặc quần"
+            },
+            {
+              "id": "6-2-35",
+              "number": "35",
+              "text": "Lấy drap"
+            },
+            {
+              "id": "6-2-36",
+              "number": "36",
+              "text": "Lấy nylon"
+            },
+            {
+              "id": "6-2-37",
+              "number": "37",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "6-2-38",
+              "number": "38",
+              "text": "Thu dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "Thông tiểu thường – nữ",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 39–40.",
+          "steps": [
+            {
+              "id": "6-3-1",
+              "number": "1",
+              "text": "Kiểm tra tên tuổi BN"
+            },
+            {
+              "id": "6-3-2",
+              "number": "2",
+              "text": "Thông báo và giải thích"
+            },
+            {
+              "id": "6-3-3",
+              "number": "3",
+              "text": "Trải nylon dưới mông"
+            },
+            {
+              "id": "6-3-4",
+              "number": "4",
+              "text": "Phủ drap, bỏ quần và xếp phía chân"
+            },
+            {
+              "id": "6-3-5",
+              "number": "5",
+              "text": "Xoay góc drap, quấn hai góc vào chân"
+            },
+            {
+              "id": "6-3-6",
+              "number": "6",
+              "text": "Cho BN chống chân, dang hai bên"
+            },
+            {
+              "id": "6-3-7",
+              "number": "7",
+              "text": "Đặt mâm giữa hai chân"
+            },
+            {
+              "id": "6-3-8",
+              "number": "8",
+              "text": "Dặn không đạp mâm"
+            },
+            {
+              "id": "6-3-9",
+              "number": "9",
+              "text": "Vệ sinh tay"
+            },
+            {
+              "id": "6-3-10",
+              "number": "10",
+              "text": "Bộc lộ bộ phận sinh dục"
+            },
+            {
+              "id": "6-3-11",
+              "number": "11",
+              "text": "Đặt túi rác vừa tầm"
+            },
+            {
+              "id": "6-3-12",
+              "number": "12",
+              "text": "Mở khăn vô khuẩn"
+            },
+            {
+              "id": "6-3-13",
+              "number": "13",
+              "text": "Mang găng"
+            },
+            {
+              "id": "6-3-14",
+              "number": "14",
+              "text": "Lấy gòn và gạc từ bồn ra mâm"
+            },
+            {
+              "id": "6-3-15",
+              "number": "15",
+              "text": "Bôi trơn ống 3–5 cm"
+            },
+            {
+              "id": "6-3-16",
+              "number": "16",
+              "text": "Trải khăn lỗ"
+            },
+            {
+              "id": "6-3-17",
+              "number": "17",
+              "text": "Đặt gạc trên hai môi lớn"
+            },
+            {
+              "id": "6-3-18",
+              "number": "18",
+              "text": "Sát khuẩn môi lớn, môi bé, lỗ niệu đạo (xa trước gần sau, từ trên xuống)"
+            },
+            {
+              "id": "6-3-19",
+              "number": "19",
+              "text": "Giữ môi nhỏ để lộ lỗ tiểu"
+            },
+            {
+              "id": "6-3-20",
+              "number": "20",
+              "text": "Đặt bồn hứng"
+            },
+            {
+              "id": "6-3-21",
+              "number": "21",
+              "text": "Đưa đuôi ống vào bồn"
+            },
+            {
+              "id": "6-3-22",
+              "number": "22",
+              "text": "Đưa ống vào lỗ tiểu khoảng 3–5 cm đến khi nước tiểu chảy"
+            },
+            {
+              "id": "6-3-23",
+              "number": "23",
+              "text": "Lấy mẫu nếu cần"
+            },
+            {
+              "id": "6-3-24",
+              "number": "24",
+              "text": "Khi hết nước tiểu, gập đuôi, rút nhẹ, trút dịch và bỏ ống"
+            },
+            {
+              "id": "6-3-25",
+              "number": "25",
+              "text": "Lau khô âm hộ"
+            },
+            {
+              "id": "6-3-26",
+              "number": "26",
+              "text": "Lấy bồn nước tiểu ra"
+            },
+            {
+              "id": "6-3-27",
+              "number": "27",
+              "text": "Lấy khăn lỗ"
+            },
+            {
+              "id": "6-3-28",
+              "number": "28",
+              "text": "Tháo găng vào túi rác"
+            },
+            {
+              "id": "6-3-29",
+              "number": "29",
+              "text": "Phủ drap"
+            },
+            {
+              "id": "6-3-30",
+              "number": "30",
+              "text": "Thu dụng cụ vào mâm để trên bàn con"
+            },
+            {
+              "id": "6-3-31",
+              "number": "31",
+              "text": "Tháo hai góc drap"
+            },
+            {
+              "id": "6-3-32",
+              "number": "32",
+              "text": "Mặc quần"
+            },
+            {
+              "id": "6-3-33",
+              "number": "33",
+              "text": "Lấy drap"
+            },
+            {
+              "id": "6-3-34",
+              "number": "34",
+              "text": "Lấy nylon"
+            },
+            {
+              "id": "6-3-35",
+              "number": "35",
+              "text": "Giúp BN tiện nghi"
+            },
+            {
+              "id": "6-3-36",
+              "number": "36",
+              "text": "Thu dụng cụ về phòng"
+            }
+          ]
+        },
+        {
+          "id": "6.4",
+          "title": "Soạn dụng cụ thông tiểu giữ lại",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 44.",
+          "steps": [
+            {
+              "id": "6-4-1",
+              "number": "1",
+              "text": "Mang khẩu trang, vệ sinh tay"
+            },
+            {
+              "id": "6-4-2",
+              "number": "2",
+              "text": "Trải khăn vô khuẩn"
+            },
+            {
+              "id": "6-4-3",
+              "number": "3",
+              "text": "Foley (người lớn 14–18 Fr, trẻ em 8–12 Fr), Kelly, Betadine 10%, nước cất và bơm 10 ml, gòn gạc, chất trơn, khăn lỗ, găng, túi chứa nước tiểu"
+            },
+            {
+              "id": "6-4-4",
+              "number": "4",
+              "text": "Mâm, drap hoặc mền, nylon, túi rác lâm sàng, dung dịch sát khuẩn tay nhanh, bình phong, băng keo"
+            }
+          ]
+        },
+        {
+          "id": "6.5",
+          "title": "Thực hiện thông tiểu giữ lại",
+          "source": "Nguồn: Giáo trình Điều dưỡng cơ bản PNT, Tập 2, trang PDF 45–46.",
+          "steps": [
+            {
+              "id": "6-5-1",
+              "number": "1",
+              "text": "Kiểm tra phòng, giường, tên tuổi"
+            },
+            {
+              "id": "6-5-2",
+              "number": "2",
+              "text": "Giải thích"
+            },
+            {
+              "id": "6-5-3",
+              "number": "3",
+              "text": "Trải nylon dưới mông"
+            },
+            {
+              "id": "6-5-4",
+              "number": "4",
+              "text": "Phủ drap, bỏ quần và xếp phía chân"
+            },
+            {
+              "id": "6-5-5",
+              "number": "5",
+              "text": "Quấn hai góc drap vào chân"
+            },
+            {
+              "id": "6-5-6",
+              "number": "6",
+              "text": "Cho BN chống chân và dang"
+            },
+            {
+              "id": "6-5-7",
+              "number": "7",
+              "text": "Đặt mâm giữa hai chân"
+            },
+            {
+              "id": "6-5-8",
+              "number": "8",
+              "text": "Dặn không đạp mâm"
+            },
+            {
+              "id": "6-5-9",
+              "number": "9",
+              "text": "Đặt túi rác vừa tầm"
+            },
+            {
+              "id": "6-5-10",
+              "number": "10",
+              "text": "Vệ sinh tay"
+            },
+            {
+              "id": "6-5-11",
+              "number": "11",
+              "text": "Bộc lộ bộ phận sinh dục"
+            },
+            {
+              "id": "6-5-12",
+              "number": "12",
+              "text": "Mở khăn vô khuẩn"
+            },
+            {
+              "id": "6-5-13",
+              "number": "13",
+              "text": "Mang găng"
+            },
+            {
+              "id": "6-5-14",
+              "number": "14",
+              "text": "Nối Foley với túi"
+            },
+            {
+              "id": "6-5-15",
+              "number": "15",
+              "text": "Bôi trơn ống (nam 7–10 cm, nữ 3–5 cm)"
+            },
+            {
+              "id": "6-5-16",
+              "number": "16",
+              "text": "Chuẩn bị nước cất trong bơm"
+            },
+            {
+              "id": "6-5-17",
+              "number": "17",
+              "text": "Trải khăn lỗ"
+            },
+            {
+              "id": "6-5-18",
+              "number": "18",
+              "text": "Sát khuẩn lỗ tiểu như kỹ thuật thường"
+            },
+            {
+              "id": "6-5-19",
+              "number": "19",
+              "text": "Đưa ống theo kỹ thuật nam/nữ"
+            },
+            {
+              "id": "6-5-20",
+              "number": "20",
+              "text": "Khi có nước tiểu, đưa ống thêm theo bảng kiểm"
+            },
+            {
+              "id": "6-5-21",
+              "number": "21",
+              "text": "Bơm bóng giữ ống theo quy định dụng cụ"
+            },
+            {
+              "id": "6-5-22",
+              "number": "22",
+              "text": "Kéo nhẹ kiểm tra"
+            },
+            {
+              "id": "6-5-23",
+              "number": "23",
+              "text": "Lau khô bộ phận sinh dục"
+            },
+            {
+              "id": "6-5-24",
+              "number": "24",
+              "text": "Trả bao quy đầu về chỗ cũ nếu là nam"
+            },
+            {
+              "id": "6-5-25",
+              "number": "25",
+              "text": "Lấy khăn lỗ"
+            },
+            {
+              "id": "6-5-26",
+              "number": "26",
+              "text": "Treo túi đúng cách"
+            },
+            {
+              "id": "6-5-27",
+              "number": "27",
+              "text": "Tháo găng vào túi rác"
+            },
+            {
+              "id": "6-5-28",
+              "number": "28",
+              "text": "Cố định chỗ nối và ống (nữ mặt trong đùi, nam song song nếp bẹn, hướng rốn)"
+            },
+            {
+              "id": "6-5-29",
+              "number": "29",
+              "text": "Thu dụng cụ vào mâm"
+            },
+            {
+              "id": "6-5-30",
+              "number": "30",
+              "text": "Tháo góc drap"
+            },
+            {
+              "id": "6-5-31",
+              "number": "31",
+              "text": "Mặc quần hoặc phủ drap"
+            },
+            {
+              "id": "6-5-32",
+              "number": "32",
+              "text": "Lấy drap"
+            },
+            {
+              "id": "6-5-33",
+              "number": "33",
+              "text": "Lấy nylon"
+            },
+            {
+              "id": "6-5-34",
+              "number": "34",
+              "text": "Giúp BN tiện nghi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistCount": 41,
+  "stepCount": 605
+}

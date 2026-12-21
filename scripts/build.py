@@ -32,6 +32,17 @@ def main():
             with open(y_path, "r", encoding="utf-8") as f:
                 yparsed = json.load(f)
             print(f"[OK] {subj['name']} year exams: {len(yparsed.get('exams', []))} exams")
+        if subj.get("status") == "active" and subj.get("practiceFile"):
+            p_path = os.path.join(ROOT, subj["practiceFile"])
+            with open(p_path, "r", encoding="utf-8") as f:
+                pparsed = json.load(f)
+            print(f"[OK] {subj['name']} practice: {pparsed.get('checklistCount', 0)} checklists ({subj['practiceFile']})")
+        if subj.get("status") == "active" and subj.get("vocabularyFile"):
+            v_path = os.path.join(ROOT, subj["vocabularyFile"])
+            with open(v_path, "r", encoding="utf-8") as f:
+                vparsed = json.load(f)
+            v_total = sum(len(u.get("cards", [])) for u in vparsed.get("units", []))
+            print(f"[OK] {subj['name']} vocabulary: {v_total} cards ({subj['vocabularyFile']})")
 
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
