@@ -68,10 +68,12 @@ export function renderSidebarChapters({
   onSelectChapter,
   onOpenExamCenter,
   onOpenYearExam,
-  onOpenExtraTool
+  onOpenExtraTool,
+  onOpenFocus
 }) {
   const examBtn = document.getElementById("examNavBtn");
   const extraBtn = document.getElementById("extraToolBtn");
+  const focusBtn = document.getElementById("focusNavBtn");
   const resetBtn = document.getElementById("resetSubjectBtn");
   const yearMenu = document.getElementById("yearExamMenu");
   const yearList = document.getElementById("yearExamSidebarList");
@@ -80,6 +82,7 @@ export function renderSidebarChapters({
   if (!subject || !bank) {
     examBtn.hidden = true;
     if (extraBtn) extraBtn.hidden = true;
+    if (focusBtn) focusBtn.hidden = true;
     resetBtn.hidden = true;
     yearMenu.hidden = true;
     chapterList.innerHTML = `
@@ -101,6 +104,12 @@ export function renderSidebarChapters({
       subject.examConfig?.title || "Đề thi kết thúc học phần";
     examBtn.classList.toggle("active", Boolean(inExamCenter));
     examBtn.onclick = () => onOpenExamCenter("presets");
+  }
+
+  // Focus Mode button
+  if (focusBtn) {
+    focusBtn.hidden = !bank.chapters.length;
+    focusBtn.onclick = () => onOpenFocus?.();
   }
 
   // Year exams menu in sidebar

@@ -8,6 +8,7 @@ import {
   normalizeQuestionBank
 } from "./dataLoader.js";
 import { buildPresetExams, createExamController, createRandomExam, renderExamCenter } from "./examView.js";
+import { openFocusSetupDialog, pickFocusQuestions } from "./focusMode.js";
 import {
   createCloudSyncManager,
   getProfileDefinition,
@@ -441,6 +442,59 @@ function openRandomExamSession() {
   });
 }
 
+function startFocusSession({ chapter, count, feedback, prioritize, shuffle, questions }) {
+  if (!appState.currentSubject || !appState.currentBank) return;
+  const subject = appState.currentSubject;
+  const bank = appState.currentBank;
+  const sessionQuestions =
+    questions && questions.length
+      ? questions
+      : pickFocusQuestions(subject.id, bank, chapter.id, count, { prioritize, shuffle });
+  if (!sessionQuestions.length) {
+    showToast("Chương này chưa có câu hỏi để bắt đầu chế độ tập trung.");
+    return;
+  }
+
+  closeMobileMenu();
+  examController.open({
+    kind: "focus",
+    subjectId: subject.id,
+    id: `focus-${Date.now()}`,
+    title: `Tập trung • ${chapter.name} • ${sessionQuestions.length} câu`,
+    kicker: `${subject.name.toUpperCase()} • CHẾ ĐỘ TẬP TRUNG`,
+    questions: sessionQuestions,
+    savedState: null,
+    focus: {
+      feedback,
+      onRetry: () => {
+        const freshQuestions = pickFocusQuestions(subject.id, bank, chapter.id, count, {
+          prioritize,
+          shuffle
+        });
+        startFocusSession({
+          chapter,
+          count,
+          feedback,
+          prioritize,
+          shuffle,
+          questions: freshQuestions
+        });
+      }
+    }
+  });
+}
+
+function openFocusSetup() {
+  if (!appState.currentSubject || !appState.currentBank) return;
+  closeMobileMenu();
+  openFocusSetupDialog({
+    subject: appState.currentSubject,
+    bank: appState.currentBank,
+    activeChapterId: appState.activeChapterId,
+    onStart: startFocusSession
+  });
+}
+
 function updateTopbarMeta() {
   const eyebrow = document.getElementById("eyebrow");
   const title = document.getElementById("chapterTitle");
@@ -517,7 +571,8 @@ function refreshAll() {
     onSelectChapter: selectChapter,
     onOpenExamCenter: openExamCenter,
     onOpenYearExam: openYearExamSession,
-    onOpenExtraTool: openExtraTool
+    onOpenExtraTool: openExtraTool,
+    onOpenFocus: openFocusSetup
   });
 
   if (appState.view === "practice" && practiceEl) {
@@ -979,6 +1034,12 @@ function bindGlobalEvents() {
 
   // Keyboard navigation in Single mode
   document.addEventListener("keydown", (e) => {
+    if (document.body.classList.contains("focus-active")) {
+      if (e.key === "Escape" && !document.getElementById("imageLightbox").hidden) {
+        closeLightbox();
+      }
+      return;
+    }
     if (e.key === "Escape") {
       if (!document.getElementById("imageLightbox").hidden) {
         closeLightbox();

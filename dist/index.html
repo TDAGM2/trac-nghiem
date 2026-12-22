@@ -28,8 +28,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="src/css/app.css?v=20261221">
-  <link rel="stylesheet" href="src/css/redesign.css?v=20261221">
+  <link rel="stylesheet" href="src/css/app.css?v=20261222">
+  <link rel="stylesheet" href="src/css/redesign.css?v=20261222">
 </head>
 <body>
   <!-- Netflix-style Profile Selector (First Screen) -->
@@ -91,6 +91,14 @@
         <span class="exam-link-copy">
           <small>TẠO ĐỀ LUYỆN THI</small>
           <strong id="examNavTitle">Đề thi kết thúc học phần</strong>
+        </span>
+      </button>
+
+      <button class="sidebar-focus-link" id="focusNavBtn" type="button" hidden>
+        <span class="focus-badge" aria-hidden="true">◎</span>
+        <span class="exam-link-copy">
+          <small>CHẾ ĐỘ TẬP TRUNG</small>
+          <strong>Làm bài toàn màn hình</strong>
         </span>
       </button>
 
@@ -369,14 +377,14 @@
           <h2 id="examTitle">Đề thi 80 câu</h2>
         </div>
         <div class="exam-header-actions">
-          <div class="exam-control">
+          <div class="exam-control" id="examFeedbackControl">
             <small>Cách làm</small>
             <div class="exam-mode exam-mode-inside" id="examFeedbackMode">
               <button type="button" data-feedback="study"><strong>Học bài</strong></button>
               <button type="button" class="active" data-feedback="exam"><strong>Luyện thi</strong></button>
             </div>
           </div>
-          <div class="exam-control">
+          <div class="exam-control" id="examDisplayControl">
             <small>Hiển thị</small>
             <div class="exam-mode exam-mode-inside" id="examMode">
               <button type="button" class="active" data-mode="single"><strong>Từng câu</strong></button>
@@ -384,6 +392,7 @@
             </div>
           </div>
           <div class="exam-timer" id="examTimer" aria-live="off" title="Thời gian còn lại">60:00</div>
+          <span class="focus-violation-badge" id="focusViolationBadge" hidden>Rời bài: 0/2</span>
           <strong class="exam-answered-count" id="examAnswered">0/80 đã trả lời</strong>
           <button class="exam-close-btn" id="closeExamBtn" type="button">Thoát</button>
         </div>
@@ -438,6 +447,100 @@
         </div>
       </div>
     </section>
+
+    <!-- Focus Mode Leave-Detection Guard -->
+    <div class="focus-guard" id="focusGuard" hidden role="alertdialog" aria-modal="true" aria-labelledby="focusGuardTitle">
+      <div class="focus-guard-card">
+        <div class="focus-guard-icon" aria-hidden="true">⚠</div>
+        <h3 id="focusGuardTitle">Bạn vừa rời khỏi bài làm!</h3>
+        <p id="focusGuardMessage">Lần rời bài 1/2. Vượt quá 2 lần bài sẽ tự động nộp.</p>
+        <button type="button" class="primary focus-resume-btn" id="focusResumeBtn">Quay lại tập trung</button>
+      </div>
+    </div>
+
+    <!-- In-page Confirmation Dialog (avoids native window.confirm exiting fullscreen) -->
+    <div class="focus-confirm" id="focusConfirm" hidden role="alertdialog" aria-modal="true" aria-labelledby="focusConfirmTitle">
+      <div class="focus-confirm-card">
+        <h3 id="focusConfirmTitle">Xác nhận nộp bài</h3>
+        <p id="focusConfirmMessage"></p>
+        <div class="focus-confirm-actions">
+          <button type="button" class="secondary" id="focusConfirmCancelBtn">Tiếp tục làm</button>
+          <button type="button" class="primary" id="focusConfirmOkBtn">Nộp bài ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Focus Mode Setup Modal -->
+  <div class="focus-setup-backdrop" id="focusSetupDialog" hidden role="dialog" aria-modal="true" aria-labelledby="focusSetupTitle">
+    <div class="focus-setup-card">
+      <div class="focus-setup-head">
+        <div>
+          <span class="focus-setup-kicker">CHẾ ĐỘ TẬP TRUNG</span>
+          <h2 id="focusSetupTitle">Thiết lập phiên tập trung</h2>
+        </div>
+        <button type="button" class="icon-btn" id="focusCloseDialogBtn" aria-label="Đóng hộp thoại">✕</button>
+      </div>
+
+      <form id="focusSetupForm" class="focus-setup-form">
+        <div class="focus-field">
+          <label for="focusChapterSelect">Chọn chương trắc nghiệm</label>
+          <select id="focusChapterSelect" required></select>
+        </div>
+
+        <div class="focus-field">
+          <label for="focusCountInput">Số câu muốn làm</label>
+          <div class="focus-count-row">
+            <input type="number" id="focusCountInput" min="1" max="100" value="20" required>
+            <div class="focus-quick-counts">
+              <button type="button" data-focus-quick-count="10">10</button>
+              <button type="button" data-focus-quick-count="20">20</button>
+              <button type="button" data-focus-quick-count="40">40</button>
+              <button type="button" data-focus-quick-count="all">Tất cả</button>
+            </div>
+          </div>
+          <small class="focus-hint" id="focusCountMaxHint">Tối đa 20 câu trong chương này</small>
+        </div>
+
+        <div class="focus-field">
+          <label>Cách chấm bài</label>
+          <div class="segmented focus-segmented" id="focusFeedbackMode" role="group" aria-label="Cách chấm bài">
+            <button type="button" data-focus-feedback="study">Học bài (hiện đáp án ngay)</button>
+            <button type="button" class="active" data-focus-feedback="exam">Luyện thi (chấm khi nộp)</button>
+          </div>
+        </div>
+
+        <div class="focus-checkboxes">
+          <label class="focus-check">
+            <input type="checkbox" id="focusPrioritizeInput" checked>
+            <span>Ưu tiên câu chưa làm và câu làm sai</span>
+          </label>
+          <label class="focus-check">
+            <input type="checkbox" id="focusShuffleInput" checked>
+            <span>Xáo trộn ngẫu nhiên thứ tự câu hỏi</span>
+          </label>
+        </div>
+
+        <div class="focus-rules-box">
+          <strong>Quy tắc chế độ tập trung</strong>
+          <ul>
+            <li>Vào toàn màn hình và <strong>không có nút Thoát</strong> cho tới khi nộp bài.</li>
+            <li>Rời tab / thoát toàn màn hình tối đa <strong>2 lần</strong>; lần thứ 3 bài sẽ <strong>tự động nộp</strong>.</li>
+            <li>Hỗ trợ phím tắt <strong>A–E</strong> (hoặc <strong>1–5</strong>) chọn đáp án, <strong>← / →</strong> chuyển câu, <strong>Enter</strong> xác nhận.</li>
+            <li>Kết quả làm bài được lưu thẳng vào tiến độ chương.</li>
+          </ul>
+        </div>
+
+        <div class="focus-ios-notice" id="focusIosNotice" hidden>
+          Trình duyệt này không hỗ trợ toàn màn hình (ví dụ Safari trên iPhone/iPad). Chế độ tập trung vẫn chạy kèm cảnh báo khi rời tab.
+        </div>
+
+        <div class="focus-setup-actions">
+          <button type="button" class="secondary" id="focusCancelBtn">Hủy</button>
+          <button type="submit" class="primary">Bắt đầu tập trung</button>
+        </div>
+      </form>
+    </div>
   </div>
 
   <!-- Lightbox Modal for Chemical Formula Images -->
@@ -518,6 +621,6 @@
     </div>
   </div>
 
-  <script type="module" src="src/js/main.js?v=20261221b"></script>
+  <script type="module" src="src/js/main.js?v=20261222"></script>
 </body>
 </html>

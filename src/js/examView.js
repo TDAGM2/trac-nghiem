@@ -1,5 +1,6 @@
 // Exam Center (10 preset 80-q exams + random 80-q generator + year exams) & Fullscreen Exam Overlay
 import { isSelectionCorrect } from "./dataLoader.js";
+import { createFocusLock, MAX_FOCUS_LEAVES } from "./focusMode.js";
 import { escapeHtml } from "./homeView.js";
 import {
   getPreference,
@@ -9,7 +10,8 @@ import {
   resetYearExamState,
   savePresetExamState,
   saveYearExamState,
-  setPreference
+  setPreference,
+  setQuestionAnswer
 } from "./state.js";
 
 // Deterministic PRNG (Mulberry32) so preset exams stay consistent across reloads
@@ -202,6 +204,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
   let reviewWrongOnly = false;
   let timerId = null;
   let remainingSeconds = 0;
+  let focusLock = null;
   const pendingMulti = new Map();
 
   const overlay = document.getElementById("examOverlay");
@@ -209,6 +212,15 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
   const resultsEl = document.getElementById("examResults");
   const timerEl = document.getElementById("examTimer");
   const confirmModal = document.getElementById("examConfirmModal");
+  const focusGuardEl = document.getElementById("focusGuard");
+  const focusGuardMsgEl = document.getElementById("focusGuardMessage");
+  const focusResumeBtn = document.getElementById("focusResumeBtn");
+  const focusViolationBadge = document.getElementById("focusViolationBadge");
+  const focusConfirmEl = document.getElementById("focusConfirm");
+  const focusConfirmTitleEl = document.getElementById("focusConfirmTitle");
+  const focusConfirmMsgEl = document.getElementById("focusConfirmMessage");
+  const focusConfirmCancelBtn = document.getElementById("focusConfirmCancelBtn");
+  const focusConfirmOkBtn = document.getElementById("focusConfirmOkBtn");
 
   function stopTimer() {
     if (timerId) {
@@ -219,7 +231,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
 
   function updateTimerDisplay() {
     if (!timerEl) return;
-    if (!session || session.submitted) {
+    if (!session || session.submitted || session.kind === "focus") {
       timerEl.hidden = true;
       return;
     }
@@ -249,6 +261,130 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     }, 1000);
   }
 
+  function getEffectiveFeedbackMode() {
+    return session?.kind === "focus" ? session.focusFeedback : feedbackMode;
+  }
+
+  function updateViolationBadge() {
+    if (!focusViolationBadge) return;
+    if (session && session.kind === "focus") {
+      focusViolationBadge.hidden = false;
+      focusViolationBadge.textContent = `Rời bài: ${session.violations}/${MAX_FOCUS_LEAVES}`;
+      focusViolationBadge.classList.toggle("danger", session.violations >= MAX_FOCUS_LEAVES);
+    } else {
+      focusViolationBadge.hidden = true;
+    }
+  }
+
+  function teardownFocusLock() {
+    if (focusLock) {
+      focusLock.destroy();
+      focusLock = null;
+    }
+    if (focusGuardEl) focusGuardEl.hidden = true;
+    if (focusConfirmEl) focusConfirmEl.hidden = true;
+    document.body.classList.remove("focus-active");
+  }
+
+  function askInPageConfirm({ title, message, okText = "Xác nhận", cancelText = "Hủy" }) {
+    return new Promise((resolve) => {
+      if (!focusConfirmEl) {
+        resolve(window.confirm(message));
+        return;
+      }
+      focusConfirmTitleEl.textContent = title;
+      focusConfirmMsgEl.textContent = message;
+      focusConfirmOkBtn.textContent = okText;
+      focusConfirmCancelBtn.textContent = cancelText;
+      focusConfirmEl.hidden = false;
+
+      const finish = (result) => {
+        focusConfirmEl.hidden = true;
+        focusConfirmOkBtn.onclick = null;
+        focusConfirmCancelBtn.onclick = null;
+        resolve(result);
+      };
+      focusConfirmOkBtn.onclick = () => finish(true);
+      focusConfirmCancelBtn.onclick = () => finish(false);
+    });
+  }
+
+  function handleFocusViolation(reason) {
+    if (!session || session.kind !== "focus" || session.submitted) return;
+    session.violations += 1;
+    updateViolationBadge();
+
+    if (session.violations > MAX_FOCUS_LEAVES) {
+      session.autoSubmitted = true;
+      onShowToast(`Đã rời bài quá ${MAX_FOCUS_LEAVES} lần — bài làm được tự động nộp!`);
+      submitExam({ force: true });
+      return;
+    }
+
+    const reasonText =
+      reason === "fullscreen"
+        ? "Bạn vừa thoát khỏi chế độ toàn màn hình."
+        : "Bạn vừa chuyển tab hoặc rời khỏi cửa sổ làm bài.";
+    const warnText =
+      session.violations === MAX_FOCUS_LEAVES
+        ? `Đây là lần rời bài ${session.violations}/${MAX_FOCUS_LEAVES}. Lần tiếp theo bài sẽ tự động nộp ngay lập tức!`
+        : `Lần rời bài ${session.violations}/${MAX_FOCUS_LEAVES}. Vượt quá ${MAX_FOCUS_LEAVES} lần bài sẽ tự động nộp.`;
+    focusGuardMsgEl.textContent = `${reasonText} ${warnText}`;
+    focusGuardEl.hidden = false;
+  }
+
+  function handleOverlayKeyDown(e) {
+    if (!session || overlay.hidden || session.submitted) return;
+    if (focusGuardEl && !focusGuardEl.hidden) return;
+    if (focusConfirmEl && !focusConfirmEl.hidden) return;
+    if (confirmModal && !confirmModal.hidden) return;
+    const lightbox = document.getElementById("imageLightbox");
+    if (lightbox && !lightbox.hidden) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+    if (displayMode !== "single") return;
+
+    if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      document.getElementById("examPrevBtn")?.click();
+      return;
+    }
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      document.getElementById("examNextBtn")?.click();
+      return;
+    }
+    if (e.key === "Enter") {
+      const multiBar = document.getElementById("examMultiSubmitBar");
+      const multiBtn = document.getElementById("examMultiSubmitBtn");
+      if (multiBar && !multiBar.hidden && multiBtn && !multiBtn.disabled) {
+        e.preventDefault();
+        multiBtn.click();
+      }
+      return;
+    }
+
+    const k = (e.key || "").toUpperCase();
+    const q = session.questions[currentIdx];
+    if (!q || !q.options?.length) return;
+
+    let optIdx = -1;
+    if (k >= "1" && k <= "5") {
+      optIdx = Number(k) - 1;
+    } else if (k >= "A" && k <= "E") {
+      optIdx = q.options.findIndex((o) => String(o.key).toUpperCase() === k);
+      if (optIdx === -1) optIdx = k.charCodeAt(0) - 65;
+    }
+
+    if (optIdx >= 0 && optIdx < q.options.length) {
+      const btns = document.querySelectorAll("#examOptions .option");
+      if (btns[optIdx]) {
+        e.preventDefault();
+        btns[optIdx].click();
+      }
+    }
+  }
+
   function persist() {
     if (!session) return;
     const payload = {
@@ -266,7 +402,8 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
   }
 
   function open(config) {
-    // config: { kind: 'preset'|'year'|'random', subjectId, id, title, kicker, questions, savedState }
+    // config: { kind: 'preset'|'year'|'random'|'focus', subjectId, id, title, kicker, questions, savedState, focus }
+    teardownFocusLock();
     const saved = config.savedState || null;
     session = {
       kind: config.kind,
@@ -280,7 +417,11 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       score10: saved?.score10 ?? null,
       correctCount: saved?.correctCount ?? 0,
       totalScored: saved?.totalScored ?? config.questions.length,
-      reviewing: false
+      reviewing: false,
+      focusFeedback: config.focus?.feedback || "exam",
+      focusMeta: config.focus || null,
+      violations: 0,
+      autoSubmitted: false
     };
     currentIdx = 0;
     reviewWrongOnly = false;
@@ -289,11 +430,32 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     overlay.hidden = false;
     document.body.style.overflow = "hidden";
     bindStaticControls();
+    document.removeEventListener("keydown", handleOverlayKeyDown);
+    document.addEventListener("keydown", handleOverlayKeyDown);
 
-    if (session.submitted) {
+    if (session.kind === "focus") {
+      document.body.classList.add("focus-active");
+      updateViolationBadge();
+      focusLock = createFocusLock({ onViolation: handleFocusViolation });
+      focusLock.enter();
+      if (focusResumeBtn) {
+        focusResumeBtn.onclick = async () => {
+          focusGuardEl.hidden = true;
+          if (focusLock) await focusLock.enter();
+        };
+      }
+    } else {
+      updateViolationBadge();
+    }
+
+    if (session.submitted || session.kind === "focus") {
       stopTimer();
       updateTimerDisplay();
-      renderResults();
+      if (session.submitted) {
+        renderResults();
+      } else {
+        renderSession();
+      }
     } else {
       startTimer(session.questions.length);
       renderSession();
@@ -303,9 +465,12 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
   function close() {
     stopTimer();
     if (confirmModal) confirmModal.hidden = true;
+    teardownFocusLock();
+    document.removeEventListener("keydown", handleOverlayKeyDown);
     overlay.hidden = true;
     document.body.style.overflow = "";
     session = null;
+    updateViolationBadge();
     onClose();
   }
 
@@ -365,6 +530,13 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       selected: selectedKeys,
       correct
     };
+    if (session.kind === "focus") {
+      setQuestionAnswer(session.subjectId, question.id, {
+        selected: selectedKeys,
+        correct,
+        answeredAt: Date.now()
+      });
+    }
     persist();
     renderSession();
   }
@@ -396,7 +568,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       btn.textContent = String(idx + 1);
 
       if (rec) {
-        if (feedbackMode === "study" && !q.unscored && q.answerLabels.length) {
+        if (getEffectiveFeedbackMode() === "study" && !q.unscored && q.answerLabels.length) {
           btn.classList.add(rec.correct ? "done" : "wrong");
         } else {
           btn.classList.add("answered");
@@ -468,7 +640,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       btn.className = "option";
       const isSelected = rec ? rec.selected.includes(opt.key) : pendingSet.has(opt.key);
 
-      if (rec && feedbackMode === "study" && !q.unscored && q.answerLabels.length) {
+      if (rec && getEffectiveFeedbackMode() === "study" && !q.unscored && q.answerLabels.length) {
         if (q.answerLabels.includes(opt.key)) btn.classList.add("correct");
         else if (isSelected) btn.classList.add("wrong");
       } else if (isSelected) {
@@ -506,7 +678,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
 
     // Study-mode instant explanation inside exam
     const expEl = document.getElementById("examExplanation");
-    if (rec && feedbackMode === "study") {
+    if (rec && getEffectiveFeedbackMode() === "study") {
       const isReview = q.unscored || !q.answerLabels.length;
       const cls = isReview ? "review" : rec.correct ? "correct" : "wrong";
       expEl.hidden = false;
@@ -595,7 +767,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
         btn.type = "button";
         btn.className = "option";
         const isSelected = rec ? rec.selected.includes(opt.key) : pendingSet.has(opt.key);
-        if (rec && feedbackMode === "study" && !q.unscored && q.answerLabels.length) {
+        if (rec && getEffectiveFeedbackMode() === "study" && !q.unscored && q.answerLabels.length) {
           if (q.answerLabels.includes(opt.key)) btn.classList.add("correct");
           else if (isSelected) btn.classList.add("wrong");
         } else if (isSelected) {
@@ -620,7 +792,7 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       }
       card.appendChild(optsEl);
 
-      if (rec && feedbackMode === "study") {
+      if (rec && getEffectiveFeedbackMode() === "study") {
         const isReview = q.unscored || !q.answerLabels.length;
         const cls = isReview ? "review" : rec.correct ? "correct" : "wrong";
         const expEl = document.createElement("div");
@@ -643,20 +815,34 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     container.appendChild(frag);
   }
 
-  function submitExam() {
-    if (!session) return;
+  async function submitExam(opts = {}) {
+    if (!session || session.submitted) return;
+    const { force = false } = opts;
     const total = session.questions.length;
     const answered = Object.keys(session.answers).length;
-    if (confirmModal) {
-      const desc = document.getElementById("examConfirmDesc");
-      if (desc) {
-        desc.textContent =
-          answered < total
-            ? `Bạn mới trả lời ${answered}/${total} câu (còn ${total - answered} câu chưa làm). Bạn có chắc chắn muốn nộp bài?`
-            : `Bạn đã hoàn thành toàn bộ ${total}/${total} câu. Nộp bài để xem điểm và lời giải chi tiết?`;
+    if (!force) {
+      if (session.kind === "focus") {
+        if (answered < total) {
+          const msg = `Bạn mới trả lời ${answered}/${total} câu. Bạn có chắc muốn nộp bài ngay bây giờ không?`;
+          const ok = await askInPageConfirm({
+            title: "Xác nhận nộp bài",
+            message: msg,
+            okText: "Nộp bài ngay",
+            cancelText: "Tiếp tục làm"
+          });
+          if (!ok || !session || session.submitted) return;
+        }
+      } else if (confirmModal) {
+        const desc = document.getElementById("examConfirmDesc");
+        if (desc) {
+          desc.textContent =
+            answered < total
+              ? `Bạn mới trả lời ${answered}/${total} câu (còn ${total - answered} câu chưa làm). Bạn có chắc chắn muốn nộp bài?`
+              : `Bạn đã hoàn thành toàn bộ ${total}/${total} câu. Nộp bài để xem điểm và lời giải chi tiết?`;
+        }
+        confirmModal.hidden = false;
+        return;
       }
-      confirmModal.hidden = false;
-      return;
     }
     confirmSubmitExam();
   }
@@ -681,6 +867,9 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
     session.correctCount = correctCount;
     session.totalScored = totalScored || total;
     session.score10 = totalScored ? ((correctCount / totalScored) * 10).toFixed(2) : "0.00";
+    if (session.kind === "focus") {
+      teardownFocusLock();
+    }
     persist();
     updateTimerDisplay();
     onShowToast(`Đã nộp bài: ${session.score10}/10 điểm`);
@@ -738,9 +927,32 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       })
       .join("");
 
+    const isFocus = session.kind === "focus";
+    const resultKicker = isFocus
+      ? session.autoSubmitted
+        ? "KẾT QUẢ TẬP TRUNG • TỰ ĐỘNG NỘP DO RỜI BÀI"
+        : "KẾT QUẢ CHẾ ĐỘ TẬP TRUNG"
+      : "KẾT QUẢ BÀI THI";
+
+    const violationMetricHtml = isFocus
+      ? `
+          <div class="metric">
+            <span>Số lần rời bài</span>
+            <strong>${session.violations} / ${MAX_FOCUS_LEAVES}</strong>
+            <small>${
+              session.autoSubmitted
+                ? "Tự động nộp ở lần thứ 3"
+                : session.violations === 0
+                  ? "Tập trung hoàn toàn"
+                  : "Đã ghi nhận vi phạm"
+            }</small>
+          </div>
+        `
+      : "";
+
     resultsEl.innerHTML = `
       <div class="result-summary-card">
-        <span class="exam-kicker">KẾT QUẢ BÀI THI</span>
+        <span class="exam-kicker">${escapeHtml(resultKicker)}</span>
         <h2>${escapeHtml(session.title)}</h2>
         <div class="result-score-grid">
           <div class="metric primary-metric">
@@ -763,11 +975,16 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
             <strong>${unanswered}</strong>
             <small>Tổng ${total} câu</small>
           </div>
+          ${violationMetricHtml}
         </div>
         <div class="result-actions">
           <button type="button" class="primary" id="reviewExamBtn">Xem lại bài làm & giải thích</button>
-          <button type="button" class="secondary" id="resetExamBtn">Làm lại đề này</button>
-          <button type="button" class="ghost" id="finishExamBtn">Quay lại danh sách đề</button>
+          <button type="button" class="secondary" id="resetExamBtn">${
+            isFocus ? "Tập trung lại phiên mới" : "Làm lại đề này"
+          }</button>
+          <button type="button" class="ghost" id="finishExamBtn">${
+            isFocus ? "Quay lại chương học" : "Quay lại danh sách đề"
+          }</button>
         </div>
         ${
           byChapter.size > 1
@@ -781,7 +998,13 @@ export function createExamController({ onClose, onZoomImage, onShowToast }) {
       session.reviewing = true;
       renderReviewScreen(score10);
     };
-    document.getElementById("resetExamBtn").onclick = () => resetCurrentExam();
+    document.getElementById("resetExamBtn").onclick = () => {
+      if (isFocus && typeof session.focusMeta?.onRetry === "function") {
+        session.focusMeta.onRetry();
+      } else {
+        resetCurrentExam();
+      }
+    };
     document.getElementById("finishExamBtn").onclick = () => close();
   }
 
