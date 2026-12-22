@@ -26,11 +26,12 @@
       "id": "hsls-shpt",
       "code": "HL",
       "name": "HSLS–SHPT",
-      "subtitle": "2.060 câu • HSLS + SHPT",
+      "subtitle": "1.557 câu • HSLS + SHPT",
       "kicker": "NGÂN HÀNG HSLS–SHPT • 24 CHƯƠNG",
       "color": "cyan",
       "status": "active",
       "dataFile": "data/hsls-shpt/questions.json",
+      "yearExamsFile": "data/hsls-shpt/year-exams.json",
       "examConfig": {
         "enabled": true,
         "questionCount": 80,

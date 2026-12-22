@@ -1,0 +1,2930 @@
+{
+  "exams": [
+    {
+      "id": 1,
+      "code": "HSLS-01",
+      "title": "A. Đề Giữa kỳ Hóa sinh lâm sàng — 2021 (GK 27/12/2021 & L1)",
+      "year": 2021,
+      "questions": [
+        {
+          "id": "hsls-year-1-1_1",
+          "number": 1,
+          "question": "Bệnh tăng cholesterol máu gia đình do đột biến gen mã hóa thụ thể LDL, gây ảnh hưởng đến quá trình nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thu nhận cholesterol bởi các mô"
+            },
+            {
+              "key": "B",
+              "text": "Vận chuyển cholesterol từ các mô ngoài gan về gan"
+            },
+            {
+              "key": "C",
+              "text": "Con đường giáng hóa cholesterol"
+            },
+            {
+              "key": "D",
+              "text": "Tổng hợp HDL do thiếu apoA"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Thụ thể LDL (LDL-R) giúp tế bào gan và mô ngoại biên thu nhận hạt LDL (giàu cholesterol) từ máu vào nội bào.\nPhân tích từng lựa chọn:\nA. Đột biến LDL-R làm mất khả năng nhận diện và thu nhận LDL vào tế bào, khiến LDL-c ứ đọng cao trong máu. Chọn.\nB. Vận chuyển cholesterol ngược từ mô ngoại biên về gan là chức năng của HDL. Không chọn.\nC. Giáng hóa cholesterol thành acid mật diễn ra nội bào tại gan, không phải bước gắn thụ thể LDL. Không chọn.\nD. ApoA là apolipoprotein cấu trúc của HDL, không liên quan đến đột biến thụ thể LDL. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_2",
+          "number": 2,
+          "question": "Bệnh tăng cholesterol máu gia đình do đột biến gen mã hóa apoB100, gây ảnh hưởng đến quá trình nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tổng hợp HDL do thiếu apoA"
+            },
+            {
+              "key": "B",
+              "text": "Con đường giáng hóa cholesterol"
+            },
+            {
+              "key": "C",
+              "text": "Thu nhận cholesterol bởi các mô"
+            },
+            {
+              "key": "D",
+              "text": "Vận chuyển cholesterol từ gan đến các mô ngoại biên"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. ApoB100 là ligand trên hạt LDL để gắn vào thụ thể LDL-R nhằm đưa cholesterol vào tế bào.\nPhân tích từng lựa chọn:\nA. Thiếu apoA mới ảnh hưởng đến tổng hợp HDL. Không chọn.\nB. Không ảnh hưởng trực tiếp đến enzym giáng hóa cholesterol nội bào. Không chọn.\nC. Đột biến apoB100 khiến hạt LDL không gắn được vào thụ thể LDL-R, làm giảm thu nhận cholesterol bởi các mô. Chọn.\nD. ApoB100 vẫn giúp gan đóng gói VLDL vận chuyển lipid ra ngoại biên; lỗi chính nằm ở bước thu nhận vào tế bào. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_3",
+          "number": 3,
+          "question": "Nồng độ glucose trong mẫu máu toàn phần nếu để lâu trên 1 giờ không phân tích có thể thay đổi theo hướng nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm theo thời gian"
+            },
+            {
+              "key": "B",
+              "text": "Không thay đổi"
+            },
+            {
+              "key": "C",
+              "text": "Tăng theo thời gian"
+            },
+            {
+              "key": "D",
+              "text": "Giảm trong 2 giờ đầu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Hồng cầu và bạch cầu tiếp tục đường phân tiêu thụ glucose khi để máu toàn phần ở nhiệt độ phòng.\nPhân tích từng lựa chọn:\nA. Trong mẫu không có chất ức chế đường phân (NaF), glucose giảm khoảng 5–7% mỗi giờ. Chọn.\nB. Chỉ không đổi khi đã tách huyết tương sớm hoặc dùng ống chứa NaF. Không chọn.\nC. Glucose không tự sinh thêm trong ống nghiệm. Không chọn.\nD. Glucose giảm liên tục theo thời gian chứ không dừng ở 2 giờ đầu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_4",
+          "number": 4,
+          "question": "Bệnh nhân đái tháo đường thường có tăng lượng lipid nào trong máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cholesterol"
+            },
+            {
+              "key": "B",
+              "text": "Sphingomyelin"
+            },
+            {
+              "key": "C",
+              "text": "Triacylglycerol"
+            },
+            {
+              "key": "D",
+              "text": "Phosphatidyl choline"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Thiếu hụt/đề kháng insulin làm tăng hoạt HSL ở mô mỡ và giảm hoạt LPL ở ngoại biên, gây tăng triacylglycerol.\nPhân tích từng lựa chọn:\nA. Cholesterol không phải là loại lipid tăng sớm và nổi bật nhất do cơ chế thiếu insulin. Không chọn.\nB. Sphingomyelin không phải là rối loạn lipid đặc trưng của ĐTĐ. Không chọn.\nC. Tăng triacylglycerol (triglyceride) máu là rối loạn lipid rất đặc trưng trong ĐTĐ. Chọn.\nD. Phosphatidyl choline không phải thông số tăng đặc trưng trong ĐTĐ. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_5",
+          "number": 5,
+          "question": "Nồng độ triglycerid cao làm tăng nguy cơ xơ vữa động mạch KHÔNG do yếu tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm tăng lượng Chylomicron và VLDL"
+            },
+            {
+              "key": "B",
+              "text": "Hoạt hóa CETP (Cholesterol ester transfer protein)"
+            },
+            {
+              "key": "C",
+              "text": "Tạo ra nhiều LDL nhỏ-đậm đặc"
+            },
+            {
+              "key": "D",
+              "text": "Tạo ra nhiều HDL nhỏ-đậm đặc"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. TG cao hoạt hóa CETP làm HDL bị biến đổi thành hạt kém bền và nhanh chóng bị đào thải, dẫn đến giảm HDL-c.\nPhân tích từng lựa chọn:\nA. Tăng Chylomicron tồn dư và VLDL giàu TG gây lắng đọng thành mạch. Không chọn.\nB. TG cao hoạt hóa CETP trao đổi TG từ VLDL sang LDL/HDL và ngược lại. Không chọn.\nC. LDL sau khi nhận TG bị thủy phân thành LDL nhỏ-đậm đặc (sdLDL) dễ oxy hóa gây xơ vữa. Không chọn.\nD. HDL bị biến đổi sẽ nhanh chóng bị thoái hóa/thải trừ qua thận làm GIẢM HDL-c chứ không tạo ra nhiều HDL tốt. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_6",
+          "number": 6,
+          "question": "Loại lipid máu nào được xem là yếu tố nguy cơ quan trọng cho bệnh tim mạch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "LDL-cholesterol"
+            },
+            {
+              "key": "B",
+              "text": "Cholesterol toàn phần"
+            },
+            {
+              "key": "C",
+              "text": "Phospholipid"
+            },
+            {
+              "key": "D",
+              "text": "Triglycerid"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. LDL-c là thành phần chính hình thành mảng xơ vữa động mạch và là mục tiêu điều trị hàng đầu.\nPhân tích từng lựa chọn:\nA. LDL-c liên quan trực tiếp nhất đến xơ vữa động mạch và biến cố tim mạch. Chọn.\nB. Cholesterol toàn phần bao gồm cả HDL-c (có lợi) nên không đặc hiệu bằng LDL-c. Không chọn.\nC. Phospholipid không phải thông số đánh giá nguy cơ xơ vữa thường quy. Không chọn.\nD. Triglycerid là yếu tố nguy cơ phụ/độc lập thấp hơn LDL-c. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_7",
+          "number": 7,
+          "question": "Loại lipoprotein nào có thành phần triacylglycerol cao nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "HDL"
+            },
+            {
+              "key": "B",
+              "text": "LDL"
+            },
+            {
+              "key": "C",
+              "text": "VLDL"
+            },
+            {
+              "key": "D",
+              "text": "Chylomicron"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Chylomicron vận chuyển lipid ngoại sinh từ ruột, có tỷ lệ triacylglycerol cao nhất (~85–90%).\nPhân tích từng lựa chọn:\nA. HDL giàu protein (~50%). Không chọn.\nB. LDL giàu cholesterol (~45–50%). Không chọn.\nC. VLDL chứa khoảng 50–60% triacylglycerol. Không chọn.\nD. Chylomicron chứa ~85–90% triacylglycerol. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_8",
+          "number": 8,
+          "question": "Mức HbA1c cần điều chỉnh để phòng ngừa bệnh mạch máu lớn ở bệnh nhân đái tháo đường là bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "< 7%"
+            },
+            {
+              "key": "B",
+              "text": "< 7,5%"
+            },
+            {
+              "key": "C",
+              "text": "< 6,5%"
+            },
+            {
+              "key": "D",
+              "text": "< 6%"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Theo khuyến cáo ADA, mục tiêu HbA1c chung cho đa số người trưởng thành mắc ĐTĐ không mang thai là < 7%.\nPhân tích từng lựa chọn:\nA. Là mục tiêu kiểm soát chuẩn để giảm biến chứng mạch máu. Chọn.\nB. Mức < 7,5% thường dành cho người cao tuổi hoặc nhiều bệnh nền. Không chọn.\nC. Mức < 6,5% áp dụng cho nhóm chọn lọc, trẻ, mới mắc. Không chọn.\nD. Mức < 6% quá chặt chẽ, dễ gây hạ đường huyết. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_9",
+          "number": 9,
+          "question": "Hiện tượng tăng nồng độ ceton máu ở bệnh nhân đái tháo đường là do nguyên nhân nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nồng độ insulin giảm kích thích các mô tổng hợp thể ceton"
+            },
+            {
+              "key": "B",
+              "text": "Tăng phân giải mỡ tạo thể ceton"
+            },
+            {
+              "key": "C",
+              "text": "Lượng glycogen tăng lên kích thích gan tạo thể ceton"
+            },
+            {
+              "key": "D",
+              "text": "Tăng tổng hợp thể ceton từ glucose"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Thiếu insulin kích thích phân giải lipid ở mô mỡ, giải phóng ồ ạt acid béo tự do về gan chuyển thành thể ceton.\nPhân tích từng lựa chọn:\nA. Ceton được tổng hợp chủ yếu tại gan, không phải các mô ngoại biên. Không chọn.\nB. Phân giải mỡ tạo nhiều acid béo tự do và Acetyl-CoA vượt khả năng chu trình Krebs nên tạo thể ceton. Chọn.\nC. Trong ĐTĐ, glycogen ở gan bị phân giải chứ không tăng lên. Không chọn.\nD. Thể ceton được tổng hợp từ acid béo/Acetyl-CoA, không từ glucose. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_10",
+          "number": 10,
+          "question": "Câu nào SAI khi nói về HbA1c?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trị số HbA1c có thể giảm trong trường hợp bệnh nhân bị mất máu hoặc suy thận mạn"
+            },
+            {
+              "key": "B",
+              "text": "Đơn vị của HbA1c có thể là % hoặc mmol/mol"
+            },
+            {
+              "key": "C",
+              "text": "HbA1c phản ánh trị số glucose máu trung bình trong 2-3 tháng trước của bệnh nhân"
+            },
+            {
+              "key": "D",
+              "text": "HbA1c có thể tăng sau bữa ăn giàu glucid"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. HbA1c hình thành không thuận nghịch trong suốt đời sống hồng cầu (~120 ngày), không bị ảnh hưởng bởi bữa ăn gần nhất.\nPhân tích từng lựa chọn:\nA. Mất máu, tán huyết hoặc suy thận mạn làm giảm đời sống hồng cầu nên giảm giả tạo HbA1c. Không chọn.\nB. Đơn vị chuẩn hóa quốc tế là % (NGSP) hoặc mmol/mol (IFCC). Không chọn.\nC. Phản ánh glucose máu trung bình trong 2–3 tháng trước đó. Không chọn.\nD. HbA1c không thay đổi ngay sau bữa ăn giàu glucid. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_11",
+          "number": 11,
+          "question": "Kết quả xét nghiệm máu: glucose giảm nặng, insulin tăng, C-peptid tăng là biểu hiện của tình trạng nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tiêm quá liều insulin"
+            },
+            {
+              "key": "B",
+              "text": "Giảm glucose máu cấp"
+            },
+            {
+              "key": "C",
+              "text": "Đái tháo đường type 2"
+            },
+            {
+              "key": "D",
+              "text": "Khối u tế bào beta gây tăng tiết insulin"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Insulin và C-peptid tăng đồng thời kèm hạ đường huyết nặng chứng tỏ tăng tiết insulin nội sinh.\nPhân tích từng lựa chọn:\nA. Tiêm insulin ngoại sinh làm insulin tăng nhưng C-peptid giảm/thấp. Không chọn.\nB. Hạ đường huyết cấp do đói/bệnh gan sẽ ức chế tiết cả insulin và C-peptid. Không chọn.\nC. ĐTĐ type 2 có đường huyết tăng chứ không giảm nặng. Không chọn.\nD. Khối u tế bào beta tụy (Insulinoma) tiết cả insulin và C-peptid theo tỷ lệ 1:1. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_12",
+          "number": 12,
+          "question": "Bệnh nhân nam, 57 tuổi, vòng eo 104 cm, tiền căn tăng huyết áp đang điều trị. Để xác định chẩn đoán hội chứng chuyển hóa, các xét nghiệm sau đây là cần thiết, NGOẠI TRỪ:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đạm niệu vi thể (microalbumin niệu)"
+            },
+            {
+              "key": "B",
+              "text": "HDL-c máu"
+            },
+            {
+              "key": "C",
+              "text": "Triglycerid máu"
+            },
+            {
+              "key": "D",
+              "text": "Glucose máu khi đói"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. 5 tiêu chí chẩn đoán Hội chứng chuyển hóa gồm: vòng eo, huyết áp, TG, HDL-c và glucose máu đói.\nPhân tích từng lựa chọn:\nA. Microalbumin niệu không nằm trong 5 tiêu chí chẩn đoán Hội chứng chuyển hóa. Chọn.\nB. HDL-c máu là một trong 5 tiêu chí bắt buộc. Không chọn.\nC. Triglycerid máu là một trong 5 tiêu chí bắt buộc. Không chọn.\nD. Glucose máu đói là một trong 5 tiêu chí bắt buộc. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_13",
+          "number": 13,
+          "question": "Yếu tố nguy cơ nào nếu xuất hiện ở một bệnh nhân chưa từng bị nhồi máu cơ tim, thì cần điều chỉnh LDL-c < 70 mg/dL?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Triglycerid máu 350 mg/dL"
+            },
+            {
+              "key": "B",
+              "text": "Cao huyết áp"
+            },
+            {
+              "key": "C",
+              "text": "HbA1c 10%"
+            },
+            {
+              "key": "D",
+              "text": "Béo phì / Hút thuốc lá"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Đái tháo đường kiểm soát kém (HbA1c 10%) xếp bệnh nhân vào nhóm nguy cơ tim mạch cao đến rất cao.\nPhân tích từng lựa chọn:\nA. TG 350 mg/dL đơn lẻ không đặt mục tiêu LDL-c < 70 mg/dL. Không chọn.\nB. Tăng huyết áp đơn lẻ không đặt mục tiêu LDL-c < 70 mg/dL. Không chọn.\nC. HbA1c 10% phản ánh ĐTĐ nặng, đòi hỏi kiểm soát LDL-c < 70 mg/dL. Chọn.\nD. Béo phì/hút thuốc đơn lẻ không đủ xếp vào nhóm mục tiêu < 70 mg/dL. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_14",
+          "number": 14,
+          "question": "Ngưỡng thận của glucose là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Là độ nhạy (ngưỡng phát hiện) của xét nghiệm glucose niệu"
+            },
+            {
+              "key": "B",
+              "text": "Là nồng độ glucose tối đa mà thận có thể bài tiết trong ngày"
+            },
+            {
+              "key": "C",
+              "text": "Là nồng độ glucose tối đa mà thận có thể tái hấp thu hoàn toàn"
+            },
+            {
+              "key": "D",
+              "text": "Là khả năng đào thải glucose qua đường thận trong 1 phút"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Ngưỡng thận (~180 mg/dL) là mức đường huyết tối đa mà ống lượn gần còn tái hấp thu hoàn toàn được.\nPhân tích từng lựa chọn:\nA. Không phải độ nhạy kỹ thuật của xét nghiệm. Không chọn.\nB. Thận không chủ động bài tiết glucose. Không chọn.\nC. Vượt ngưỡng này khả năng tái hấp thu bị bão hòa và glucose ra nước tiểu. Chọn.\nD. Đó là định nghĩa độ thanh thải, không phải ngưỡng thận. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_15",
+          "number": 15,
+          "question": "Xét nghiệm nào là tối ưu để theo dõi biến chứng thận của bệnh đái tháo đường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Định lượng ure máu"
+            },
+            {
+              "key": "B",
+              "text": "Định lượng albumin máu"
+            },
+            {
+              "key": "C",
+              "text": "Định lượng microalbumin niệu"
+            },
+            {
+              "key": "D",
+              "text": "Định lượng creatinine máu"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Microalbumin niệu (hoặc UACR) là dấu ấn nhạy và sớm nhất phát hiện tổn thương màng lọc cầu thận do ĐTĐ.\nPhân tích từng lựa chọn:\nA. Ure máu chỉ tăng muộn khi chức năng lọc giảm nhiều. Không chọn.\nB. Albumin máu chỉ giảm khi mất đạm quá nhiều ở giai đoạn muộn. Không chọn.\nC. Phát hiện sớm biến chứng thận trước khi có protein niệu đại thể. Chọn.\nD. Creatinin máu tăng muộn khi eGFR giảm đáng kể. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_16",
+          "number": 16,
+          "question": "Đâu là điểm quan trọng nhất khi lựa chọn một thông số sinh học làm chất mô tả một chức năng sinh lý của một cơ quan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tính đặc hiệu"
+            },
+            {
+              "key": "B",
+              "text": "Cửa sổ chẩn đoán đủ dài"
+            },
+            {
+              "key": "C",
+              "text": "Kỹ thuật phân tích đơn giản"
+            },
+            {
+              "key": "D",
+              "text": "Chi phí hợp lý"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Thông số phải đặc hiệu cho cơ quan/chức năng đang khảo sát thì mới phản ánh chính xác bệnh lý.\nPhân tích từng lựa chọn:\nA. Ít bị nhiễu bởi cơ quan khác là yếu tố quan trọng nhất. Chọn.\nB. Cửa sổ chẩn đoán là yếu tố phụ đứng sau tính đặc hiệu. Không chọn.\nC. Kỹ thuật đơn giản là yếu tố ứng dụng thực hành. Không chọn.\nD. Chi phí hợp lý đứng sau giá trị chuyên môn/đặc hiệu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_17",
+          "number": 17,
+          "question": "Nghiệm pháp gây tăng đường huyết để chẩn đoán đái tháo đường cần xét nghiệm tối thiểu bao nhiêu mẫu glucose máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "2"
+            },
+            {
+              "key": "C",
+              "text": "3"
+            },
+            {
+              "key": "D",
+              "text": "4"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. OGTT 75g chẩn đoán ĐTĐ thường quy (ngoài thai kỳ) chỉ cần tối thiểu 2 mẫu: lúc đói (0h) và sau 2 giờ (2h).\nPhân tích từng lựa chọn:\nA. 1 mẫu không đủ để đánh giá nghiệm pháp dung nạp. Không chọn.\nB. Gồm mẫu 0h (lúc đói) và mẫu 2h sau uống 75g glucose. Chọn.\nC. 3 mẫu (0h, 1h, 2h) áp dụng cho chẩn đoán ĐTĐ thai kỳ. Không chọn.\nD. Không cần thiết tới 4 mẫu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_18",
+          "number": 18,
+          "question": "Thành phần nào trong xét nghiệm bilan lipid máu cần được điều chỉnh theo yếu tố nguy cơ của người bệnh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cholesterol toàn phần"
+            },
+            {
+              "key": "B",
+              "text": "LDL-c"
+            },
+            {
+              "key": "C",
+              "text": "HDL-c"
+            },
+            {
+              "key": "D",
+              "text": "Triglycerid"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Các hướng dẫn tim mạch đều phân tầng nguy cơ để đặt mục tiêu điều trị LDL-c tương ứng.\nPhân tích từng lựa chọn:\nA. Không dùng phân tầng mục tiêu chính như LDL-c. Không chọn.\nB. LDL-c là chỉ số mục tiêu điều chỉnh chính theo yếu tố nguy cơ tim mạch. Chọn.\nC. HDL-c không phải đích điều trị chính bằng thuốc. Không chọn.\nD. TG là mục tiêu phụ sau LDL-c. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_19",
+          "number": 19,
+          "question": "Phương pháp nào là chính xác nhất trong định lượng LDL-cholesterol trong máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ước tính bằng công thức de Cordova"
+            },
+            {
+              "key": "B",
+              "text": "Ước tính bằng công thức Friedewald"
+            },
+            {
+              "key": "C",
+              "text": "Định lượng trực tiếp bằng phương pháp enzyme"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả đều sai"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Định lượng trực tiếp bằng enzym ít bị sai số bởi tăng triglycerid hơn các công thức gián tiếp.\nPhân tích từng lựa chọn:\nA. De Cordova chỉ là công thức ước tính gián tiếp. Không chọn.\nB. Friedewald sai số lớn khi TG > 400 mg/dL (4,5 mmol/L). Không chọn.\nC. Phương pháp enzyme đồng nhất (trực tiếp) cho độ chính xác cao nhất. Chọn.\nD. Đã có phương án C đúng. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-1-1_20",
+          "number": 20,
+          "question": "Không thể theo dõi biến chứng thận của bệnh đái tháo đường bằng các xét nghiệm nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Creatinin máu"
+            },
+            {
+              "key": "B",
+              "text": "Glucose nước tiểu"
+            },
+            {
+              "key": "C",
+              "text": "Protein nước tiểu"
+            },
+            {
+              "key": "D",
+              "text": "Microalbumin nước tiểu"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Glucose niệu phản ánh mức độ kiểm soát đường huyết vượt ngưỡng thận, không đánh giá tổn thương thận.\nPhân tích từng lựa chọn:\nA. Creatinin máu dùng để tính eGFR theo dõi chức năng thận. Không chọn.\nB. Glucose niệu không dùng để đánh giá hay theo dõi biến chứng thận. Chọn.\nC. Protein niệu đánh giá tổn thương cầu thận giai đoạn rõ. Không chọn.\nD. Microalbumin niệu tầm soát sớm biến chứng thận. Không chọn.",
+          "unscored": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "HSLS-02",
+      "title": "B. Đề Giữa kỳ Hóa sinh lâm sàng — Y2020 Học lại (11/08/2023)",
+      "year": 2020,
+      "questions": [
+        {
+          "id": "hsls-year-2-2_1",
+          "number": 1,
+          "question": "Phát biểu nào sau đây đúng về microalbumin niệu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Là dấu ấn sớm của tổn thương màng lọc cầu thận"
+            },
+            {
+              "key": "B",
+              "text": "Là những phân tử albumin có kích thước nhỏ có trong nước tiểu"
+            },
+            {
+              "key": "C",
+              "text": "Là thông số chẩn đoán ĐTĐ giai đoạn sớm"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả đều đúng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Microalbumin niệu là sự xuất hiện lượng nhỏ albumin (30–300 mg/24h) báo hiệu sớm tổn thương cầu thận.\nPhân tích từng lựa chọn:\nA. Phản ánh sớm tổn thương màng lọc cầu thận (thường trong ĐTĐ/THA). Chọn.\nB. Không phải phân tử kích thước nhỏ mà là nồng độ nhỏ của albumin bình thường. Không chọn.\nC. Không dùng chẩn đoán ĐTĐ mà chỉ tầm soát biến chứng thận. Không chọn.\nD. Vì B và C sai. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_2",
+          "number": 2,
+          "question": "Enzyme nào tăng lên đặc hiệu cho tình trạng chuyển hóa rượu của gan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "GGT"
+            },
+            {
+              "key": "B",
+              "text": "ALP"
+            },
+            {
+              "key": "C",
+              "text": "ALT"
+            },
+            {
+              "key": "D",
+              "text": "AST"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. GGT bị cảm ứng tổng hợp mạnh bởi rượu và một số thuốc, đặc hiệu nhất cho tổn thương gan do rượu.\nPhân tích từng lựa chọn:\nA. GGT tăng đặc hiệu trong chuyển hóa rượu tại gan. Chọn.\nB. ALP tăng chủ yếu trong tắc mật và bệnh lý xương. Không chọn.\nC. ALT đặc hiệu cho hủy hoại tế bào gan nói chung. Không chọn.\nD. AST có ở nhiều cơ quan khác (cơ tim, cơ vân, hồng cầu). Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_3",
+          "number": 3,
+          "question": "Người bệnh xơ gan giai đoạn cuối có thể có rối loạn các thông số nào trong máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "PT kéo dài, giảm ba dòng tế bào máu"
+            },
+            {
+              "key": "B",
+              "text": "AST và ALT tăng, HBsAg (+), HBeAg (+), số lượng bạch cầu tăng"
+            },
+            {
+              "key": "C",
+              "text": "AST, ALT tăng, bilirubin tăng, số lượng hồng cầu giảm"
+            },
+            {
+              "key": "D",
+              "text": "Albumin giảm, bilirubin tăng, NH3 tăng, số lượng tiểu cầu giảm"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Xơ gan giai đoạn cuối suy giảm toàn diện chức năng gan (tổng hợp, thải trừ, giải độc) kèm cường lách.\nPhân tích từng lựa chọn:\nA. Chưa bao quát đủ các rối loạn sinh hóa cốt lõi của gan như D. Không chọn.\nB. Không phải mọi xơ gan đều do HBV và AST/ALT có thể không tăng cao. Không chọn.\nC. Thiếu dấu hiệu giảm tổng hợp (albumin) và giải độc (NH3). Không chọn.\nD. Albumin giảm, bilirubin tăng, NH3 tăng, tiểu cầu giảm phản ánh đầy đủ nhất. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_4",
+          "number": 4,
+          "question": "Tăng tỷ số AST/ALT cho biết tình trạng gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm các chức năng tổng hợp của gan"
+            },
+            {
+              "key": "B",
+              "text": "Giảm chức năng giải độc của gan"
+            },
+            {
+              "key": "C",
+              "text": "Tăng hủy hoại tế bào gan"
+            },
+            {
+              "key": "D",
+              "text": "Giảm chức năng thải trừ chất của gan"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. AST có cả ở bào tương và ty thể; tổn thương tế bào gan sâu làm AST thoát ra nhiều hơn ALT.\nPhân tích từng lựa chọn:\nA. Không đánh giá chức năng tổng hợp (albumin, PT). Không chọn.\nB. Không đánh giá chức năng giải độc (NH3). Không chọn.\nC. Phản ánh mức độ tăng hủy hoại tế bào gan đến ty thể. Chọn.\nD. Không đánh giá chức năng thải trừ mật (bilirubin). Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_5",
+          "number": 5,
+          "question": "Thai phụ 30 tuổi, được chỉ định làm nghiệm pháp dung nạp glucose. Phát biểu nào sau đây KHÔNG ĐÚNG?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dùng để thiết lập chẩn đoán ĐTĐ thai kỳ"
+            },
+            {
+              "key": "B",
+              "text": "Lấy máu tại ba thời điểm: đói, sau nghiệm pháp 1h, sau nghiệm pháp 2h"
+            },
+            {
+              "key": "C",
+              "text": "Dùng để theo dõi sức khoẻ thai"
+            },
+            {
+              "key": "D",
+              "text": "Uống 75g glucose hoà tan trong 250ml nước trong 5 phút"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. OGTT ở thai phụ dùng để sàng lọc/chẩn đoán ĐTĐ thai kỳ, không phải theo dõi sức khỏe thai.\nPhân tích từng lựa chọn:\nA. Đúng mục đích của OGTT trong thai kỳ. Không chọn.\nB. Đúng quy trình 3 thời điểm (0h, 1h, 2h). Không chọn.\nC. Không dùng để theo dõi sức khỏe thai. Chọn.\nD. Đúng kỹ thuật thực hiện (75g glucose / 250ml nước trong 5 phút). Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_6",
+          "number": 6,
+          "question": "Chất được chọn thăm dò chức năng lọc cầu thận cần có tiêu chuẩn nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Được tái hấp thu một phần ở ống thận"
+            },
+            {
+              "key": "B",
+              "text": "Làm thận tăng mức lọc"
+            },
+            {
+              "key": "C",
+              "text": "Không kết hợp với protein huyết tương"
+            },
+            {
+              "key": "D",
+              "text": "Chuyển hóa và dự trữ ở ống thận"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Chất đo độ lọc cầu thận lý tưởng phải được lọc tự do nên không gắn kết với protein huyết tương.\nPhân tích từng lựa chọn:\nA. Nếu bị tái hấp thu sẽ làm sai lệch eGFR thấp hơn thực tế. Không chọn.\nB. Không được làm thay đổi sinh lý lọc của thận. Không chọn.\nC. Không gắn protein huyết tương giúp lọc tự do qua màng lọc cầu thận. Chọn.\nD. Không được chuyển hóa hay dự trữ tại ống thận. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_7",
+          "number": 7,
+          "question": "Loại xét nghiệm nào sau đây mang giá trị theo dõi điều trị trong Đái tháo đường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Định lượng glucose niệu"
+            },
+            {
+              "key": "B",
+              "text": "Định lượng insulin"
+            },
+            {
+              "key": "C",
+              "text": "Định lượng peptide C"
+            },
+            {
+              "key": "D",
+              "text": "Định lượng microalbumin niệu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Trong 4 lựa chọn thiếu HbA1c, glucose niệu từng được dùng theo dõi đường huyết vượt ngưỡng thận.\nPhân tích từng lựa chọn:\nA. Phản ánh gián tiếp đường huyết vượt ngưỡng thận (> 180 mg/dL). Chọn.\nB. Đánh giá chức năng tiết insulin nội sinh. Không chọn.\nC. Phân biệt insulin nội sinh và ngoại sinh. Không chọn.\nD. Tầm soát biến chứng thận do ĐTĐ. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_8",
+          "number": 8,
+          "question": "Những chất nào luôn hiện diện bình thường trong nước tiểu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Protein, ceton, acid uric"
+            },
+            {
+              "key": "B",
+              "text": "Glucose, ure, creatinine"
+            },
+            {
+              "key": "C",
+              "text": "Sodium, potassium, hemoglobin, acid uric"
+            },
+            {
+              "key": "D",
+              "text": "Urobilinogen, ure, creatinine, phosphate"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Ure, creatinine, phosphate được bài tiết thường xuyên và urobilinogen luôn có lượng nhỏ bình thường.\nPhân tích từng lựa chọn:\nA. Protein và ceton bình thường không có trong nước tiểu. Không chọn.\nB. Glucose bình thường được tái hấp thu 100%. Không chọn.\nC. Hemoglobin bình thường không có trong nước tiểu. Không chọn.\nD. Cả 4 chất đều hiện diện bình thường trong nước tiểu. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_9",
+          "number": 9,
+          "question": "Phát biểu nào sau đây đúng về vai trò của ion Na+ trong cơ thể, NGOẠI TRỪ:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Là thành phần chủ yếu của dịch ngoại bào"
+            },
+            {
+              "key": "B",
+              "text": "Tham gia quá trình tạo và dẫn truyền xung động thần kinh"
+            },
+            {
+              "key": "C",
+              "text": "Gan là cơ quan chính điều hòa Na+ của cơ thể"
+            },
+            {
+              "key": "D",
+              "text": "Tham gia quá trình điều hòa áp lực thẩm thấu và thể tích dịch của cơ thể"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Thận (qua hệ RAAS) mới là cơ quan chính điều hòa Na+ của cơ thể, không phải gan.\nPhân tích từng lựa chọn:\nA. Đúng vai trò sinh lý của Na+. Không chọn.\nB. Đúng vai trò dẫn truyền thần kinh. Không chọn.\nC. Gan không phải cơ quan chính điều hòa Na+. Chọn.\nD. Đúng vai trò điều hòa áp lực thẩm thấu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_10",
+          "number": 10,
+          "question": "Xét nghiệm nào sau đây có giá trị chẩn đoán Đái tháo đường theo ADA 2022?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Định lượng HbA1c"
+            },
+            {
+              "key": "B",
+              "text": "Định lượng Peptide C"
+            },
+            {
+              "key": "C",
+              "text": "Định lượng Đường niệu"
+            },
+            {
+              "key": "D",
+              "text": "Định lượng Fructosamine"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. HbA1c ≥ 6,5% là một trong 4 tiêu chuẩn chẩn đoán ĐTĐ theo ADA.\nPhân tích từng lựa chọn:\nA. Nằm trong 4 tiêu chuẩn chẩn đoán chính thức của ADA. Chọn.\nB. Không dùng chẩn đoán ĐTĐ. Không chọn.\nC. Không dùng chẩn đoán ĐTĐ. Không chọn.\nD. Không nằm trong tiêu chuẩn chẩn đoán của ADA. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_11",
+          "number": 11,
+          "question": "Quá trình xét nghiệm được chia thành mấy giai đoạn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2"
+            },
+            {
+              "key": "B",
+              "text": "4"
+            },
+            {
+              "key": "C",
+              "text": "3"
+            },
+            {
+              "key": "D",
+              "text": "5"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Theo chuẩn ISO 15189, quá trình xét nghiệm gồm 3 giai đoạn: Trước xét nghiệm, Xét nghiệm, Sau xét nghiệm.\nPhân tích từng lựa chọn:\nA. Thiếu giai đoạn. Không chọn.\nB. Không đúng chuẩn. Không chọn.\nC. Đúng 3 giai đoạn chuẩn. Chọn.\nD. Không đúng chuẩn. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_12",
+          "number": 12,
+          "question": "Điều hòa thăng bằng nước điện giải chịu ảnh hưởng của yếu tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hormone Luteinizing"
+            },
+            {
+              "key": "B",
+              "text": "Hormone Cortisol"
+            },
+            {
+              "key": "C",
+              "text": "Hormone Aldosteron"
+            },
+            {
+              "key": "D",
+              "text": "Hormone Androgen"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Aldosteron kích thích tái hấp thu Na+, nước và bài tiết K+, H+ tại ống thận.\nPhân tích từng lựa chọn:\nA. LH điều hòa sinh dục. Không chọn.\nB. Cortisol chủ yếu điều hòa chuyển hóa đường/chống viêm. Không chọn.\nC. Hormone chính điều hòa nước điện giải tại thận. Chọn.\nD. Androgen là hormone sinh dục nam. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_13",
+          "number": 13,
+          "question": "Bilirubin TP 143,2 µmol/L (5–21); Bilirubin TT 120,9 µmol/L (0–3,3); Bilirubin GT 20,3 µmol/L (0–17). Nghĩ đến tình trạng gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vàng da tán huyết"
+            },
+            {
+              "key": "B",
+              "text": "Viêm gan"
+            },
+            {
+              "key": "C",
+              "text": "Xơ gan"
+            },
+            {
+              "key": "D",
+              "text": "Vàng da tắc mật"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Bilirubin trực tiếp chiếm ưu thế vượt trội (~84% > 50%), điển hình của vàng da sau gan (tắc mật).\nPhân tích từng lựa chọn:\nA. Tán huyết tăng chủ yếu bilirubin gián tiếp. Không chọn.\nB. Viêm gan thường tăng hỗn hợp cả hai loại. Không chọn.\nC. Xơ gan thường tăng hỗn hợp cả hai loại. Không chọn.\nD. Tắc mật làm bilirubin trực tiếp tăng ưu thế. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_14",
+          "number": 14,
+          "question": "Câu nào ĐÚNG khi nói về nồng độ creatinin máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ảnh hưởng bởi khối lượng cơ của cơ thể"
+            },
+            {
+              "key": "B",
+              "text": "Thay đổi nhiều theo chế độ ăn"
+            },
+            {
+              "key": "C",
+              "text": "Ở nam và nữ không có sự khác biệt"
+            },
+            {
+              "key": "D",
+              "text": "Không liên quan đến bệnh lý thận"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Creatinin là sản phẩm thoái hóa creatin-phosphat ở cơ vân, tỷ lệ thuận với khối lượng cơ.\nPhân tích từng lựa chọn:\nA. Phụ thuộc trực tiếp vào khối lượng cơ. Chọn.\nB. Ít thay đổi theo chế độ ăn (khác ure). Không chọn.\nC. Nam thường cao hơn nữ do khối lượng cơ lớn hơn. Không chọn.\nD. Liên quan chặt chẽ với độ lọc cầu thận. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_15",
+          "number": 15,
+          "question": "Phát biểu nào sau đây là ĐÚNG khi nói về pH trong các hoạt động của cơ thể?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khoảng dao động rộng do có nhiều hệ đệm"
+            },
+            {
+              "key": "B",
+              "text": "pH có ảnh hưởng đến thăng bằng điện giải (Na+, K+, Cl-)"
+            },
+            {
+              "key": "C",
+              "text": "Hoạt động của enzyme không phụ thuộc pH"
+            },
+            {
+              "key": "D",
+              "text": "pH không ảnh hưởng đến hoạt động chuyển hoá"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Thay đổi pH máu làm dịch chuyển ion qua màng tế bào (ví dụ toan máu gây tăng K+ máu).\nPhân tích từng lựa chọn:\nA. pH máu dao động rất hẹp (7,35–7,45). Không chọn.\nB. pH ảnh hưởng trực tiếp đến phân bố Na+, K+, Cl-. Chọn.\nC. Hoạt động enzym phụ thuộc chặt chẽ vào pH. Không chọn.\nD. Chuyển hóa phụ thuộc rất mạnh vào pH. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_16",
+          "number": 16,
+          "question": "Phát biểu nào sau đây đúng về mẫu khí máu:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mẫu khí máu động mạch không cần kèm theo thông tin về Hb, FiO2"
+            },
+            {
+              "key": "B",
+              "text": "Có thể sử dụng mẫu máu tĩnh mạch"
+            },
+            {
+              "key": "C",
+              "text": "Mẫu khí máu động mạch không được chứa bọt khí"
+            },
+            {
+              "key": "D",
+              "text": "Mẫu khí máu chỉ cần bảo quản lạnh"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Bọt khí làm trao đổi khí với mẫu máu, gây sai lệch pO2, pCO2 và pH.\nPhân tích từng lựa chọn:\nA. Bắt buộc kèm Hb, thân nhiệt và FiO2. Không chọn.\nB. Máu tĩnh mạch không thay thế được máu động mạch để đánh giá pO2. Không chọn.\nC. Phải đuổi sạch bọt khí ngay sau lấy mẫu. Chọn.\nD. Không chỉ bảo quản lạnh mà còn cần đuổi khí, lắc đều heparin, chạy sớm. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_17",
+          "number": 17,
+          "question": "Thông số nào sau đây thuộc nhóm tính toán được khi phân tích khí máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "pCO2"
+            },
+            {
+              "key": "B",
+              "text": "BEecf"
+            },
+            {
+              "key": "C",
+              "text": "pH"
+            },
+            {
+              "key": "D",
+              "text": "Hb"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. BEecf, HCO3- và SO2 là các thông số được máy khí máu tính toán từ các thông số đo trực tiếp.\nPhân tích từng lựa chọn:\nA. pCO2 là thông số đo trực tiếp. Không chọn.\nB. BEecf là thông số tính toán. Chọn.\nC. pH là thông số đo trực tiếp. Không chọn.\nD. Hb là thông số đo trực tiếp. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_18",
+          "number": 18,
+          "question": "Đối với công tác chẩn đoán, việc đạt chất lượng trong xét nghiệm sẽ giúp thế nào cho kết quả xét nghiệm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chính xác"
+            },
+            {
+              "key": "B",
+              "text": "Tin cậy"
+            },
+            {
+              "key": "C",
+              "text": "Nhanh chóng"
+            },
+            {
+              "key": "D",
+              "text": "Đúng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Mục tiêu cốt lõi của quản lý chất lượng là cung cấp kết quả tin cậy cho quyết định lâm sàng.\nPhân tích từng lựa chọn:\nA. Chỉ phản ánh một phần kỹ thuật. Không chọn.\nB. Tin cậy bao quát toàn diện giá trị lâm sàng của kết quả. Chọn.\nC. Nhanh chóng nhưng không đảm bảo thì không có giá trị. Không chọn.\nD. Chưa bao quát toàn diện như \"tin cậy\". Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_19",
+          "number": 19,
+          "question": "Tình trạng vàng da ở trẻ sơ sinh non tháng là do tăng loại bilirubin nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bilirubin liên hợp"
+            },
+            {
+              "key": "B",
+              "text": "Bilirubin trực tiếp"
+            },
+            {
+              "key": "C",
+              "text": "Bilirubin gián tiếp"
+            },
+            {
+              "key": "D",
+              "text": "Bilirubin toàn phần"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Trẻ non tháng có enzym glucuronyl transferase chưa trưởng thành nên giảm liên hợp, tăng bilirubin gián tiếp.\nPhân tích từng lựa chọn:\nA. Tăng trong tắc mật bẩm sinh. Không chọn.\nB. Tăng trong tắc mật bẩm sinh. Không chọn.\nC. Bilirubin gián tiếp (tự do) tăng cao gây vàng da sinh lý/nhân. Chọn.\nD. Chưa chỉ rõ loại tăng đặc trưng gây bệnh. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-2-2_20",
+          "number": 20,
+          "question": "Giai đoạn nào của quá trình xét nghiệm có tỷ lệ sai số lớn nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Trước xét nghiệm"
+            },
+            {
+              "key": "C",
+              "text": "Sau xét nghiệm"
+            },
+            {
+              "key": "D",
+              "text": "Tỷ lệ sai số là như nhau"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Giai đoạn trước xét nghiệm chiếm khoảng 60–70% tổng số sai sót.\nPhân tích từng lựa chọn:\nA. Chiếm ~10–15%. Không chọn.\nB. Nhiều thao tác ngoài phòng xét nghiệm nên dễ sai sót nhất. Chọn.\nC. Chiếm ~15–20%. Không chọn.\nD. Phân bố không đồng đều giữa 3 giai đoạn. Không chọn.",
+          "unscored": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "HSLS-03",
+      "title": "A. Đề Cuối kỳ HSLS — Y2020 (Lần 1 - Ca 2 & Ca 3)",
+      "year": 2020,
+      "questions": [
+        {
+          "id": "hsls-year-3-3_1",
+          "number": 1,
+          "question": "Với một bệnh nhân có tăng nồng độ chylomicron trong máu, chế độ ăn kiêng nào là phù hợp để giảm nồng độ chylomicron?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm nạp cholesterol"
+            },
+            {
+              "key": "B",
+              "text": "Giảm nạp tổng năng lượng (calories)"
+            },
+            {
+              "key": "C",
+              "text": "Giảm nạp protein"
+            },
+            {
+              "key": "D",
+              "text": "Giảm nạp triglyceride"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Chylomicron vận chuyển lipid ngoại sinh (chủ yếu triglyceride ~85–90%) hấp thu từ ruột non.\nPhân tích từng lựa chọn:\nA. Cholesterol chỉ chiếm tỷ lệ nhỏ trong chylomicron. Không chọn.\nB. Giảm tổng năng lượng giúp giảm mỡ nội sinh/VLDL hơn. Không chọn.\nC. Protein không trực tiếp tạo nên chylomicron. Không chọn.\nD. Cắt giảm triglyceride là biện pháp trực tiếp và hiệu quả nhất. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_2",
+          "number": 2,
+          "question": "Mục tiêu quan trọng nhất của đảm bảo chất lượng xét nghiệm là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bồi dưỡng kiến thức cho nhân viên phòng xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Trang bị máy xét nghiệm hiện đại"
+            },
+            {
+              "key": "C",
+              "text": "Tiêu chuẩn hóa toàn bộ hệ thống phòng xét nghiệm"
+            },
+            {
+              "key": "D",
+              "text": "Hạn chế đến mức tối đa sai sót trong xét nghiệm"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Mục tiêu cốt lõi của QA xuyên suốt 3 giai đoạn là phòng ngừa và hạn chế tối đa sai sót.\nPhân tích từng lựa chọn:\nA. Là biện pháp thực hiện. Không chọn.\nB. Là phương tiện thực hiện. Không chọn.\nC. Là biện pháp thực hiện. Không chọn.\nD. Là mục tiêu cuối cùng của đảm bảo chất lượng. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_3",
+          "number": 3,
+          "question": "Một bệnh nhân có chỉ số BMI là 33, chu vi vòng eo là 119 cm. Chế độ ăn kiêng nào là phù hợp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chế độ ăn toàn chất béo"
+            },
+            {
+              "key": "B",
+              "text": "Giữ nguyên mức tổng năng lượng nhưng thay đạm bằng chất béo"
+            },
+            {
+              "key": "C",
+              "text": "Giữ nguyên mức tổng năng lượng nhưng thay carb bằng chất béo"
+            },
+            {
+              "key": "D",
+              "text": "Giảm nạp tổng năng lượng vì tất cả mọi chất sinh năng lượng đều được chuyển thành triacylglycerol tích trữ ở mô mỡ"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Tạo thâm hụt calo là nguyên tắc nền tảng để giảm cân vì mọi năng lượng dư thừa đều tích trữ thành mỡ.\nPhân tích từng lựa chọn:\nA. Mất cân đối và giàu năng lượng. Không chọn.\nB. Không giảm tổng năng lượng nên không giảm cân. Không chọn.\nC. Không giảm tổng năng lượng và tăng nguy cơ tim mạch. Không chọn.\nD. Nguyên tắc chuẩn để giảm mỡ dự trữ và cân nặng. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_4",
+          "number": 4,
+          "question": "Kết quả lipid máu: Cholesterol TP 6,88 mmol/L; HDL-c 0,96 mmol/L; LDL-c 1,69 mmol/L; Triglycerid 9,31 mmol/L. Kết quả có hợp lý không? Vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hợp lý, vì người này có thể tăng VLDL-c"
+            },
+            {
+              "key": "B",
+              "text": "Không hợp lý, vì cholesterol TP cao mà HDL-c và LDL-c đều thấp"
+            },
+            {
+              "key": "C",
+              "text": "Không hợp lý, vì bất tương xứng giữa LDL-c và cholesterol TP"
+            },
+            {
+              "key": "D",
+              "text": "Hợp lý, vì TG cao có thể gây sai lệch kỹ thuật định lượng cholesterol"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. VLDL-c ≈ TG/2,2 ≈ 4,23 mmol/L; cộng HDL-c + LDL-c + VLDL-c = 0,96 + 1,69 + 4,23 = 6,88 mmol/L (khớp).\nPhân tích từng lựa chọn:\nA. Phù hợp với sự tăng cao của VLDL-c khi TG rất cao. Chọn.\nB. Đã bỏ sót phần cholesterol nằm trong VLDL. Không chọn.\nC. Vẫn tương xứng khi tính thêm VLDL-c. Không chọn.\nD. Các chỉ số khớp nhau về mặt toán học thành phần lipoprotein. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_5",
+          "number": 5,
+          "question": "Xét nghiệm nào được xem là tin cậy nhất trong đánh giá chức năng tổng hợp của tế bào gan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nồng độ albumin máu"
+            },
+            {
+              "key": "B",
+              "text": "Nồng độ NH3 máu"
+            },
+            {
+              "key": "C",
+              "text": "Hoạt độ AST, ALT máu"
+            },
+            {
+              "key": "D",
+              "text": "Nồng độ bilirubin máu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Albumin được tổng hợp duy nhất tại gan với thời gian bán hủy ~20 ngày.\nPhân tích từng lựa chọn:\nA. Phản ánh tin cậy chức năng tổng hợp mạn tính của gan. Chọn.\nB. Phản ánh chức năng giải độc của gan. Không chọn.\nC. Phản ánh tình trạng hủy hoại tế bào gan. Không chọn.\nD. Phản ánh chức năng liên hợp và bài tiết mật. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_6",
+          "number": 6,
+          "question": "Việc lựa chọn sử dụng các hóa chất có chứng chỉ IVD là một yếu tố của quá trình nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quản lý chất lượng"
+            },
+            {
+              "key": "B",
+              "text": "Đảm bảo chất lượng"
+            },
+            {
+              "key": "C",
+              "text": "Kiểm tra chất lượng"
+            },
+            {
+              "key": "D",
+              "text": "Xác định độ xác thực và chính xác"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Chọn hóa chất đạt chuẩn IVD là kiểm soát đầu vào nhằm ngăn ngừa sai sót trước khi chạy mẫu.\nPhân tích từng lựa chọn:\nA. Là khái niệm bao trùm nhất, không cụ thể bằng B. Không chọn.\nB. Đúng nhóm hoạt động Đảm bảo chất lượng (QA). Chọn.\nC. QC là chạy mẫu kiểm chuẩn IQC/EQA. Không chọn.\nD. Đây là bước thẩm định phương pháp. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_7",
+          "number": 7,
+          "question": "Kết quả xét nghiệm dao động về 2 phía của giá trị thực, gọi là sai số gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sai số ngẫu nhiên"
+            },
+            {
+              "key": "B",
+              "text": "Sai số thô bạo"
+            },
+            {
+              "key": "C",
+              "text": "Sai số hệ thống"
+            },
+            {
+              "key": "D",
+              "text": "Sai số toàn bộ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Sai số ngẫu nhiên làm kết quả phân tán lúc cao lúc thấp quanh giá trị thực.\nPhân tích từng lựa chọn:\nA. Ảnh hưởng đến độ chính xác (precision). Chọn.\nB. Là lỗi nghiêm trọng do nhầm lẫn (nhầm mẫu/bệnh nhân). Không chọn.\nC. Sai số hệ thống làm kết quả luôn lệch về một phía. Không chọn.\nD. Là tổng hợp của cả sai số hệ thống và ngẫu nhiên. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_8",
+          "number": 8,
+          "question": "Nồng độ LDL-c tối ưu trên bệnh nhân đái tháo đường là bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "≤ 200 mg/dL"
+            },
+            {
+              "key": "B",
+              "text": "≤ 130 mg/dL"
+            },
+            {
+              "key": "C",
+              "text": "≤ 100 mg/dL"
+            },
+            {
+              "key": "D",
+              "text": "≤ 70 mg/dL"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Bệnh nhân ĐTĐ thuộc nhóm nguy cơ tim mạch cao đến rất cao.\nPhân tích từng lựa chọn:\nA. Dành cho nguy cơ rất thấp/không phù hợp ĐTĐ. Không chọn.\nB. Dành cho nguy cơ thấp/trung bình. Không chọn.\nC. Dành cho nhóm nguy cơ thấp hơn. Không chọn.\nD. Mục tiêu LDL-c chuẩn cho bệnh nhân ĐTĐ. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_9",
+          "number": 9,
+          "question": "Bệnh nhân dương tính PCR SARS-CoV-2, nhận định nào đúng về Ct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ct càng nhỏ chứng tỏ bệnh nhân càng có nhiều virus"
+            },
+            {
+              "key": "B",
+              "text": "Ct trên 32 chứng tỏ có nhiều khả năng dương tính giả"
+            },
+            {
+              "key": "C",
+              "text": "Ct của gen N luôn nhỏ hơn Ct của gen E"
+            },
+            {
+              "key": "D",
+              "text": "Ct phụ thuộc vào thao tác lấy mẫu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Lượng RNA virus ban đầu càng lớn thì càng cần ít chu kỳ khuếch đại để vượt ngưỡng phát hiện.\nPhân tích từng lựa chọn:\nA. Phản ánh đúng nguyên lý Real-time PCR. Chọn.\nB. Ct > 32 thường do tải lượng virus thấp (giai đoạn hồi phục). Không chọn.\nC. Giá trị Ct phụ thuộc hiệu suất từng bộ kit và vùng gen. Không chọn.\nD. Có thể ảnh hưởng nhưng không phải nguyên lý cốt lõi của chỉ số Ct. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_10",
+          "number": 10,
+          "question": "Nguyên nhân hai kết quả xét nghiệm test nhanh SARS-CoV-2 khác nhau?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do không lấy mẫu đúng"
+            },
+            {
+              "key": "B",
+              "text": "Kháng thể chưa kết hợp với kháng nguyên trong bộ kit test"
+            },
+            {
+              "key": "C",
+              "text": "Tất cả đều đúng"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Cả lỗi thao tác lấy mẫu và đọc kết quả sai thời gian đều gây sai lệch test nhanh.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. Bao gồm cả A và B. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_11",
+          "number": 11,
+          "question": "Kết quả định lượng K+ bị sai lệch bởi tình trạng tán huyết, đây là sai số của giai đoạn nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giai đoạn trước xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Giai đoạn xét nghiệm"
+            },
+            {
+              "key": "C",
+              "text": "Giai đoạn sau xét nghiệm"
+            },
+            {
+              "key": "D",
+              "text": "Giai đoạn thực hiện nội kiểm tra"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Tán huyết thường xảy ra do kỹ thuật lấy máu (garo lâu, kim nhỏ, lắc mạnh) và vận chuyển mẫu.\nPhân tích từng lựa chọn:\nA. Thuộc sai sót tiền phân tích (trước xét nghiệm). Chọn.\nB. Không do lỗi máy phân tích. Không chọn.\nC. Không do lỗi trả kết quả. Không chọn.\nD. Không do lỗi nội kiểm. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_12",
+          "number": 12,
+          "question": "Điều gì cần chú ý khi sử dụng kết quả xét nghiệm gen ở một bệnh di truyền đa gen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xác định biến đổi gen sẽ làm thay đổi phương thức điều trị"
+            },
+            {
+              "key": "B",
+              "text": "Biến đổi gen được tìm thấy chưa chắc là nguyên nhân chính gây ra kiểu hình bệnh lý"
+            },
+            {
+              "key": "C",
+              "text": "Người con sẽ mắc bệnh nếu di truyền cùng biến đổi gen với cha/mẹ"
+            },
+            {
+              "key": "D",
+              "text": "Kiểu biến đổi gen không liên quan đến độ nặng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Bệnh đa gen chịu sự tương tác phức tạp của nhiều gen và yếu tố môi trường.\nPhân tích từng lựa chọn:\nA. Không phải mọi biến đổi gen đều làm thay đổi phác đồ điều trị. Không chọn.\nB. Một biến đổi/đa hình chỉ làm tăng nguy cơ chứ chưa chắc là nguyên nhân duy nhất gây bệnh. Chọn.\nC. Khác bệnh đơn gen trội, nhận biến đổi gen chưa chắc phát bệnh. Không chọn.\nD. Một số biến đổi gen vẫn liên quan đến độ nặng/tiến triển bệnh. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_13",
+          "number": 13,
+          "question": "Bệnh nhân ung thư gan, trước mổ AFP tăng 10 lần. Ngay sau phẫu thuật cắt thùy gan, AFP gần như không đổi. Lý giải phù hợp nhất:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Điều dưỡng lấy mẫu sai"
+            },
+            {
+              "key": "B",
+              "text": "Thời điểm lấy mẫu không phù hợp"
+            },
+            {
+              "key": "C",
+              "text": "Phòng xét nghiệm phân tích sai"
+            },
+            {
+              "key": "D",
+              "text": "Phẫu thuật thất bại"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Thời gian bán hủy (t1/2) của AFP là ~5–7 ngày nên ngay sau mổ lượng cũ chưa kịp đào thải.\nPhân tích từng lựa chọn:\nA. Không vội quy kết do lấy mẫu sai. Không chọn.\nB. Cần chờ vài tuần sau mổ qua thời gian bán hủy của AFP mới đánh giá được. Chọn.\nC. Không vội quy kết do lỗi xét nghiệm. Không chọn.\nD. Không vội kết luận phẫu thuật thất bại. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_14",
+          "number": 14,
+          "question": "Trong quá trình điều trị HBV bằng thuốc đặc hiệu, thông số HBV DNA có ý nghĩa gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Theo dõi sự đáp ứng với liệu pháp"
+            },
+            {
+              "key": "B",
+              "text": "Xác định đột biến kháng thuốc"
+            },
+            {
+              "key": "C",
+              "text": "Tiên lượng khả năng tái phát"
+            },
+            {
+              "key": "D",
+              "text": "Đánh giá nguy cơ viêm gan bùng phát"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Định lượng HBV DNA giúp theo dõi trực tiếp mức độ ức chế nhân lên của virus.\nPhân tích từng lựa chọn:\nA. Ý nghĩa chính khi đang điều trị thuốc kháng virus. Chọn.\nB. Cần giải trình tự gen hoặc lai phân tử (LiPA). Không chọn.\nC. Không phải mục đích chính trong lúc đang dùng thuốc. Không chọn.\nD. Không phải mục đích chính trong lúc đang dùng thuốc. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_15",
+          "number": 15,
+          "question": "Thời điểm sử dụng xét nghiệm HCV RNA định lượng trong quá trình điều trị viêm gan siêu vi C nào là hợp lý?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trước khi khởi phát điều trị kháng siêu vi"
+            },
+            {
+              "key": "B",
+              "text": "Trong quá trình điều trị kháng siêu vi"
+            },
+            {
+              "key": "C",
+              "text": "Sau khi điều trị kháng siêu vi"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả đều đúng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. HCV RNA cần thiết ở cả 3 mốc: nền trước điều trị, theo dõi trong điều trị và xác nhận SVR12 sau điều trị.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. Đúng nhưng chưa đủ. Không chọn.\nD. Bao gồm cả 3 thời điểm. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_16",
+          "number": 16,
+          "question": "Tình huống nào gây sai lệch kết quả khí máu động mạch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời gian từ lấy mẫu đến phân tích là 15 phút"
+            },
+            {
+              "key": "B",
+              "text": "Để hở bơm tiêm sau khi lấy máu"
+            },
+            {
+              "key": "C",
+              "text": "Máu chống đông bằng heparin"
+            },
+            {
+              "key": "D",
+              "text": "Nhập chính xác Hb, thân nhiệt và FiO2"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Để hở bơm tiêm làm máu tiếp xúc với không khí phòng, làm pO2 tăng giả tạo, pCO2 giảm và pH tăng.\nPhân tích từng lựa chọn:\nA. 15 phút là đạt yêu cầu (< 15–30 phút ở nhiệt độ phòng). Không chọn.\nB. Gây sai lệch trực tiếp các thông số khí máu. Chọn.\nC. Heparin là chất chống đông tiêu chuẩn bắt buộc. Không chọn.\nD. Giúp máy tính toán chính xác hơn. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_17",
+          "number": 17,
+          "question": "Đâu KHÔNG phải là vai trò của procalcitonin ở bệnh nhân nhiễm khuẩn nặng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chẩn đoán phân biệt nhiễm trùng, siêu vi hoặc tự miễn"
+            },
+            {
+              "key": "B",
+              "text": "Chẩn đoán nhiễm trùng huyết, sốc nhiễm trùng"
+            },
+            {
+              "key": "C",
+              "text": "Tiên lượng khả năng tử vong"
+            },
+            {
+              "key": "D",
+              "text": "Hướng dẫn lựa chọn kháng sinh"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. PCT không cho biết vi khuẩn là loại gì nên không thể hướng dẫn lựa chọn tên/nhóm kháng sinh cụ thể.\nPhân tích từng lựa chọn:\nA. Đúng vai trò của PCT. Không chọn.\nB. Đúng vai trò của PCT. Không chọn.\nC. Đúng vai trò của PCT. Không chọn.\nD. PCT chỉ giúp quyết định bắt đầu/ngưng kháng sinh chứ không chọn loại kháng sinh. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_18",
+          "number": 18,
+          "question": "So với các chỉ dấu khác, Procalcitonin được lựa chọn trong tình trạng nhiễm khuẩn nặng, vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sự sản xuất được hoạt hóa bởi độc tố của vi khuẩn"
+            },
+            {
+              "key": "B",
+              "text": "Nồng độ tăng sớm hơn"
+            },
+            {
+              "key": "C",
+              "text": "Thời gian bán hủy dài hơn"
+            },
+            {
+              "key": "D",
+              "text": "Kỹ thuật xét nghiệm đơn giản hơn"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Nội độc tố vi khuẩn và cytokine viêm kích thích sản xuất PCT đặc hiệu ngoài tuyến giáp.\nPhân tích từng lựa chọn:\nA. Giải thích tính đặc hiệu cao cho nhiễm khuẩn nặng. Chọn.\nB. Dù tăng sớm nhưng A mới giải thích ưu thế đặc hiệu vi khuẩn. Không chọn.\nC. Thời gian bán hủy ~24h không phải ưu thế duy nhất. Không chọn.\nD. Miễn dịch hóa phát quang không đơn giản/rẻ hơn CRP hay bạch cầu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_19",
+          "number": 19,
+          "question": "Glucose máu đói 9,72 mmol/L (3,9–6,1); HbA1c 6,9% (4,1–6,4). Kết quả này có hợp lý không? Vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hợp lý, vì nồng độ glucose máu đói chỉ có ý nghĩa vào thời điểm lấy máu xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Không hợp lý, vì luôn tỷ lệ thuận"
+            },
+            {
+              "key": "C",
+              "text": "Không hợp lý, vì HbA1c không cần nhịn đói"
+            },
+            {
+              "key": "D",
+              "text": "Hợp lý, vì luôn tỷ lệ nghịch"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Glucose máu đói dao động từng ngày, còn HbA1c phản ánh trung bình 2–3 tháng qua.\nPhân tích từng lựa chọn:\nA. Hoàn toàn có thể gặp khi HbA1c gần đạt mục tiêu nhưng hôm đó đường huyết đói cao. Chọn.\nB. Không có quy luật tỷ lệ thuận tuyệt đối tại 1 thời điểm. Không chọn.\nC. HbA1c không cần nhịn đói không làm kết quả trở nên bất hợp lý. Không chọn.\nD. Không có quy luật tỷ lệ nghịch. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_20",
+          "number": 20,
+          "question": "Tại sao nói kiểm tra chất lượng xét nghiệm có thể mang tính pháp lý?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Để quyết định trả kết quả hay làm lại"
+            },
+            {
+              "key": "B",
+              "text": "Cam đoan kết quả kiểm tra chất lượng đó tin cậy"
+            },
+            {
+              "key": "C",
+              "text": "Cam đoan trước pháp luật rằng kết quả xét nghiệm đó tin cậy"
+            },
+            {
+              "key": "D",
+              "text": "Quyết định hiệu chỉnh máy"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Hồ sơ IQC/EQA đạt chuẩn là bằng chứng pháp lý bảo vệ độ tin cậy của kết quả đã trả cho bệnh nhân.\nPhân tích từng lựa chọn:\nA. Ý nghĩa vận hành kỹ thuật nội bộ. Không chọn.\nB. Sai đối tượng cam đoan. Không chọn.\nC. Đúng ý nghĩa pháp lý của hồ sơ kiểm tra chất lượng. Chọn.\nD. Ý nghĩa vận hành kỹ thuật nội bộ. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_21",
+          "number": 21,
+          "question": "Khí máu: pH = 7,25; PaCO2 = 30 mmHg; HCO3- = 9 mmol/L. Nhận định nào đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toan chuyển hóa"
+            },
+            {
+              "key": "B",
+              "text": "Toan hô hấp kèm toan chuyển hóa"
+            },
+            {
+              "key": "C",
+              "text": "Toan hô hấp kèm kiềm chuyển hóa"
+            },
+            {
+              "key": "D",
+              "text": "Toan hô hấp"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Toan chuyển hóa nguyên phát (pH 7,25; HCO3- 9). Theo Winter: PaCO2 kỳ vọng = 1,5×9 + 8 ± 2 = 19,5–23,5 mmHg; thực tế 30 > 23,5 nên kèm toan hô hấp.\nPhân tích từng lựa chọn:\nA. Bỏ sót thành phần toan hô hấp. Không chọn.\nB. Khớp hoàn toàn với công thức bù trừ Winter. Chọn.\nC. Không có kiềm chuyển hóa. Không chọn.\nD. Bỏ sót toan chuyển hóa nguyên phát. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_22",
+          "number": 22,
+          "question": "Theo anh chị, xét nghiệm chiếm tỉ trọng bao nhiêu đối với các quyết định lâm sàng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trên 50%"
+            },
+            {
+              "key": "B",
+              "text": "Từ 10–20%"
+            },
+            {
+              "key": "C",
+              "text": "Từ 20–30%"
+            },
+            {
+              "key": "D",
+              "text": "Dưới 10%"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Theo y văn và giáo trình PNTU, khoảng 60–70% (trên 50%) quyết định lâm sàng dựa vào xét nghiệm.\nPhân tích từng lựa chọn:\nA. Khớp với tỷ trọng 60–70% theo tài liệu PNTU. Chọn.\nB. Thấp hơn thực tế. Không chọn.\nC. Thấp hơn thực tế. Không chọn.\nD. Thấp hơn thực tế. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_23",
+          "number": 23,
+          "question": "Soi cặn Addis là soi các tế bào hồng cầu, bạch cầu,...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trên một quang trường"
+            },
+            {
+              "key": "B",
+              "text": "Trên một đơn vị thể tích"
+            },
+            {
+              "key": "C",
+              "text": "Trên một thời gian"
+            },
+            {
+              "key": "D",
+              "text": "Trên một giờ"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Cặn Addis tính tốc độ bài tiết tế bào theo đơn vị thời gian (hồng cầu/phút, bạch cầu/phút).\nPhân tích từng lựa chọn:\nA. Cách đọc của tổng phân tích nước tiểu thường quy. Không chọn.\nB. Không loại trừ được sai số pha loãng/cô đặc. Không chọn.\nC. Tính theo đơn vị thời gian giúp loại trừ sai số thể tích nước tiểu. Chọn.\nD. Không đúng đơn vị chuẩn (tế bào/phút). Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-3-3_24",
+          "number": 24,
+          "question": "Nghiệm pháp dung nạp đường: giờ 1: 6,3 mmol/L; giờ 2: 7,9 mmol/L. Kết luận:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bình thường"
+            },
+            {
+              "key": "B",
+              "text": "Đái tháo đường típ 1"
+            },
+            {
+              "key": "C",
+              "text": "Đái tháo đường típ 2"
+            },
+            {
+              "key": "D",
+              "text": "Rối loạn dung nạp đường (giảm dung nạp đường)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Glucose giờ thứ 2 từ 7,8–11,0 mmol/L (140–199 mg/dL) được chẩn đoán là rối loạn dung nạp glucose (IGT).\nPhân tích từng lựa chọn:\nA. Bình thường khi giờ 2 < 7,8 mmol/L. Không chọn.\nB. Chẩn đoán ĐTĐ khi giờ 2 ≥ 11,1 mmol/L. Không chọn.\nC. Chẩn đoán ĐTĐ khi giờ 2 ≥ 11,1 mmol/L. Không chọn.\nD. Giờ 2 là 7,9 mmol/L nằm trong khoảng IGT. Chọn.",
+          "unscored": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "code": "HSLS-04",
+      "title": "B. Đề Cuối kỳ HSLS — Y3 2022 (Lần 1 & Lần 2)",
+      "year": 2022,
+      "questions": [
+        {
+          "id": "hsls-year-4-4_1",
+          "number": 1,
+          "question": "Phương pháp hóa mô miễn dịch chẩn đoán HER2/neu nhằm mục đích gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đánh giá tình trạng khuếch đại gen HER2/neu"
+            },
+            {
+              "key": "B",
+              "text": "Tầm soát loại đột biến dùng thuốc kháng HER2/neu"
+            },
+            {
+              "key": "C",
+              "text": "Khẳng định tình trạng ác tính"
+            },
+            {
+              "key": "D",
+              "text": "Đánh giá thoái hóa protein HER2/neu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. IHC phát hiện biểu hiện quá mức protein HER2/neu trên màng tế bào, gián tiếp phản ánh khuếch đại gen.\nPhân tích từng lựa chọn:\nA. Dùng để sàng lọc/chỉ định thuốc nhắm trúng đích Trastuzumab. Chọn.\nB. HER2/neu chủ yếu là khuếch đại gen chứ không phải tầm soát đột biến điểm. Không chọn.\nC. Chẩn đoán ác tính dựa vào hình thái mô bệnh học H&E. Không chọn.\nD. Không nhằm mục đích đánh giá thoái hóa protein. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_2",
+          "number": 2,
+          "question": "Aflatoxin B1 gây đột biến ngẫu nhiên trên gen TP53 tại các exon 5, 6, 7 và 8. Phương pháp hiệu quả nhất để xác định:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giải trình tự DNA"
+            },
+            {
+              "key": "B",
+              "text": "PCR-RFLP"
+            },
+            {
+              "key": "C",
+              "text": "PCR đa mồi"
+            },
+            {
+              "key": "D",
+              "text": "Lai phân tử"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Đột biến xảy ra ngẫu nhiên, chưa biết vị trí chính xác trên nhiều exon nên cần đọc toàn bộ trình tự.\nPhân tích từng lựa chọn:\nA. Phát hiện được mọi đột biến chưa biết trước vị trí. Chọn.\nB. Chỉ phát hiện đột biến đã biết đúng vị trí cắt enzym giới hạn. Không chọn.\nC. Chỉ phát hiện mất/lặp đoạn hoặc đột biến đã biết trước. Không chọn.\nD. Chỉ dò các đột biến điểm đã biết trước. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_3",
+          "number": 3,
+          "question": "Trách nhiệm của lâm sàng đối với kết quả xét nghiệm tin cậy thể hiện ở điểm nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ý thức sự độc lập của lâm sàng và xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Chỉ cần đưa ra chỉ định đúng"
+            },
+            {
+              "key": "C",
+              "text": "Phối hợp với xét nghiệm xây dựng quy định lấy mẫu"
+            },
+            {
+              "key": "D",
+              "text": "Tránh giải đáp điều kiện lấy mẫu"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Phối hợp xây dựng quy định lấy mẫu giúp giảm thiểu sai sót giai đoạn trước xét nghiệm (60–70%).\nPhân tích từng lựa chọn:\nA. Lâm sàng và xét nghiệm gắn bó mật thiết, không độc lập. Không chọn.\nB. Chỉ đưa ra chỉ định là chưa đủ, còn cần chuẩn bị và lấy mẫu đúng. Không chọn.\nC. Đảm bảo chất lượng mẫu đầu vào. Chọn.\nD. Cần tích cực trao đổi chứ không tránh giải đáp. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_4",
+          "number": 4,
+          "question": "HER2/neu là dấu ấn sinh học có ý nghĩa tiên lượng diễn tiến trong loại ung thư nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ung thư tụy"
+            },
+            {
+              "key": "B",
+              "text": "Ung thư buồng trứng"
+            },
+            {
+              "key": "C",
+              "text": "Ung thư gan"
+            },
+            {
+              "key": "D",
+              "text": "Ung thư dạ dày"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Ngoài ung thư vú, ung thư dạ dày có ứng dụng lâm sàng rõ ràng của HER2/neu.\nPhân tích từng lựa chọn:\nA. Không sử dụng thường quy. Không chọn.\nB. Không sử dụng thường quy. Không chọn.\nC. Không sử dụng thường quy. Không chọn.\nD. Có ý nghĩa tiên lượng và chỉ định Trastuzumab. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_5",
+          "number": 5,
+          "question": "Việc xây dựng khoảng tham chiếu cho phòng xét nghiệm KHÔNG cần xem xét yếu tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặc điểm sinh học của quần thể (tuổi, giới, chủng tộc)"
+            },
+            {
+              "key": "B",
+              "text": "Phần trăm cá thể trong quần thể nằm ngoài khoảng này"
+            },
+            {
+              "key": "C",
+              "text": "Nguyên lý xét nghiệm"
+            },
+            {
+              "key": "D",
+              "text": "Thiết bị và hóa chất xét nghiệm"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Theo chuẩn quốc tế CLSI, khoảng tham chiếu luôn cố định 95% trung tâm (5% nằm ngoài khoảng).\nPhân tích từng lựa chọn:\nA. Ảnh hưởng trực tiếp đến khoảng tham chiếu. Không chọn.\nB. Luôn cố định theo quy ước thống kê nên không phải biến số cần xem xét riêng. Chọn.\nC. Ảnh hưởng trực tiếp đến kết quả đo. Không chọn.\nD. Ảnh hưởng trực tiếp đến giá trị tham chiếu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_6",
+          "number": 6,
+          "question": "Trong ung thư phổi, theo dõi đáp ứng điều trị bằng sinh học phân tử có đặc điểm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không khả thi ở tuyến quận huyện"
+            },
+            {
+              "key": "B",
+              "text": "Rất xâm lấn"
+            },
+            {
+              "key": "C",
+              "text": "Dựa vào DNA lưu hành tự do trong máu"
+            },
+            {
+              "key": "D",
+              "text": "Giá trị thấp ở phụ nữ không hút thuốc"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Sinh thiết lỏng phân tích DNA khối u lưu hành tự do (ctDNA) giúp theo dõi không xâm lấn.\nPhân tích từng lựa chọn:\nA. Không phải đặc điểm khoa học cốt lõi của phương pháp. Không chọn.\nB. Xét nghiệm máu ít xâm lấn hơn nhiều so với sinh thiết mô. Không chọn.\nC. Đúng cơ chế sinh thiết lỏng (ctDNA/cfDNA). Chọn.\nD. Đột biến EGFR thường gặp ở phụ nữ châu Á không hút thuốc. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_7",
+          "number": 7,
+          "question": "Các kết quả xét nghiệm của cùng một cá thể có thể khác biệt do nguyên nhân nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yếu tố tiền phân tích"
+            },
+            {
+              "key": "B",
+              "text": "Ảnh hưởng của thuốc, liệu pháp điều trị"
+            },
+            {
+              "key": "C",
+              "text": "Thay đổi trạng thái sinh học"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả các câu đều đúng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Cả 3 nhóm yếu tố tiền phân tích, thuốc điều trị và biến thiên sinh học đều gây khác biệt.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. Đúng nhưng chưa đủ. Không chọn.\nD. Bao quát cả A, B, C. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_8",
+          "number": 8,
+          "question": "So với HBV, điểm tương đồng trong xác định tải lượng virus HCV bằng SHPT là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thống nhất đơn vị đo giữa các cơ sở"
+            },
+            {
+              "key": "B",
+              "text": "Đo đạc tốt khi tải lượng dao động lớn"
+            },
+            {
+              "key": "C",
+              "text": "Đường chuẩn là cần thiết"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả các ý đều đúng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Cả định lượng HBV DNA và HCV RNA đều dùng đơn vị IU/mL, dải tuyến tính rộng và bắt buộc đường chuẩn.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. Đúng nhưng chưa đủ. Không chọn.\nD. Bao quát cả A, B, C. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_9",
+          "number": 9,
+          "question": "Bệnh nhân nghi cúm, kết quả PCR tìm virus cúm âm tính có thể do:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mẫu bệnh phẩm không chứa virus cúm"
+            },
+            {
+              "key": "B",
+              "text": "Chủng virus không nằm trong loại PCR tầm soát"
+            },
+            {
+              "key": "C",
+              "text": "Bệnh nhân không bị cúm"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả đều đúng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Âm tính có thể do lấy mẫu sai, đột biến/chủng lạ hoặc thực sự không nhiễm cúm.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. Đúng nhưng chưa đủ. Không chọn.\nD. Bao quát cả A, B, C. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_10",
+          "number": 10,
+          "question": "“Càng nhiều thông số phân tích cùng lúc, khả năng có ít nhất một thông số vượt ngoài khoảng tham chiếu càng cao”. Dựa vào cơ sở nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhận định bác sĩ lâm sàng"
+            },
+            {
+              "key": "B",
+              "text": "Công cụ thống kê"
+            },
+            {
+              "key": "C",
+              "text": "Việc lựa chọn quần thể tham chiếu"
+            },
+            {
+              "key": "D",
+              "text": "Nhận định cán bộ xét nghiệm"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Dựa trên quy tắc xác suất: xác suất có ít nhất 1 chỉ số bất thường ở người khỏe là 1 - (0,95)^n.\nPhân tích từng lựa chọn:\nA. Không dựa vào nhận định chủ quan. Không chọn.\nB. Đúng cơ sở toán học thống kê. Chọn.\nC. Không phải do cách chọn quần thể. Không chọn.\nD. Không dựa vào nhận định chủ quan. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_11",
+          "number": 11,
+          "question": "PCR tìm Neisseria meningitidis trong dịch não tủy có thể dùng để làm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tìm N. meningitidis trong máu"
+            },
+            {
+              "key": "B",
+              "text": "Tạo nguồn dự trữ bộ gen"
+            },
+            {
+              "key": "C",
+              "text": "Loại trừ khả năng viêm màng não do N. meningitidis"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả đều sai"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Bộ kit thẩm định cho dịch não tủy không tự động dùng thẳng cho máu và PCR âm tính không loại trừ tuyệt đối.\nPhân tích từng lựa chọn:\nA. Khác chất ức chế PCR và quy trình tách chiết. Không chọn.\nB. Chỉ khuếch đại đoạn ngắn, không dự trữ toàn bộ gen. Không chọn.\nC. Có thể gặp âm tính giả do tải lượng thấp hoặc đã dùng kháng sinh. Không chọn.\nD. Cả A, B, C đều sai. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_12",
+          "number": 12,
+          "question": "Chỉ dấu sinh học lý tưởng KHÔNG tồn tại vì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không thỏa mãn yêu cầu về kỹ thuật, chi phí và giá trị lâm sàng"
+            },
+            {
+              "key": "B",
+              "text": "Không chuẩn hóa hoàn toàn về kỹ thuật"
+            },
+            {
+              "key": "C",
+              "text": "Độ nhạy và đặc hiệu không song hành"
+            },
+            {
+              "key": "D",
+              "text": "Chi phí rất cao"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Không chỉ dấu nào cùng lúc đạt tuyệt đối cả độ nhạy, độ đặc hiệu, dễ làm, rẻ tiền và chuẩn hóa hoàn hảo.\nPhân tích từng lựa chọn:\nA. Bao quát đầy đủ các yếu tố hạn chế. Chọn.\nB. Chỉ nêu 1 khía cạnh đơn lẻ. Không chọn.\nC. Chỉ nêu 1 khía cạnh đơn lẻ. Không chọn.\nD. Chỉ nêu 1 khía cạnh đơn lẻ. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_13",
+          "number": 13,
+          "question": "TH2 (Bệnh nhân uống rượu, tăng men gan): Tìm nguyên nhân gây tăng men gan có thể cho xét nghiệm máu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "GGT, Ethanol"
+            },
+            {
+              "key": "B",
+              "text": "HBsAg, Anti-HCV"
+            },
+            {
+              "key": "C",
+              "text": "ALP, Acetaminophen"
+            },
+            {
+              "key": "D",
+              "text": "A và B"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Cần tầm soát đồng thời cả nguyên nhân do rượu và viêm gan siêu vi B, C thường đi kèm.\nPhân tích từng lựa chọn:\nA. Đúng nhưng chưa đủ. Không chọn.\nB. Đúng nhưng chưa đủ. Không chọn.\nC. ALP tăng trong tắc mật; acetaminophen chỉ tìm khi nghi ngộ độc thuốc. Không chọn.\nD. Tầm soát đầy đủ cả rượu và HBV/HCV. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_14",
+          "number": 14,
+          "question": "TH2: Sử dụng enzyme trong chẩn đoán và theo dõi viêm tụy, câu nào SAI?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khi hoạt độ α-Amylase tăng thì hoạt độ Amylase tụy cũng thường tăng cao"
+            },
+            {
+              "key": "B",
+              "text": "Amylase niệu hữu ích khi Amylase máu về bình thường"
+            },
+            {
+              "key": "C",
+              "text": "Lipase máu tăng chậm nhưng kéo dài hơn Amylase"
+            },
+            {
+              "key": "D",
+              "text": "Lipase nhạy hơn và có giá trị chẩn đoán xác định hơn Amylase"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. α-Amylase toàn phần gồm cả S-amylase (nước bọt) và P-amylase (tụy).\nPhân tích từng lựa chọn:\nA. Có thể tăng do quai bị, tắc ruột, suy thận mà amylase tụy không tăng. Chọn.\nB. Đúng vì amylase niệu tồn tại lâu hơn (7–10 ngày). Không chọn.\nC. Đúng đặc tính động học của lipase. Không chọn.\nD. Đúng giá trị chẩn đoán của lipase. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_15",
+          "number": 15,
+          "question": "TH2: Để phòng ngừa các rối loạn khác liên quan đến viêm tụy cấp, xét nghiệm nào phù hợp nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Định lượng canxi máu"
+            },
+            {
+              "key": "B",
+              "text": "Định lượng sắt huyết thanh"
+            },
+            {
+              "key": "C",
+              "text": "Định lượng đồng huyết thanh"
+            },
+            {
+              "key": "D",
+              "text": "Định lượng 25-OH Vitamin D"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Hoại tử mỡ gây xà phòng hóa acid béo với canxi dẫn đến hạ canxi máu nặng.\nPhân tích từng lựa chọn:\nA. Nguy cơ co giật, rối loạn nhịp và là yếu tố tiên lượng nặng. Chọn.\nB. Không dùng theo dõi biến chứng cấp của viêm tụy. Không chọn.\nC. Không dùng theo dõi biến chứng cấp của viêm tụy. Không chọn.\nD. Không dùng theo dõi biến chứng cấp của viêm tụy. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_16",
+          "number": 16,
+          "question": "TH3 (Suy hô hấp cấp trên nền COPD): Ngoài khí máu, thêm xét nghiệm nào đánh giá acid-base?",
+          "options": [
+            {
+              "key": "A",
+              "text": "pH nước tiểu"
+            },
+            {
+              "key": "B",
+              "text": "Nồng độ ceton/máu"
+            },
+            {
+              "key": "C",
+              "text": "NH3/máu"
+            },
+            {
+              "key": "D",
+              "text": "Lactat/máu"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Thiếu oxy mô (SpO2 85%) gây chuyển hóa yếm khí tạo acid lactic.\nPhân tích từng lựa chọn:\nA. Không phản ánh trực tiếp tình trạng thiếu oxy mô. Không chọn.\nB. Không phải nguyên nhân chính trên bệnh nhân suy hô hấp cấp. Không chọn.\nC. Phản ánh chức năng giải độc của gan. Không chọn.\nD. Đánh giá trực tiếp toan lactic do thiếu oxy mô. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_17",
+          "number": 17,
+          "question": "TH3: Để phân biệt mẫu khí máu động mạch hay tĩnh mạch, xem xét thông số nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Áp suất oxy trong máu (pO2)"
+            },
+            {
+              "key": "B",
+              "text": "Kiềm dư dịch ngoại bào"
+            },
+            {
+              "key": "C",
+              "text": "Phần trăm oxy hít vào (FiO2)"
+            },
+            {
+              "key": "D",
+              "text": "pH của mẫu máu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Chênh lệch lớn nhất giữa máu động mạch (80–100 mmHg) và tĩnh mạch (35–45 mmHg) là pO2.\nPhân tích từng lựa chọn:\nA. Phân biệt rõ ràng nhất hai loại máu. Chọn.\nB. Chênh lệch rất ít giữa hai loại máu. Không chọn.\nC. Thông số do bác sĩ nhập vào máy. Không chọn.\nD. Chênh lệch rất ít (~0,03–0,05). Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_18",
+          "number": 18,
+          "question": "TH3: Khí máu pH 7,12; pCO2 32 mmHg; HCO3- 10 mmol/L. Nhận định:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toan chuyển hóa"
+            },
+            {
+              "key": "B",
+              "text": "Toan chuyển hóa kèm toan hô hấp"
+            },
+            {
+              "key": "C",
+              "text": "Toan hô hấp"
+            },
+            {
+              "key": "D",
+              "text": "Toan hô hấp kèm kiềm chuyển hóa"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Toan chuyển hóa nguyên phát (pH 7,12; HCO3- 10). Theo Winter: pCO2 kỳ vọng = 1,5×10 + 8 ± 2 = 21–25 mmHg; thực tế 32 > 25 nên kèm toan hô hấp.\nPhân tích từng lựa chọn:\nA. Bỏ sót thành phần toan hô hấp. Không chọn.\nB. Khớp hoàn toàn với công thức bù trừ Winter. Chọn.\nC. Bỏ sót toan chuyển hóa nguyên phát. Không chọn.\nD. Không có kiềm chuyển hóa. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-4-4_19",
+          "number": 19,
+          "question": "TH4: Ngoài nhiễm khuẩn nặng, procalcitonin máu tăng rất cao trong trường hợp nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sốt rét"
+            },
+            {
+              "key": "B",
+              "text": "Ung thư tuyến giáp thể tủy"
+            },
+            {
+              "key": "C",
+              "text": "Lao phổi"
+            },
+            {
+              "key": "D",
+              "text": "Viêm do thải ghép"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Procalcitonin là tiền chất của calcitonin do tế bào C cận nang tuyến giáp sản xuất.\nPhân tích từng lựa chọn:\nA. Không tăng PCT đặc hiệu cao như K giáp thể tủy. Không chọn.\nB. Tế bào C tăng sinh ác tính tiết nhiều calcitonin và PCT. Chọn.\nC. Không tăng PCT đặc hiệu cao như K giáp thể tủy. Không chọn.\nD. Không tăng PCT đặc hiệu cao như K giáp thể tủy. Không chọn.",
+          "unscored": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "code": "HSLS-05",
+      "title": "C. Đề Cuối kỳ HSLS — Ca 2 Y2022 (04/01/2025)",
+      "year": 2022,
+      "questions": [
+        {
+          "id": "hsls-year-5-5_1",
+          "number": 1,
+          "question": "Insulin hoạt hóa enzyme nào để các tế bào mỡ hấp thu triglyceride?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ApoC-II"
+            },
+            {
+              "key": "B",
+              "text": "Lipoprotein lipase"
+            },
+            {
+              "key": "C",
+              "text": "LCAT"
+            },
+            {
+              "key": "D",
+              "text": "Lipase nhạy hormone"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Insulin hoạt hóa LPL trên nội mô mao mạch mô mỡ để thủy phân TG trong Chylomicron/VLDL.\nPhân tích từng lựa chọn:\nA. ApoC-II là apolipoprotein đồng yếu tố (không phải enzyme). Không chọn.\nB. Đúng enzyme giúp tế bào mỡ thu nhận acid béo dự trữ. Chọn.\nC. LCAT giúp este hóa cholesterol trong HDL. Không chọn.\nD. HSL phân giải mỡ dự trữ và bị insulin ức chế. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_2",
+          "number": 2,
+          "question": "Xét nghiệm dùng để theo dõi đường huyết:",
+          "options": [
+            {
+              "key": "A",
+              "text": "HbA1c"
+            },
+            {
+              "key": "B",
+              "text": "Glucose máu đói và HbA1c"
+            },
+            {
+              "key": "C",
+              "text": "Glucose niệu và HbA1c"
+            },
+            {
+              "key": "D",
+              "text": "Glucose ngẫu nhiên và HbA1c"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Cần kết hợp theo dõi ngắn hạn (glucose máu đói) và dài hạn 2–3 tháng (HbA1c).\nPhân tích từng lựa chọn:\nA. Thiếu thông tin đường huyết hiện tại. Không chọn.\nB. Phối hợp chuẩn nhất đánh giá kiểm soát đường huyết. Chọn.\nC. Glucose niệu không chính xác để theo dõi điều trị. Không chọn.\nD. Glucose ngẫu nhiên ít chuẩn hóa hơn glucose đói. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_3",
+          "number": 3,
+          "question": "Thiếu hụt/đề kháng insulin trong ĐTĐ gây ảnh hưởng rõ nhất lên loại lipid nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng LDL-c máu"
+            },
+            {
+              "key": "B",
+              "text": "Tăng HDL-c máu"
+            },
+            {
+              "key": "C",
+              "text": "Tăng triglycerid dự trữ ở gan"
+            },
+            {
+              "key": "D",
+              "text": "Tăng triglycerid máu"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Thiếu insulin tăng hoạt HSL và giảm hoạt LPL gây tăng mạnh triglycerid máu.\nPhân tích từng lựa chọn:\nA. LDL-c chủ yếu biến đổi chất lượng (nhỏ đậm đặc). Không chọn.\nB. HDL-c thường giảm chứ không tăng. Không chọn.\nC. Không phải rối loạn lipid máu điển hình nhất bằng D. Không chọn.\nD. Rối loạn tăng rõ rệt nhất trong ĐTĐ. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_4",
+          "number": 4,
+          "question": "Chất được chọn làm tiêu chuẩn vàng đo độ lọc cầu thận:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ure"
+            },
+            {
+              "key": "B",
+              "text": "Inulin"
+            },
+            {
+              "key": "C",
+              "text": "Creatinin"
+            },
+            {
+              "key": "D",
+              "text": "Cystatin"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Inulin thỏa mãn mọi tiêu chuẩn lý tưởng: lọc tự do, không tái hấp thu, không bài tiết thêm, không chuyển hóa.\nPhân tích từng lựa chọn:\nA. Bị tái hấp thu nhiều ở ống thận. Không chọn.\nB. Tiêu chuẩn vàng kinh điển đo GFR. Chọn.\nC. Có bài tiết một phần ở ống thận và phụ thuộc khối cơ. Không chọn.\nD. Là chỉ dấu thay thế tốt nhưng không phải tiêu chuẩn vàng kinh điển. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_5",
+          "number": 5,
+          "question": "Sử dụng creatinine máu để ước tính eGFR sẽ kém chính xác ở đối tượng nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mãn kinh"
+            },
+            {
+              "key": "B",
+              "text": "Theo chế độ ăn chay"
+            },
+            {
+              "key": "C",
+              "text": "Bơi lội nhiều"
+            },
+            {
+              "key": "D",
+              "text": "Bệnh mạn tính"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Người ăn chay nạp ít thịt (creatin ngoại sinh) và thường khối cơ thấp làm creatinin máu giảm giả tạo.\nPhân tích từng lựa chọn:\nA. Không làm sai lệch nguồn creatinin nền điển hình bằng B. Không chọn.\nB. eGFR ước tính sẽ cao hơn thực tế. Chọn.\nC. Không làm giảm nguồn creatinin nền. Không chọn.\nD. Không đặc hiệu bằng chế độ ăn chay. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_6",
+          "number": 6,
+          "question": "Độ lọc cầu thận của bệnh nhân được ước tính từ thông số nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Creatinin niệu"
+            },
+            {
+              "key": "B",
+              "text": "Creatinin máu"
+            },
+            {
+              "key": "C",
+              "text": "Ure niệu"
+            },
+            {
+              "key": "D",
+              "text": "Ure máu"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Các công thức CKD-EPI, MDRD sử dụng creatinin máu kết hợp tuổi và giới tính.\nPhân tích từng lựa chọn:\nA. Chỉ dùng khi tính độ thanh thải 24h. Không chọn.\nB. Thông số chuẩn tính eGFR thường quy. Chọn.\nC. Không dùng tính eGFR. Không chọn.\nD. Không dùng tính eGFR thường quy. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_7",
+          "number": 7,
+          "question": "Thể tích nước tiểu 24h là 500 mL, protein 2,7 g/L. Ước tính protein niệu cả ngày:",
+          "options": [
+            {
+              "key": "A",
+              "text": "1,35 g/24h"
+            },
+            {
+              "key": "B",
+              "text": "135 g/L"
+            },
+            {
+              "key": "C",
+              "text": "13,5 g/24h"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Đổi 500 mL = 0,5 L; lượng protein niệu 24h = 2,7 × 0,5 = 1,35 g/24h.\nPhân tích từng lựa chọn:\nA. Đúng phép tính và đơn vị. Chọn.\nB. Sai cả đơn vị và bậc thập phân. Không chọn.\nC. Sai bậc thập phân. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_8",
+          "number": 8,
+          "question": "Không thể định lượng protein niệu 24h bằng que nhúng nước tiểu vì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dùng nguyên tắc so màu"
+            },
+            {
+              "key": "B",
+              "text": "Giới hạn định lượng thấp"
+            },
+            {
+              "key": "C",
+              "text": "Dùng trên mẫu nước tiểu ngẫu nhiên"
+            },
+            {
+              "key": "D",
+              "text": "Chỉ nhạy với globulin"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Que nhúng chỉ bán định lượng tại một thời điểm trên mẫu ngẫu nhiên nên chịu ảnh hưởng độ cô đặc/pha loãng.\nPhân tích từng lựa chọn:\nA. Không phải lý do chính ngăn định lượng 24h. Không chọn.\nB. Không phải lý do chính. Không chọn.\nC. Không tính được tổng lượng bài tiết cả ngày 24h. Chọn.\nD. Que nhúng nhạy với albumin, không phải globulin. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_9",
+          "number": 9,
+          "question": "Nitrite niệu là biểu hiện của trường hợp nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tổn thương cầu thận"
+            },
+            {
+              "key": "B",
+              "text": "Đái tháo đường"
+            },
+            {
+              "key": "C",
+              "text": "Nhiễm khuẩn đường tiết niệu"
+            },
+            {
+              "key": "D",
+              "text": "Bệnh chuyển hóa nucleoprotein"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Vi khuẩn Gram âm có enzym nitrate reductase chuyển nitrat trong nước tiểu thành nitrit.\nPhân tích từng lựa chọn:\nA. Không tạo nitrit niệu. Không chọn.\nB. Không tạo nitrit niệu. Không chọn.\nC. Dấu hiệu đặc trưng của nhiễm khuẩn tiết niệu. Chọn.\nD. Không tạo nitrit niệu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_10",
+          "number": 10,
+          "question": "Nồng độ ure máu của bệnh nhân suy thận mạn thay đổi ra sao sau lọc thận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm đi"
+            },
+            {
+              "key": "B",
+              "text": "Tăng lên"
+            },
+            {
+              "key": "C",
+              "text": "Không đổi"
+            },
+            {
+              "key": "D",
+              "text": "Giảm về mức bình thường"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Chạy thận nhân tạo loại bỏ bớt ure và creatinin khỏi máu nên nồng độ giảm đi.\nPhân tích từng lựa chọn:\nA. Đúng (giảm nhưng chưa hẳn về bình thường hoàn toàn). Chọn.\nB. Ngược với mục đích lọc máu. Không chọn.\nC. Ngược với mục đích lọc máu. Không chọn.\nD. Thường không về mức bình thường hoàn toàn như người khỏe. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_11",
+          "number": 11,
+          "question": "Theo KDIGO 2023, chẩn đoán và theo dõi bệnh thận mạn dựa vào:",
+          "options": [
+            {
+              "key": "A",
+              "text": "eGFR và albumin máu"
+            },
+            {
+              "key": "B",
+              "text": "eGFR và albumin niệu"
+            },
+            {
+              "key": "C",
+              "text": "Trụ niệu và albumin máu"
+            },
+            {
+              "key": "D",
+              "text": "Trụ niệu và albumin niệu"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. KDIGO phân tầng nguy cơ bệnh thận mạn theo 2 trục G (eGFR) và A (albumin niệu / UACR).\nPhân tích từng lựa chọn:\nA. Không dùng albumin máu làm trục phân tầng. Không chọn.\nB. Đúng chuẩn KDIGO 2023. Chọn.\nC. Không dùng trụ niệu làm trục phân tầng. Không chọn.\nD. Không dùng trụ niệu làm trục phân tầng. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_12",
+          "number": 12,
+          "question": "Đái tháo nhạt làm tỷ trọng nước tiểu:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không đổi"
+            },
+            {
+              "key": "B",
+              "text": "Giảm và tăng lên sau khi tiêm ADH"
+            },
+            {
+              "key": "C",
+              "text": "Giảm và giảm sau tiêm ADH"
+            },
+            {
+              "key": "D",
+              "text": "Giảm và tăng sau test nhịn uống nước"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Thiếu ADH làm nước tiểu loãng (tỷ trọng giảm); tiêm ADH ngoại sinh giúp thận cô đặc lại (tỷ trọng tăng).\nPhân tích từng lựa chọn:\nA. Nước tiểu rất loãng nên tỷ trọng phải giảm. Không chọn.\nB. Đúng cơ chế đái tháo nhạt trung ương. Chọn.\nC. Không giảm thêm sau tiêm ADH. Không chọn.\nD. Chỉ tăng ở người uống nước nhiều do tâm lý. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_13",
+          "number": 13,
+          "question": "Theo ADA, HbA1c được chẩn đoán đái tháo đường khi:",
+          "options": [
+            {
+              "key": "A",
+              "text": "> 7%"
+            },
+            {
+              "key": "B",
+              "text": "≥ 6,5%"
+            },
+            {
+              "key": "C",
+              "text": "> 6%"
+            },
+            {
+              "key": "D",
+              "text": "> 11%"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Ngưỡng chẩn đoán ĐTĐ theo tiêu chuẩn ADA là HbA1c ≥ 6,5%.\nPhân tích từng lựa chọn:\nA. > 7% liên quan mục tiêu kiểm soát, không phải ngưỡng chẩn đoán. Không chọn.\nB. Đúng ngưỡng chẩn đoán ADA. Chọn.\nC. 5,7–6,4% là tiền đái tháo đường. Không chọn.\nD. Quá cao so với ngưỡng chẩn đoán. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_14",
+          "number": 14,
+          "question": "Áp dụng công thức gì để tính độ lọc cầu thận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "CKD-EPI"
+            },
+            {
+              "key": "B",
+              "text": "UACR"
+            },
+            {
+              "key": "C",
+              "text": "Friedewald"
+            },
+            {
+              "key": "D",
+              "text": "Michaelis-Menten"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. CKD-EPI là công thức chuẩn được KDIGO khuyến cáo ưu tiên cho người lớn.\nPhân tích từng lựa chọn:\nA. Đúng công thức tính eGFR. Chọn.\nB. UACR là tỷ số albumin/creatinin niệu. Không chọn.\nC. Friedewald dùng ước tính LDL-c. Không chọn.\nD. Phương trình động học enzyme. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-5-5_15",
+          "number": 15,
+          "question": "Tỷ trọng nước tiểu tăng trong trường hợp nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Glucose niệu"
+            },
+            {
+              "key": "B",
+              "text": "Đái tháo nhạt"
+            },
+            {
+              "key": "C",
+              "text": "Uống nước nhiều do tâm lý"
+            },
+            {
+              "key": "D",
+              "text": "Truyền dịch liên tục"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Chất có trọng lượng phân tử lớn (như glucose, protein) làm tăng tỷ trọng nước tiểu.\nPhân tích từng lựa chọn:\nA. Đúng cơ chế làm tăng tỷ trọng nước tiểu. Chọn.\nB. Làm loãng nước tiểu (giảm tỷ trọng). Không chọn.\nC. Làm loãng nước tiểu (giảm tỷ trọng). Không chọn.\nD. Làm loãng nước tiểu (giảm tỷ trọng). Không chọn.",
+          "unscored": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "code": "HSLS-06",
+      "title": "D. Đề Thi lại HSLS — 2021 (hsls-thi-lại-2021.pdf)",
+      "year": 2021,
+      "questions": [
+        {
+          "id": "hsls-year-6-6_1",
+          "number": 1,
+          "question": "Thông số nào giúp nhận định insulin ngoại sinh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Insulin"
+            },
+            {
+              "key": "B",
+              "text": "C-peptid"
+            },
+            {
+              "key": "C",
+              "text": "Glucose"
+            },
+            {
+              "key": "D",
+              "text": "HbA1c"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Insulin ngoại sinh tinh chế không chứa C-peptid; khi insulin máu cao nhưng C-peptid thấp là nguồn ngoại sinh.\nPhân tích từng lựa chọn:\nA. Không phân biệt được nội sinh hay ngoại sinh. Không chọn.\nB. Chỉ dấu phân biệt trực tiếp nguồn gốc insulin. Chọn.\nC. Chỉ phản ánh kết quả giảm đường huyết. Không chọn.\nD. Chỉ phản ánh đường huyết trung bình 2–3 tháng. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_2",
+          "number": 2,
+          "question": "Chỉ dấu sinh học nào đã được công nhận có vai trò sàng lọc sự hiện diện của khối u?",
+          "options": [
+            {
+              "key": "A",
+              "text": "free PSA"
+            },
+            {
+              "key": "B",
+              "text": "β-hCG"
+            },
+            {
+              "key": "C",
+              "text": "AFP"
+            },
+            {
+              "key": "D",
+              "text": "CEA"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. AFP được dùng sàng lọc ung thư gan nguyên phát (HCC) định kỳ ở nhóm nguy cơ cao.\nPhân tích từng lựa chọn:\nA. Hỗ trợ phân biệt phì đại lành tính và ung thư tiền liệt tuyến. Không chọn.\nB. Chủ yếu theo dõi bệnh nguyên bào nuôi/thai trứng. Không chọn.\nC. Dùng tầm soát ung thư gan nguyên phát. Chọn.\nD. Chủ yếu theo dõi tái phát sau mổ ung thư đại trực tràng. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_3",
+          "number": 3,
+          "question": "Thông số nào có giá trị tham chiếu từ -2 đến +2, độc lập với CO2, đánh giá các hệ đệm ngoại bào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phương trình Henderson"
+            },
+            {
+              "key": "B",
+              "text": "Khoảng trống anion (AG)"
+            },
+            {
+              "key": "C",
+              "text": "Thông số kiềm đệm"
+            },
+            {
+              "key": "D",
+              "text": "Thông số kiềm dư (Base Excess)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Base Excess (BE) có khoảng bình thường -2 đến +2 mEq/L, phản ánh thuần túy rối loạn chuyển hóa.\nPhân tích từng lựa chọn:\nA. Là công thức tính toán. Không chọn.\nB. AG bình thường khoảng 8–12 mmol/L. Không chọn.\nC. Không phải thông số có khoảng -2 đến +2. Không chọn.\nD. Đúng định nghĩa và khoảng tham chiếu của BE. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_4",
+          "number": 4,
+          "question": "Bệnh nhân nữ, 65 tuổi, người Việt Nam, creatinin huyết thanh 112 µmol/L. eGFR theo CKD-EPI:",
+          "options": [
+            {
+              "key": "A",
+              "text": "74 mL/phút/1,73m²"
+            },
+            {
+              "key": "B",
+              "text": "130 mL/phút/1,73m²"
+            },
+            {
+              "key": "C",
+              "text": "92 mL/phút/1,73m²"
+            },
+            {
+              "key": "D",
+              "text": "47 mL/phút/1,73m²"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Đổi Cr = 112 / 88,4 ≈ 1,267 mg/dL; áp dụng CKD-EPI 2009 nữ 65 tuổi thu được xấp xỉ 44,5–47 mL/phút/1,73m².\nPhân tích từng lựa chọn:\nA. Quá cao so với mức creatinin tăng rõ. Không chọn.\nB. Quá cao so với người 65 tuổi có Cr 112 µmol/L. Không chọn.\nC. Quá cao so với kết quả tính toán. Không chọn.\nD. Khớp với kết quả tính theo CKD-EPI. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_5",
+          "number": 5,
+          "question": "Xét nghiệm độc chất nào sau đây được quy định pháp lý?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Định tính ethanol nước tiểu"
+            },
+            {
+              "key": "B",
+              "text": "Định tính acetaminophen nước tiểu"
+            },
+            {
+              "key": "C",
+              "text": "Nồng độ acetaminophen máu"
+            },
+            {
+              "key": "D",
+              "text": "Nồng độ ethanol máu"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Nồng độ ethanol máu có quy chuẩn pháp lý rõ ràng trong giám định y khoa và luật giao thông.\nPhân tích từng lựa chọn:\nA. Chỉ có giá trị sàng lọc nhanh. Không chọn.\nB. Chỉ có giá trị sàng lọc nhanh. Không chọn.\nC. Theo dõi ngộ độc thuốc lâm sàng. Không chọn.\nD. Được quy định pháp lý rõ ràng. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_6",
+          "number": 6,
+          "question": "Tình trạng nhiễm acid hô hấp sẽ gây thay đổi sự phân bố K+ máu ra sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "K+ từ nội bào ra ngoại bào gây tăng K+ máu"
+            },
+            {
+              "key": "B",
+              "text": "K+ từ ngoại bào vào nội bào gây hạ K+ máu"
+            },
+            {
+              "key": "C",
+              "text": "K+ từ nội bào ra ngoại bào gây hạ K+ máu"
+            },
+            {
+              "key": "D",
+              "text": "Không ảnh hưởng trực tiếp"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Khi máu nhiễm toan, ion H+ đi vào nội bào để đệm và đẩy K+ ra ngoại bào gây tăng K+ máu.\nPhân tích từng lựa chọn:\nA. Đúng cơ chế trao đổi ion H+/K+. Chọn.\nB. Ngược với cơ chế trao đổi ion. Không chọn.\nC. K+ ra ngoại bào phải gây tăng K+ máu. Không chọn.\nD. pH máu ảnh hưởng trực tiếp đến phân bố K+. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_7",
+          "number": 7,
+          "question": "Chỉ dấu sinh học ung thư nào giúp định hướng lựa chọn phác đồ điều trị ung thư?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đột biến gen HER2/neu trong ung thư dạ dày"
+            },
+            {
+              "key": "B",
+              "text": "Đột biến gen BRCA1/BRCA2 ung thư vú"
+            },
+            {
+              "key": "C",
+              "text": "Đột biến gen EGFR trong ung thư vú"
+            },
+            {
+              "key": "D",
+              "text": "Đột biến gen EGFR trong ung thư phổi"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Đột biến EGFR (mất đoạn exon 19, L858R) giúp chỉ định thuốc ức chế EGFR-TKI trong ung thư phổi.\nPhân tích từng lựa chọn:\nA. HER2/neu là tình trạng khuếch đại gen/biểu hiện protein. Không chọn.\nB. Không phải đích định hướng phác đồ trực tiếp phổ biến nhất như D. Không chọn.\nC. EGFR không dùng định hướng điều trị ung thư vú. Không chọn.\nD. Ứng dụng điều trị nhắm trúng đích điển hình. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_8",
+          "number": 8,
+          "question": "Tăng nguy cơ huyết khối ở người mắc hội chứng chuyển hóa là do vai trò của chất nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "C-reactive protein"
+            },
+            {
+              "key": "B",
+              "text": "Plasminogen activator inhibitor-1 (PAI-1)"
+            },
+            {
+              "key": "C",
+              "text": "Adiponectin"
+            },
+            {
+              "key": "D",
+              "text": "Acid béo tự do"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án: B. Mô mỡ nội tạng tiết nhiều PAI-1 gây ức chế tiêu sợi huyết và tăng nguy cơ huyết khối.\nPhân tích từng lựa chọn:\nA. Là dấu ấn viêm hệ thống. Không chọn.\nB. Ngăn chuyển plasminogen thành plasmin làm tăng huyết khối. Chọn.\nC. Là yếu tố bảo vệ (giảm trong hội chứng chuyển hóa). Không chọn.\nD. Gây đề kháng insulin và rối loạn lipid máu. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_9",
+          "number": 9,
+          "question": "Nước tiểu: protein (+), hồng cầu (+++), bạch cầu (++), hồng cầu biến dạng lẫn nguyên vẹn. Nghĩ nhiều đến:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hội chứng thận hư"
+            },
+            {
+              "key": "B",
+              "text": "Nhiễm trùng tiểu"
+            },
+            {
+              "key": "C",
+              "text": "Viêm đài bể thận"
+            },
+            {
+              "key": "D",
+              "text": "Viêm vi cầu thận cấp"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Hồng cầu biến dạng (dysmorphic RBC) chứng tỏ hồng cầu bị ép méo khi qua màng lọc cầu thận đang viêm.\nPhân tích từng lựa chọn:\nA. Đặc trưng bởi protein niệu rất cao (≥ 3,5 g/24h), ít hồng cầu. Không chọn.\nB. Thường có hồng cầu nguyên vẹn kèm nitrit (+). Không chọn.\nC. Thường có hồng cầu nguyên vẹn kèm nitrit (+). Không chọn.\nD. Điển hình của tổn thương cầu thận cấp. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_10",
+          "number": 10,
+          "question": "Bệnh thiếu máu tán huyết di truyền do mất cân bằng tổng hợp các chuỗi polypeptide của globin:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bệnh Thalassemia"
+            },
+            {
+              "key": "B",
+              "text": "Bệnh hồng cầu hình bia"
+            },
+            {
+              "key": "C",
+              "text": "Bệnh methemoglobin"
+            },
+            {
+              "key": "D",
+              "text": "Bệnh hồng cầu hình liềm"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án: A. Thalassemia là do giảm hoặc mất tổng hợp chuỗi α hoặc β globin.\nPhân tích từng lựa chọn:\nA. Đúng định nghĩa di truyền chuỗi globin. Chọn.\nB. Là hình thái hồng cầu, không phải tên bệnh lý mất cân bằng chuỗi. Không chọn.\nC. Do oxy hóa sắt từ Fe2+ thành Fe3+. Không chọn.\nD. Do đột biến điểm Glu→Val ở vị trí 6 chuỗi β. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_11",
+          "number": 11,
+          "question": "Ngộ độc chì thường gây ra thiếu máu vì nguyên nhân nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ức chế gắn kết chuỗi globin"
+            },
+            {
+              "key": "B",
+              "text": "Pb2+ chiếm vị trí Fe2+ trong Heme"
+            },
+            {
+              "key": "C",
+              "text": "Hoạt hóa heme oxygenase"
+            },
+            {
+              "key": "D",
+              "text": "Ức chế hoạt động của PBG synthase làm giảm hiệu suất tạo heme"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án: D. Chì ức chế ALA dehydratase (PBG synthase) và ferrochelatase trong con đường tổng hợp Heme.\nPhân tích từng lựa chọn:\nA. Không phải cơ chế chính. Không chọn.\nB. Không phải cơ chế chính. Không chọn.\nC. Không phải cơ chế chính. Không chọn.\nD. Đúng cơ chế sinh hóa gây thiếu máu do chì. Chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_12",
+          "number": 12,
+          "question": "Xét nghiệm nào phù hợp cho trường hợp thiếu máu thiếu sắt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "TIBC giảm"
+            },
+            {
+              "key": "B",
+              "text": "Hemoglobin bình thường"
+            },
+            {
+              "key": "C",
+              "text": "Sắt huyết thanh giảm"
+            },
+            {
+              "key": "D",
+              "text": "Hồng cầu hình bia"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Thiếu máu thiếu sắt đặc trưng bởi ferritin giảm, sắt huyết thanh giảm và TIBC tăng.\nPhân tích từng lựa chọn:\nA. TIBC phải tăng bù trừ. Không chọn.\nB. Thiếu máu thì hemoglobin phải giảm. Không chọn.\nC. Đúng biểu hiện sinh hóa thiếu sắt. Chọn.\nD. Thường gặp trong Thalassemia. Không chọn.",
+          "unscored": false
+        },
+        {
+          "id": "hsls-year-6-6_13",
+          "number": 13,
+          "question": "Kết quả K+ sai lệch do hết hạn sử dụng của điện cực phân tích, là sai số của giai đoạn nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trước xét nghiệm"
+            },
+            {
+              "key": "B",
+              "text": "Thực hiện nội kiểm tra"
+            },
+            {
+              "key": "C",
+              "text": "Xét nghiệm"
+            },
+            {
+              "key": "D",
+              "text": "Sau xét nghiệm"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án: C. Lỗi thiết bị, điện cực, hóa chất thuộc giai đoạn xét nghiệm (Analytical).\nPhân tích từng lựa chọn:\nA. Là khâu lấy và bảo quản mẫu. Không chọn.\nB. Nội kiểm là bước phát hiện sai số chứ không phải nguồn gây sai số. Không chọn.\nC. Điện cực phân tích thuộc giai đoạn xét nghiệm. Chọn.\nD. Là khâu trả và diễn giải kết quả. Không chọn.",
+          "unscored": false
+        }
+      ]
+    }
+  ]
+}
